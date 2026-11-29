@@ -32932,73 +32932,48 @@
       "chef_tip": "Gepicklede: Gepicklede sjalot vroeg beginnen: een nacht geeft diepere smaakontwikkeling.\n\nTomaten zouten: 5 min met zout geeft smaakintensiteit — nooit overslaan.\n\nAvocado direct marineren: voorkomt bruinen én verhoogt de smaak.\n\nVariatie — burrata: halve burrata in het midden voor romige, luxueuze versie.\n\nVariatie: Variatie — waterkers of gefrituurde kappertjes: waterkers voor frisheid, kappertjes voor zilte crunch.\n\nVariatie — heirloom tomaten: gebruik bij de groenteboer in meerdere kleuren voor spectaculaire presentatie.\n\nBalans: geef groente altijd een tegenstem — iets zuurs, iets zouts of iets krokants. Zonder contrast wordt een groentegerecht snel vlak."
     },
     {
-      "title": "Garnalencocktail met Marie Rose, ijsbergsla, avocado en roze grapefruit",
+      "title": "Garnalencocktail met Marie Rose, avocado en roze grapefruit",
       "slug": "garnalencocktail-marie-rose-avocado-grapefruit",
       "location": "Nederland",
-      "time": "25 min + 30 min rusten saus",
+      "time": "25 min actief + 30 min rusten saus (totaal circa 35 min)",
       "servings": "4 voorgerechten",
       "difficulty": "Makkelijk",
       "keuken": "Nederlands",
       "categorie": "vis-zeevruchten",
       "image": "/assets/images/garnalencocktail-marie-rose-avocado-grapefruit.jpg",
-      "short_description": "De perfecte garnalencocktail: Hollandse garnalen op knapperige ijsbergsla-chiffonade met avocado, fijne komkommerbrunoise en roze grapefruit die door de romigheid van de saus snijdt. Tweederde met saus, éénderde naturel bovenop.",
-      "description": "De perfecte garnalencocktail: Hollandse garnalen op knapperige ijsbergsla-chiffonade met avocado, fijne komkommerbrunoise en roze grapefruit die door de romigheid van de saus snijdt. Tweederde met saus, éénderde naturel bovenop. Aan tafel ingeschonken.",
+      "short_description": "Zilte Hollandse garnalen met zijdezachte Marie Rose, romige avocado en frisse roze grapefruit in een gekoelde coupe.",
+      "description": "Een verfijnde versie van de klassieke garnalencocktail met zilte Hollandse garnalen, zijdezachte Marie Rose met cognac, knapperige ijsbergsla, romige avocado en frisse roze grapefruit. Een deel van de garnalen wordt omhuld met cocktailsaus, terwijl de rest naturel bovenop ligt. Aan tafel afgewerkt met een extra scheut Marie Rose.",
       "ingredient_groups": [
         {
-          "group_name": "Voor de garnalencocktail",
+          "group_name": "Garnalencocktail",
           "ingredients": [
             {
-              "name": "verse Hollandse garnalen, gepeld en drooggedept",
+              "name": "gekookte, gepelde Hollandse garnalen",
               "amount": "300 g"
             },
             {
-              "name": "ijsbergsla, in flinterdunne chiffonade",
-              "amount": "½ krop"
+              "name": "ijsbergsla",
+              "amount": "100 g"
             },
             {
-              "name": "rijpe avocado, in blokjes van 1 cm",
+              "name": "rijpe avocado",
               "amount": "1"
             },
             {
-              "name": "komkommer (zaadjes verwijderd), in fijne brunoise",
-              "amount": "½"
+              "name": "komkommer",
+              "amount": "¼"
             },
             {
-              "name": "stengel bleekselderij, in fijne brunoise",
+              "name": "bleekselderij",
+              "amount": "½ stengel"
+            },
+            {
+              "name": "roze grapefruit, waarvan circa 100 g vruchtvlees wordt gebruikt",
               "amount": "1"
             },
             {
-              "name": "roze grapefruit, gefileerd",
-              "amount": "1"
-            },
-            {
-              "name": "vers limoensap (voor avocado)",
+              "name": "vers limoensap",
               "amount": "1 tl"
-            }
-          ]
-        },
-        {
-          "group_name": "Lichte opfrismarinade",
-          "ingredients": [
-            {
-              "name": "rijstazijn",
-              "amount": "1 tl"
-            },
-            {
-              "name": "mirin",
-              "amount": "½ tl"
-            },
-            {
-              "name": "paar druppels citroensap",
-              "amount": ""
-            },
-            {
-              "name": "neutrale olie",
-              "amount": "1 tl"
-            },
-            {
-              "name": "snuf witte peper",
-              "amount": ""
             }
           ]
         },
@@ -33006,40 +32981,44 @@
           "group_name": "Marie Rose",
           "ingredients": [
             {
-              "name": "mayonaise",
-              "amount": "80 g"
+              "name": "volle mayonaise",
+              "amount": "5 el"
             },
             {
               "name": "crème fraîche",
-              "amount": "40 g"
+              "amount": "2½ el"
             },
             {
-              "name": "ketchup",
-              "amount": "25 g"
-            },
-            {
-              "name": "tomatenpuree",
-              "amount": "1 tl"
+              "name": "tomatenketchup",
+              "amount": "1½ el"
             },
             {
               "name": "cognac",
-              "amount": "1 el"
+              "amount": "2 tl"
             },
             {
-              "name": "Worcestersauce",
+              "name": "Worcestersaus",
               "amount": "½ tl"
             },
             {
               "name": "tabasco",
-              "amount": "naar smaak"
+              "amount": "¼ tl"
             },
             {
-              "name": "citroensap + citroenrasp",
-              "amount": "naar smaak"
+              "name": "vers citroensap",
+              "amount": "1 tl"
             },
             {
-              "name": "cayennepeper + gerookt paprikapoeder + witte peper",
-              "amount": "naar smaak"
+              "name": "fijn geraspte citroenschil",
+              "amount": "¼ tl"
+            },
+            {
+              "name": "gemalen witte peper",
+              "amount": "⅛ tl"
+            },
+            {
+              "name": "koud water, indien nodig",
+              "amount": "1–2 tl"
             }
           ]
         },
@@ -33047,109 +33026,122 @@
           "group_name": "Afwerking",
           "ingredients": [
             {
-              "name": "verse dille + bieslook",
-              "amount": "naar smaak"
-            },
-            {
-              "name": "gerookt paprikapoeder",
-              "amount": "naar smaak"
-            },
-            {
-              "name": "partje citroen",
+              "name": "kleine takjes verse dille",
               "amount": "4"
             },
             {
-              "name": "sojasaus apart",
-              "amount": "naar smaak"
+              "name": "fijngesneden bieslook",
+              "amount": "2 tl"
+            },
+            {
+              "name": "mild, ongerookt paprikapoeder (optioneel)",
+              "amount": "⅛ tl"
+            },
+            {
+              "name": "kleine citroenpartjes",
+              "amount": "4"
             }
           ]
         }
       ],
       "steps": [
         {
-          "action": "Marie Rose",
-          "description": "MINSTENS 30 MIN van tevoren maken. Alle ingrediënten mengen. Koel bewaren."
+          "action": "Marie Rose bereiden",
+          "description": "Meng de mayonaise, crème fraîche, ketchup, cognac, Worcestersaus, tabasco, citroensap, citroenrasp en witte peper tot een gladde, zijdezachte saus. Proef en stel de verhouding naar smaak bij met een beetje extra ketchup, citroensap of tabasco. Dek af en laat minimaal 30 minuten rusten in de koelkast. Proef de saus na het rusten. Voeg eventueel 1–2 tl koud water toe wanneer de saus te dik is om mooi te schenken."
         },
         {
-          "action": "IJsbergsla",
-          "description": "ijsbergsla 10 min in ijskoud water. Grondig drogen."
+          "action": "IJsbergsla voorbereiden",
+          "description": "Snijd de ijsbergsla in fijne reepjes van circa 2–3 mm. Leg deze 10 minuten in ijskoud water voor extra knapperigheid. Laat uitlekken en droog grondig met een slacentrifuge of keukenpapier."
         },
         {
-          "action": "Avocado",
-          "description": "avocado in blokjes. Direct met limoensap mengen."
-        },
-        {
-          "action": "Komkommer",
-          "description": "komkommerbrunoise droogdeppen."
+          "action": "Komkommer en bleekselderij voorbereiden",
+          "description": "Verwijder de zaadlijsten van de komkommer en snijd het vruchtvlees in fijne brunoise van circa 3 mm. Verwijder eventuele draden van de bleekselderij en snijd eveneens in fijne brunoise. Dep beide goed droog."
         },
         {
           "action": "Grapefruit fileren",
-          "description": "schil en wit vlies weg, partjes tussen de vliezen."
+          "description": "Snijd met een scherp mes de schil en het witte gedeelte van de grapefruit weg. Snijd de partjes tussen de vliezen uit. Verdeel het vruchtvlees (circa 100 g bij 4 personen) in stukjes van 1–2 cm en laat deze uitlekken op keukenpapier."
         },
         {
-          "action": "Garnalen",
-          "description": "garnalen droogdeppen op keukenpapier."
+          "action": "Avocado voorbereiden",
+          "description": "Halveer de avocado, verwijder de pit en schil en snijd het vruchtvlees in blokjes van circa 1 cm. Meng voorzichtig met het limoensap. Doe dit zo kort mogelijk voor het serveren."
         },
         {
-          "action": "Sleutelstap",
-          "description": "2/3 garnalen licht mengen met 3–4 el Marie Rose. 1/3 NATUREL bewaren."
+          "action": "Garnalen voorbereiden",
+          "description": "Controleer de Hollandse garnalen op eventuele schildrestjes en dep ze voorzichtig droog met keukenpapier. Meng tweederde van de garnalen (200 g bij 4 personen) voorzichtig met 3–4 el Marie Rose, bij meer of minder porties naar verhouding. De garnalen moeten licht omhuld zijn met saus en er niet in zwemmen. Bewaar het overige derde (100 g bij 4 personen) naturel en gekoeld."
         },
         {
-          "action": "Opbouwen",
-          "description": "ijsbergsla als basis. Avocado + komkommer + bleekselderij. Grapefruit ertussendoor. Garnalen met saus erop. Naturel garnalen bovenop. Dille + bieslook + paprikapoeder. Sojasaus apart."
+          "action": "Cocktail opbouwen",
+          "description": "Verdeel de ijsbergsla luchtig over vier gekoelde, brede cocktailglazen of champagnecoupes. Verdeel hierover de avocado, komkommer, bleekselderij en grapefruit. Schep vervolgens de garnalen met Marie Rose erop en eindig met de naturel garnalen. Druk de verschillende lagen niet aan."
+        },
+        {
+          "action": "Afwerken en serveren",
+          "description": "Garneer ieder glas met een klein takje dille, fijngesneden bieslook en eventueel een zeer klein snufje mild, ongerookt paprikapoeder. Serveer direct met een klein citroenpartje en de resterende Marie Rose in een elegant schenkkannetje. Schenk aan tafel een beetje extra saus langs de garnalen, zodat een gedeelte van de naturel garnalen zichtbaar blijft."
         }
       ],
-      "tips": [
-        "Voorbereiding: Saus minstens 30 min van tevoren: smaken moeten samensmelten. Een nacht is beter.",
-        "Grapefruit is de sleutel: snijdt door de romigheid van avocado en Marie Rose.",
-        "Niet alles mengen: naturel garnalen bovenop proeven frisser en eleganter.",
-        "Garnalen altijd droogdeppen: vochtige garnalen verdunnen de saus.",
-        "Variatie — tijgergarnaal: één grote tijgergarnaal bovenop voor luxe presentatie.",
-        "Alternatief zonder grapefruit: partje bloedsinaasappel of gewone sinaasappel.",
-        "Timing: vis en zeevruchten pas op het allerlaatste moment garen of opmaken. Liever iets korter dan iets langer — restwarmte doet meer dan je denkt."
-      ],
+      "chef_tip": "Ingrediënten – Kwaliteit van de garnalen: Gebruik hoogwaardige, bij voorkeur vers gepelde Hollandse garnalen. Vermijd garnalen die veel vocht loslaten of sterk naar conserveermiddelen smaken.\n\nPresentatie – Gekoelde glazen: Zet de cocktailglazen minimaal 20 minuten vooraf in de koelkast. Dit zorgt voor een frisse, professionele presentatie.\n\nTechniek – Droge ingrediënten: Dep niet alleen de garnalen, maar ook de ijsbergsla, komkommer, bleekselderij en grapefruit goed droog. Overtollig vocht verdunt de Marie Rose.\n\nTechniek – Grapefruit zorgvuldig doseren: Gebruik kleine stukjes grapefruit. Het fruit moet de romigheid van de avocado en cocktailsaus doorbreken, zonder de garnalensmaak te overheersen.\n\nMise-en-place – Avocado op het laatste moment: Snijd de avocado vlak voor het opmaken. Het limoensap helpt verkleuring tegen te gaan, maar voorkomt deze niet volledig.\n\nMise-en-place – Saus vooraf bereiden: Maak de Marie Rose minimaal 30 minuten en bij voorkeur enkele uren van tevoren. Zo krijgen de verschillende smaken de gelegenheid samen te komen.\n\nTechniek – De juiste sausdikte: De Marie Rose moet dik vloeibaar zijn. Voeg eventueel 1–2 tl koud water toe wanneer de saus te stevig is om elegant te schenken.\n\nTechniek – Niet alle garnalen mengen: Houd een derde van de Hollandse garnalen naturel. Hierdoor blijft hun oorspronkelijke zilte, lichtzoete smaak goed herkenbaar.\n\nPresentatie – Luchtig opbouwen: Druk de ingrediënten niet aan. Juist de combinatie van knapperige sla, romige avocado, sappige grapefruit en zachte garnalen maakt deze cocktail bijzonder.\n\nPresentatie – Het juiste glas: Gebruik een brede cocktailcoupe in plaats van een hoog, smal glas. Zo kun je de verschillende ingrediënten gemakkelijk in één hap combineren.\n\nAlternatief – Zonder grapefruit: Gebruik eventueel bloedsinaasappel voor een iets zoetere, minder bittere variant.\n\nVariatie – Extra luxe: Garneer iedere cocktail eventueel met ½ tl foreleitjes. De kleine eitjes geven een subtiele zilte smaak, een verrassende textuur en een elegante uitstraling.",
+      "wine": {
+        "naam": "Chablis AOC",
+        "druif": "Chardonnay",
+        "toelichting": "Een frisse, niet nadrukkelijk houtgerijpte Chablis sluit uitstekend aan bij het zilte, lichtzoete karakter van Hollandse garnalen. De levendige zuren vormen een tegenwicht voor de romige combinatie van mayonaise, crème fraîche en avocado, terwijl de citrusaroma's aansluiten bij de roze grapefruit en citroenrasp in de Marie Rose. De mineraliteit ondersteunt het maritieme karakter van het gerecht zonder de delicate garnalensmaak te overheersen. Kies een Chablis met voldoende fruit en enige rondeur, zodat de wijn niet te schraal of te zuur overkomt naast de grapefruit en lichtzoete cocktailsaus. Serveertemperatuur: 10–11 °C..",
+        "alternatief": "Champagne Brut Rosé, of een Muscadet Sèvre et Maine sur Lie"
+      },
       "wines": [
         {
           "type": "aanbevolen",
           "naam": "Chablis AOC",
           "druif": "Chardonnay",
-          "smaakprofiel": "Droog, strak, mineraal, citrus, groene appel, krijtig",
-          "omschrijving": "Droog, strak, uitgesproken mineraal, citrus, lichte krijtachtige afdronk.",
-          "waarom_werkt_dit": "Krijtachtige mineraliteit resoneert direct met de zilte Hollandse garnalen. Strakke zuren snijden door de romige Marie Rose. Geen hout — alleen frisheid en diepte. Serveer gekoeld op 10°C."
+          "smaakprofiel": "Herkomst: Bourgogne, Frankrijk. Smaakprofiel: droog, mineraal, citrus, groene appel en krijtachtige tonen.",
+          "omschrijving": "Een frisse, niet nadrukkelijk houtgerijpte Chablis sluit uitstekend aan bij het zilte, lichtzoete karakter van Hollandse garnalen. De levendige zuren vormen een tegenwicht voor de romige combinatie van mayonaise, crème fraîche en avocado, terwijl de citrusaroma's aansluiten bij de roze grapefruit en citroenrasp in de Marie Rose.",
+          "waarom_werkt_dit": "De mineraliteit ondersteunt het maritieme karakter van het gerecht zonder de delicate garnalensmaak te overheersen. Kies een Chablis met voldoende fruit en enige rondeur, zodat de wijn niet te schraal of te zuur overkomt naast de grapefruit en lichtzoete cocktailsaus.",
+          "serveertemperatuur": "Serveertemperatuur: 10–11 °C."
+        },
+        {
+          "type": "alternatief",
+          "naam": "Champagne Brut Rosé",
+          "druif": "Pinot Noir, Chardonnay en/of Meunier",
+          "smaakprofiel": "Herkomst: Champagne, Frankrijk. Smaakprofiel: droog, verfijnd rood fruit, citrus, brioche en fijne mousse.",
+          "omschrijving": "De subtiele aroma's van aardbei, framboos en rode bes sluiten prachtig aan bij het lichtzoete karakter van de Hollandse garnalen en de ketchup in de Marie Rose. De frisse zuren houden het gerecht levendig, terwijl de fijne mousse het gehemelte verfrist na iedere hap van de romige saus en avocado.",
+          "waarom_werkt_dit": "De combinatie van rood fruit, citrus en subtiele gisttonen geeft de klassieke garnalencocktail bovendien een feestelijk, gastronomisch karakter. Kies een elegante, fruitgedreven Brut Rosé zonder overdreven scherpe zuren.",
+          "serveertemperatuur": "Serveertemperatuur: 8–10 °C."
         },
         {
           "type": "alternatief",
           "naam": "Muscadet Sèvre et Maine sur Lie",
           "druif": "Melon de Bourgogne",
-          "smaakprofiel": "Droog, licht ziltig, citrus, fris, licht gistig",
-          "omschrijving": "Een maritieme Loire-wijn die zeer goed werkt bij schelpdieren en zilte gerechten.",
-          "waarom_werkt_dit": "De strakke citrus en zilte mineraliteit werken als een frisse snede door schaal- en schelpdier, boter of groene jus. De wijn snijdt door romigheid en zout, maar laat de zachte melk- of eitoon intact."
-        },
-        {
-          "type": "alternatief",
-          "naam": "Cava Brut Rosé Reserva — Penedès, Spanje",
-          "druif": "Trepat, Garnacha en/of Pinot Noir",
-          "smaakprofiel": "Droog, rood fruit, citrus, fijne mousse",
-          "omschrijving": "Een rosé-Cava past veel beter bij grapefruit, Marie Rose en garnalen dan gewone Champagne.",
-          "waarom_werkt_dit": "Rood fruit sluit aan op cocktailsaus, citrus pakt grapefruit op, en de mousse houdt avocado en mayo licht."
+          "smaakprofiel": "Herkomst: Loire, Frankrijk. Smaakprofiel: droog, licht ziltig, citrus, groene appel en subtiele gisttonen.",
+          "omschrijving": "Het maritieme karakter van Muscadet sluit van nature uitstekend aan bij Hollandse garnalen. De frisse zuren zorgen voor balans tegenover de romigheid van de Marie Rose en avocado, terwijl de subtiele zilte en minerale tonen de natuurlijke smaak van de garnalen benadrukken.",
+          "waarom_werkt_dit": "De rijping op de fijne gistcellen geeft de wijn extra textuur en enige rondeur, waardoor hij voldoende gewicht heeft voor deze rijkere garnalencocktail. Een uitstekende, betaalbare combinatie, vooral wanneer de grapefruit zorgvuldig wordt gedoseerd.",
+          "serveertemperatuur": "Serveertemperatuur: 9–10 °C."
         }
       ],
-      "wine": {
-        "naam": "Chablis AOC",
-        "druif": "Chardonnay",
-        "toelichting": "Krijtachtige mineraliteit resoneert direct met de zilte Hollandse garnalen. Strakke zuren snijden door de romige Marie Rose. Geen hout — alleen frisheid en diepte. Serveer gekoeld op 10°C.",
-        "alternatief": "Muscadet Sèvre et Maine sur Lie — Droog, licht ziltig, citrus, fris, licht gistig; Cava Brut Rosé Reserva — Penedès, Spanje — Droog, rood fruit, citrus, fijne mousse"
-      },
-      "tips_full": [
-        "Voorbereiding: Saus minstens 30 min van tevoren: smaken moeten samensmelten. Een nacht is beter.",
-        "Grapefruit is de sleutel: snijdt door de romigheid van avocado en Marie Rose.",
-        "Niet alles mengen: naturel garnalen bovenop proeven frisser en eleganter.",
-        "Garnalen altijd droogdeppen: vochtige garnalen verdunnen de saus.",
-        "Variatie — tijgergarnaal: één grote tijgergarnaal bovenop voor luxe presentatie.",
-        "Alternatief zonder grapefruit: partje bloedsinaasappel of gewone sinaasappel.",
-        "Timing: vis en zeevruchten pas op het allerlaatste moment garen of opmaken. Liever iets korter dan iets langer — restwarmte doet meer dan je denkt."
+      "tips": [
+        "Ingrediënten – Kwaliteit van de garnalen: Gebruik hoogwaardige, bij voorkeur vers gepelde Hollandse garnalen. Vermijd garnalen die veel vocht loslaten of sterk naar conserveermiddelen smaken.",
+        "Presentatie – Gekoelde glazen: Zet de cocktailglazen minimaal 20 minuten vooraf in de koelkast. Dit zorgt voor een frisse, professionele presentatie.",
+        "Techniek – Droge ingrediënten: Dep niet alleen de garnalen, maar ook de ijsbergsla, komkommer, bleekselderij en grapefruit goed droog. Overtollig vocht verdunt de Marie Rose.",
+        "Techniek – Grapefruit zorgvuldig doseren: Gebruik kleine stukjes grapefruit. Het fruit moet de romigheid van de avocado en cocktailsaus doorbreken, zonder de garnalensmaak te overheersen.",
+        "Mise-en-place – Avocado op het laatste moment: Snijd de avocado vlak voor het opmaken. Het limoensap helpt verkleuring tegen te gaan, maar voorkomt deze niet volledig.",
+        "Mise-en-place – Saus vooraf bereiden: Maak de Marie Rose minimaal 30 minuten en bij voorkeur enkele uren van tevoren. Zo krijgen de verschillende smaken de gelegenheid samen te komen.",
+        "Techniek – De juiste sausdikte: De Marie Rose moet dik vloeibaar zijn. Voeg eventueel 1–2 tl koud water toe wanneer de saus te stevig is om elegant te schenken.",
+        "Techniek – Niet alle garnalen mengen: Houd een derde van de Hollandse garnalen naturel. Hierdoor blijft hun oorspronkelijke zilte, lichtzoete smaak goed herkenbaar.",
+        "Presentatie – Luchtig opbouwen: Druk de ingrediënten niet aan. Juist de combinatie van knapperige sla, romige avocado, sappige grapefruit en zachte garnalen maakt deze cocktail bijzonder.",
+        "Presentatie – Het juiste glas: Gebruik een brede cocktailcoupe in plaats van een hoog, smal glas. Zo kun je de verschillende ingrediënten gemakkelijk in één hap combineren.",
+        "Alternatief – Zonder grapefruit: Gebruik eventueel bloedsinaasappel voor een iets zoetere, minder bittere variant.",
+        "Variatie – Extra luxe: Garneer iedere cocktail eventueel met ½ tl foreleitjes. De kleine eitjes geven een subtiele zilte smaak, een verrassende textuur en een elegante uitstraling."
       ],
-      "chef_tip": "Voorbereiding: Saus minstens 30 min van tevoren: smaken moeten samensmelten. Een nacht is beter.\n\nGrapefruit is de sleutel: snijdt door de romigheid van avocado en Marie Rose.\n\nNiet alles mengen: naturel garnalen bovenop proeven frisser en eleganter.\n\nGarnalen altijd droogdeppen: vochtige garnalen verdunnen de saus.\n\nVariatie — tijgergarnaal: één grote tijgergarnaal bovenop voor luxe presentatie.\n\nAlternatief zonder grapefruit: partje bloedsinaasappel of gewone sinaasappel.\n\nTiming: vis en zeevruchten pas op het allerlaatste moment garen of opmaken. Liever iets korter dan iets langer — restwarmte doet meer dan je denkt."
+      "tips_full": [
+        "Ingrediënten – Kwaliteit van de garnalen: Gebruik hoogwaardige, bij voorkeur vers gepelde Hollandse garnalen. Vermijd garnalen die veel vocht loslaten of sterk naar conserveermiddelen smaken.",
+        "Presentatie – Gekoelde glazen: Zet de cocktailglazen minimaal 20 minuten vooraf in de koelkast. Dit zorgt voor een frisse, professionele presentatie.",
+        "Techniek – Droge ingrediënten: Dep niet alleen de garnalen, maar ook de ijsbergsla, komkommer, bleekselderij en grapefruit goed droog. Overtollig vocht verdunt de Marie Rose.",
+        "Techniek – Grapefruit zorgvuldig doseren: Gebruik kleine stukjes grapefruit. Het fruit moet de romigheid van de avocado en cocktailsaus doorbreken, zonder de garnalensmaak te overheersen.",
+        "Mise-en-place – Avocado op het laatste moment: Snijd de avocado vlak voor het opmaken. Het limoensap helpt verkleuring tegen te gaan, maar voorkomt deze niet volledig.",
+        "Mise-en-place – Saus vooraf bereiden: Maak de Marie Rose minimaal 30 minuten en bij voorkeur enkele uren van tevoren. Zo krijgen de verschillende smaken de gelegenheid samen te komen.",
+        "Techniek – De juiste sausdikte: De Marie Rose moet dik vloeibaar zijn. Voeg eventueel 1–2 tl koud water toe wanneer de saus te stevig is om elegant te schenken.",
+        "Techniek – Niet alle garnalen mengen: Houd een derde van de Hollandse garnalen naturel. Hierdoor blijft hun oorspronkelijke zilte, lichtzoete smaak goed herkenbaar.",
+        "Presentatie – Luchtig opbouwen: Druk de ingrediënten niet aan. Juist de combinatie van knapperige sla, romige avocado, sappige grapefruit en zachte garnalen maakt deze cocktail bijzonder.",
+        "Presentatie – Het juiste glas: Gebruik een brede cocktailcoupe in plaats van een hoog, smal glas. Zo kun je de verschillende ingrediënten gemakkelijk in één hap combineren.",
+        "Alternatief – Zonder grapefruit: Gebruik eventueel bloedsinaasappel voor een iets zoetere, minder bittere variant.",
+        "Variatie – Extra luxe: Garneer iedere cocktail eventueel met ½ tl foreleitjes. De kleine eitjes geven een subtiele zilte smaak, een verrassende textuur en een elegante uitstraling."
+      ]
     },
     {
       "title": "Koude doperwten-muntsoep in glas met room-yoghurt en muntblaadjesolie",
