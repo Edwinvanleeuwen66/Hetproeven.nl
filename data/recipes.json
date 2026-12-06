@@ -6762,7 +6762,7 @@
             },
             {
               "name": "kleine bosui/cebolleta, zeer fijn",
-              "amount": "1"
+              "amount": "½"
             }
           ]
         },
@@ -6771,7 +6771,7 @@
           "ingredients": [
             {
               "name": "mayonaise",
-              "amount": "60 g"
+              "amount": "5 el"
             },
             {
               "name": "Dijonmosterd",
@@ -6796,7 +6796,7 @@
             },
             {
               "name": "bieslook, fijngehakt",
-              "amount": "3 el"
+              "amount": "1 el"
             },
             {
               "name": "goede olijfolie",
@@ -6808,59 +6808,66 @@
       "steps": [
         {
           "action": "Prei blancheren",
-          "description": "Snijd de prei fijn, blancheer circa 2-3 minuten in licht gezouten water tot hij net zacht is. Koel direct terug in ijswater, laat zeer goed uitlekken en dep/droog de prei grondig voordat de salade wordt gemengd."
+          "description": "Blancheer de fijngesneden prei 2–3 minuten in lichtgezouten water totdat hij net zacht is, maar nog enige beet heeft. Giet af in een fijne zeef, schud het overtollige water eruit en spreid de prei uit op een groot bord. Laat volledig afkoelen en uitdampen.",
+          "number": 1
         },
         {
           "action": "Snijtechniek",
-          "description": "Hak de uitgelekte prei nog iets fijner. Snijd de ham in kleine blokjes. Hak de eieren zeer fijn of rasp ze fijn. Snijd de bosui zeer fijn."
+          "description": "Hak de afgekoelde prei nog iets fijner. Snijd de ham in kleine blokjes. Hak de eieren zeer fijn of rasp ze fijn. Snijd de bosui zeer fijn.",
+          "number": 2
         },
         {
           "action": "Dressing en mengen",
-          "description": "Meng mayonaise, Dijonmosterd en sherryazijn of citroensap tot een gladde dressing. Meng eerst prei, ham, ei en bosui. Voeg de dressing geleidelijk toe en breng op smaak met zout en peper. Zet minstens 1 uur koud."
+          "description": "Meng de mayonaise, Dijonmosterd en sherryazijn of citroensap tot een gladde dressing. Meng eerst de prei, ham, ei en bosui. Voeg de dressing geleidelijk toe, in kleine delen, en meng na elke toevoeging tot de salade net bindt en romig wordt zonder los te laten. Breng op smaak met zout en peper en proef en stel de verhouding mayonaise, mosterd en azijn naar smaak bij. Dek af en laat minstens 1 uur koud rusten, zodat de smaken samensmelten en de salade stevig wordt.",
+          "number": 3
+        },
+        {
+          "action": "Brood roosteren",
+          "description": "Rooster de sneetjes stokbrood tot ze goudbruin en krokant zijn. Laat ze kort afkoelen op een rooster, zodat ze krokant blijven. Beleg het brood pas vlak voor het serveren, anders trekt het vocht uit de salade erin.",
+          "number": 4
         },
         {
           "action": "Beleg en serveer",
-          "description": "Rooster het brood licht. Schep een royale dot preisalade op elk sneetje. Werk af met een beetje bieslook en enkele druppels olijfolie. Serveer koud."
-        },
-        {
-          "action": "Opbouw en presentatie",
-          "description": "Schep de preisalade in een royale, ietwat hoge dot op het brood in plaats van plat uit te strijken — dat geeft het pintxo meer hoogte."
-        },
-        {
-          "action": "Waarom dit werkt",
-          "description": "Door de prei kort te blancheren en daarna grondig uit te lekken en droog te deppen, blijft de salade romig zonder waterig te worden — natte prei is de meest voorkomende oorzaak van een papperig pintxo. Het fijngehakte of fijngeraspte ei mengt door de salade voor romigheid en binding, zonder als grove losse stukken te domineren. Ham en bosui geven een hartige, frisse tegenhanger aan de zachte prei."
+          "description": "Schep een royale, ietwat hoge dot preisalade op elk sneetje in plaats van plat uit te strijken: dat geeft het pintxo hoogte. Werk af met de fijngehakte bieslook en enkele druppels olijfolie. Serveer koel.",
+          "number": 5
         }
       ],
-      "chef_tip": "Het goed uitlekken van de prei is de belangrijkste stap — natte prei geeft een waterige, minder romige salade.\n\nTechniek: blancheer de prei kort, 2-3 minuten, tot net zacht maar nog fris. Spoel daarna direct koud af, laat goed uitlekken en dep droog.\n\nPresentatie: schep de preisalade in een royale, ietwat hoge dot op het brood in plaats van plat uit te strijken.\n\nHam: gebruik een goede gekookte ham (jamón cocido) — dat is de basis van deze pintxo, geen gerookte ham of casselerrib nodig.",
+      "chef_tip": "Preikeuze: Gebruik bij voorkeur jonge, dunne preien. Deze zijn doorgaans malser, zoeter en minder vezelig dan dikke preien.\n\nHamkwaliteit: Kies een hoogwaardige jamón cocido met een hoog vleespercentage en weinig toegevoegd water. Vermijd sterk gerookte ham.\n\nExtra romigheid: Prak eventueel één gekookte eidooier door de mayonaise voor een vollere, zachtere dressing.\n\nBaskische variant: Vervang de gekookte ham eventueel door fijngehakte surimi voor een variant die je eveneens in Spaanse pintxobars tegenkomt.\n\nFrisse smaaknuance: Een klein beetje fijn geraspte citroenschil geeft de salade extra frisheid zonder de dressing zuurder of dunner te maken.\n\nVoorbereiden: De preisalade kan uitstekend een dag van tevoren worden gemaakt en afgedekt in de koelkast worden bewaard.\n\nServeertemperatuur: Haal de salade ongeveer 15 minuten voor het serveren uit de koelkast. IJskoude salade geeft minder smaak vrij.",
       "wines": [
         {
           "type": "aanbevolen",
           "naam": "Txakoli",
           "druif": "Hondarrabi Zuri",
-          "smaakprofiel": "Kurkdroog, groene appel, citroen, witte bloemen, uitgesproken frisheid, zilt-minerale afdronk en soms een heel lichte natuurlijke prikkel.",
-          "omschrijving": "",
-          "waarom_werkt_dit": "Txakoli is de meest logische regionale match. De hoge frisheid snijdt door mayonaise en eidooier, terwijl het zilt-minerale karakter mooi aansluit op de gekookte ham. Groene appel en citrus houden de zachte, lichtzoete smaak van de prei levendig.",
+          "smaakprofiel": "Herkomst: Baskenland, Spanje. Druif: Hondarrabi Zuri. Smaakprofiel: Kurkdroog, groene appel, citroen, witte bloemen, uitgesproken frisheid, zilt-minerale afdronk en soms een heel lichte natuurlijke prikkel.",
+          "omschrijving": "Aroma: groene appel, citroen en witte bloemen, met een zilte zeebries. Smaak en structuur: kurkdroog, licht en uitgesproken fris, met een zilt-minerale afdronk en soms een heel lichte natuurlijke prikkel.",
+          "waarom_werkt_dit": "Txakoli is de meest logische regionale match. De hoge frisheid snijdt door mayonaise en eidooier, terwijl het zilt-minerale karakter mooi aansluit op de gekookte ham. Groene appel en citrus houden de zachte, lichtzoete smaak van de prei levendig. Als Baskische streekwijn bij een Baskische pintxo is dit de klassieke keuze in de pintxobars van Bilbao en San Sebastián.",
           "serveertemperatuur": "Serveer rond 8-10°C."
         },
         {
           "type": "alternatief",
           "naam": "Cava Brut",
           "druif": "Xarel·lo, Macabeo en Parellada",
-          "smaakprofiel": "Droog, citroen, groene appel, lichte amandel/brioche en fijne mousse.",
-          "omschrijving": "",
-          "waarom_werkt_dit": "De mousse maakt de romige salade lichter en verfrist na mayonaise en ei. Citrus geeft spanning aan de zachte prei, terwijl de subtiele broodtoon juist mooi aansluit bij het geroosterde stokbrood.",
+          "smaakprofiel": "Herkomst: Penedès, Spanje. Druif: Xarel·lo, Macabeo en Parellada. Smaakprofiel: Droog, citroen, groene appel, lichte amandel/brioche en fijne mousse.",
+          "omschrijving": "Aroma: citroen, groene appel en een toets van amandel en brioche. Smaak en structuur: droog en fris met een fijne, romige mousse en een schone afdronk.",
+          "waarom_werkt_dit": "De mousse maakt de romige salade lichter en verfrist na mayonaise en ei. Citrus geeft spanning aan de zachte prei, terwijl de subtiele broodtoon juist mooi aansluit bij het geroosterde stokbrood. Kies een Brut in plaats van Brut Nature, zodat de wijn naast de mayonaise niet te scherp wordt.",
           "serveertemperatuur": "Serveer rond 7-9°C."
         },
         {
           "type": "meest-toegankelijk",
           "naam": "Albariño — Rías Baixas",
           "druif": "Albariño",
-          "smaakprofiel": "Droog, limoen en citroen, witte perzik, bloesem en een frisse zilt-minerale afdronk.",
-          "omschrijving": "",
-          "waarom_werkt_dit": "Albariño combineert levendige zuren met iets meer aromatische ronding dan Txakoli. Citrus houdt de mayo en het ei fris, de lichte perziktoon sluit aan op de zachte prei en het zilte karakter ondersteunt de ham zonder het pintxo zwaarder te maken.",
+          "smaakprofiel": "Herkomst: Rías Baixas, Galicië, Spanje. Druif: Albariño. Smaakprofiel: Droog, limoen en citroen, witte perzik, bloesem en een frisse zilt-minerale afdronk.",
+          "omschrijving": "Aroma: limoen, citroen, witte perzik en bloesem. Smaak en structuur: droog en levendig, iets ronder en aromatischer dan Txakoli, met een frisse, zilt-minerale afdronk.",
+          "waarom_werkt_dit": "Albariño combineert levendige zuren met iets meer aromatische ronding dan Txakoli. Citrus houdt de mayo en het ei fris, de lichte perziktoon sluit aan op de zachte prei en het zilte karakter ondersteunt de ham zonder het pintxo zwaarder te maken. Een goede keuze voor wie een iets zachtere, geurige witte wijn prefereert.",
           "serveertemperatuur": "Serveer rond 8-10°C."
         }
-      ]
+      ],
+      "wine": {
+        "naam": "Txakoli",
+        "druif": "Hondarrabi Zuri",
+        "toelichting": "Aroma: groene appel, citroen en witte bloemen, met een zilte zeebries. Smaak en structuur: kurkdroog, licht en uitgesproken fris, met een zilt-minerale afdronk en soms een heel lichte natuurlijke prikkel. Txakoli is de meest logische regionale match. De hoge frisheid snijdt door mayonaise en eidooier, terwijl het zilt-minerale karakter mooi aansluit op de gekookte ham. Groene appel en citrus houden de zachte, lichtzoete smaak van de prei levendig. Als Baskische streekwijn bij een Baskische pintxo is dit de klassieke keuze in de pintxobars van Bilbao en San Sebastián. Serveer rond 8-10°C.",
+        "alternatief": "Cava Brut of Albariño — Rías Baixas"
+      }
     },
     {
       "title": "Ensalada de pulpo in glaasje — Michelin niveau octopuspintxo",
