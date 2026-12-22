@@ -32153,35 +32153,39 @@
       "chef_tip": "Kern verwijderen is verplicht: bevat de meeste bitterheid.\n\nKoken zonder deksel: bittere dampen ontsnappen via stoom. Met deksel kondenseren ze terug.\n\nAppel is essentieel: neutraliseert bitterheid op een natuurlijke manier.\n\nGekaramelliseerde: Gekaramelliseerde strips vlak voor serveren: verliest crunch bij lang wachten.\n\nVariatie — waterkers: vervang helft witlof door waterkers voor een frisser karakter.\n\nAlternatief — prei: vervang helft witlof door prei voor mildere, toegankelijkere versie.\n\nTextuur: mix de soep minimaal 2 minuten op hoge stand en zeef hem voor een restaurantgladde structuur. Dat maakt meer verschil dan extra room."
     },
     {
-      "title": "Bouillabaisse à la Marseillaise — met diepe visbouillon, rouille en krokante stokbroodschijfjes",
+      "title": "Bouillabaisse à la Marseillaise — met diepe visbouillon, saffraanrouille en krokant stokbrood",
       "slug": "bouillabaisse-marseillaise-rouille",
       "location": "Marseille",
-      "time": "90 min actief + 50 min bouillon",
-      "servings": "4 hoofdgerechten",
+      "time": "50 min actief, circa 75 min trekken en garen (deels overlappend)",
+      "servings": "4 personen",
       "difficulty": "Meesterkok",
       "keuken": "Frans",
       "categorie": "vis-zeevruchten",
       "image": "/assets/images/bouillabaisse-marseillaise-rouille.jpg",
-      "short_description": "De koningin van de Provençaalse keuken met werkelijk diepe smaak. Aangebakken visgraten, Pastis, gekaramelliseerde tomatenpuree en sinaasappelschil. Saffraan in twee fasen. Aan tafel ingeschonken.",
-      "description": "De koningin van de Provençaalse keuken met werkelijk diepe smaak. Aangebakken visgraten, Pastis, gekaramelliseerde tomatenpuree en sinaasappelschil. Het grote geheim: grof blenden vóór het zeven voor maximale smaakonttrekking. Saffraan in twee fasen. Aan tafel ingeschonken.",
+      "short_description": "Intense, goudoranje visbouillon met gefaseerd gepocheerde vis en schaaldieren, saffraanrouille en krokante stokbroodschijfjes.",
+      "description": "De koningin van de Provençaalse keuken, met een intense, goudoranje visbouillon waarin aangebakken visgraten, gekaramelliseerde tomatenpuree, venkel, Pastis, sinaasappelschil en saffraan samenkomen. De groenten worden na het trekken kort geblend en zorgvuldig gezeefd, waardoor de bouillon een uitzonderlijk volle, natuurlijke structuur krijgt. Verschillende soorten vis en schaaldieren worden gefaseerd in de bouillon gepocheerd. Aan tafel wordt de geurige bouillon over de vis geschonken, begeleid door huisgemaakte saffraanrouille en krokante, met knoflook ingewreven stokbroodschijfjes.",
       "ingredient_groups": [
         {
-          "group_name": "Voor de bouillon",
+          "group_name": "Visbouillon",
           "ingredients": [
             {
-              "name": "goede visfond of visbouillon (kant-en-klaar, bijv. van de viswinkel, in blik of zelfgemaakt)",
+              "name": "goede visfond of krachtige visbouillon",
               "amount": "1,5 l"
+            },
+            {
+              "name": "visgraten en viskoppen van witvis, zonder kieuwen",
+              "amount": "500 g"
             },
             {
               "name": "olijfolie",
               "amount": "3 el"
             },
             {
-              "name": "ui",
+              "name": "grote ui",
               "amount": "1"
             },
             {
-              "name": "prei",
+              "name": "prei, alleen het witte en lichtgroene gedeelte",
               "amount": "1"
             },
             {
@@ -32193,8 +32197,8 @@
               "amount": "½ tl"
             },
             {
-              "name": "teentjes knoflook",
-              "amount": "4"
+              "name": "knoflook",
+              "amount": "4 teentjes"
             },
             {
               "name": "tomatenpuree",
@@ -32205,104 +32209,40 @@
               "amount": "3"
             },
             {
-              "name": "Pastis",
-              "amount": "80 ml"
+              "name": "pastis",
+              "amount": "50 ml"
             },
             {
               "name": "droge witte wijn",
               "amount": "150 ml"
             },
             {
-              "name": "sinaasappelschil + laurier + tijm + peterseliesteeltjes + peperkorrels",
-              "amount": "naar smaak"
+              "name": "reepjes sinaasappelschil van circa 5 cm, zonder wit",
+              "amount": "2"
             },
             {
-              "name": "saffraan fase 1",
-              "amount": "8–10 draadjes"
+              "name": "laurierblaadjes",
+              "amount": "2"
             },
             {
-              "name": "snuf cayennepeper + zout",
-              "amount": "naar smaak"
-            }
-          ]
-        },
-        {
-          "group_name": "Vis en schaaldieren",
-          "ingredients": [
-            {
-              "name": "zeeduivel, in stukken van 4 cm",
-              "amount": "350 g"
+              "name": "tijm",
+              "amount": "3 takjes"
             },
             {
-              "name": "zeebaars of rode poon, in stukken",
-              "amount": "300 g"
+              "name": "peterseliesteeltjes",
+              "amount": "6"
             },
             {
-              "name": "kabeljauw of heek",
-              "amount": "250 g"
+              "name": "zwarte peperkorrels",
+              "amount": "½ tl"
             },
             {
-              "name": "gambas, half gepeld",
-              "amount": "12"
+              "name": "saffraandraadjes",
+              "amount": "¼ tl"
             },
             {
-              "name": "Zeeuwse mosselen",
-              "amount": "400 g"
-            }
-          ]
-        },
-        {
-          "group_name": "Voor de aardappelgarnering",
-          "ingredients": [
-            {
-              "name": "kleine vastkokende aardappelen, in schijfjes",
-              "amount": "4"
-            }
-          ]
-        },
-        {
-          "group_name": "Saffraan fase 2",
-          "ingredients": [
-            {
-              "name": "saffraan",
-              "amount": "8–10 draadjes"
-            },
-            {
-              "name": "citroensap + olijfolie + venkelgroen",
-              "amount": "1 tl"
-            }
-          ]
-        },
-        {
-          "group_name": "Rouille",
-          "ingredients": [
-            {
-              "name": "kleine aardappel (apart gekookt, zie stap \"Rouille-aardappel koken\")",
-              "amount": "1"
-            },
-            {
-              "name": "knoflookteentjes",
-              "amount": "4"
-            },
-            {
-              "name": "eidooier",
-              "amount": "1"
-            },
-            {
-              "name": "Dijonmosterd",
-              "amount": "1 tl"
-            },
-            {
-              "name": "sambal (bijv. sambal oelek)",
-              "amount": "1 tl"
-            },
-            {
-              "name": "saffraan",
-              "amount": "snuf"
-            },
-            {
-              "name": "olijfolie",
-              "amount": "120 ml"
+              "name": "cayennepeper",
+              "amount": "snufje"
             },
             {
               "name": "zout",
@@ -32311,18 +32251,126 @@
           ]
         },
         {
-          "group_name": "Stokbroodschijfjes",
+          "group_name": "Vis en schaaldieren",
           "ingredients": [
             {
-              "name": "stokbrood, schuin gesneden",
-              "amount": ""
+              "name": "zeeduivel, in stukken van circa 4 cm",
+              "amount": "350 g"
+            },
+            {
+              "name": "zeebaars of rode poon, in grove stukken",
+              "amount": "300 g"
+            },
+            {
+              "name": "heek of kabeljauw, in grove stukken",
+              "amount": "250 g"
+            },
+            {
+              "name": "rauwe gamba’s, gepeld met de staart eraan en zonder darmkanaal",
+              "amount": "12"
+            },
+            {
+              "name": "zeeuwse mosselen",
+              "amount": "400 g"
+            }
+          ]
+        },
+        {
+          "group_name": "Aardappelgarnering",
+          "ingredients": [
+            {
+              "name": "kleine vastkokende aardappelen",
+              "amount": "4"
+            }
+          ]
+        },
+        {
+          "group_name": "Laatste afwerking",
+          "ingredients": [
+            {
+              "name": "saffraandraadjes",
+              "amount": "¼ tl"
+            },
+            {
+              "name": "citroensap",
+              "amount": "1 tl"
+            },
+            {
+              "name": "extra vierge olijfolie",
+              "amount": "1 el"
+            },
+            {
+              "name": "fijngehakt venkelgroen",
+              "amount": "1 el"
+            }
+          ]
+        },
+        {
+          "group_name": "Saffraanrouille",
+          "ingredients": [
+            {
+              "name": "kleine kruimige aardappel",
+              "amount": "1"
+            },
+            {
+              "name": "knoflook",
+              "amount": "3 teentjes"
+            },
+            {
+              "name": "eidooier, bij voorkeur gepasteuriseerd",
+              "amount": "1"
+            },
+            {
+              "name": "Dijonmosterd",
+              "amount": "1 tl"
+            },
+            {
+              "name": "zeer fijn gepureerde geroosterde rode paprika, goed uitgelekt",
+              "amount": "1 el"
+            },
+            {
+              "name": "cayennepeper",
+              "amount": "¼ tl"
+            },
+            {
+              "name": "saffraandraadjes",
+              "amount": "flinke snuf"
+            },
+            {
+              "name": "zonnebloemolie",
+              "amount": "80 ml"
+            },
+            {
+              "name": "milde olijfolie",
+              "amount": "40 ml"
+            },
+            {
+              "name": "citroensap",
+              "amount": "1 tl"
+            },
+            {
+              "name": "warme visbouillon",
+              "amount": "1 el"
+            },
+            {
+              "name": "zout",
+              "amount": "naar smaak"
+            }
+          ]
+        },
+        {
+          "group_name": "Krokante stokbroodschijfjes",
+          "ingredients": [
+            {
+              "name": "stokbrood",
+              "amount": "½"
             },
             {
               "name": "olijfolie",
-              "amount": "naar smaak"
+              "amount": "2 el"
             },
             {
-              "name": "teentje knoflook (inwrijven)",
+              "name": "teentje knoflook",
               "amount": "1"
             }
           ]
@@ -32330,69 +32378,92 @@
       ],
       "steps": [
         {
+          "number": 1,
+          "action": "Visgraten en viskoppen aanbraden",
+          "description": "Spoel de visgraten en viskoppen kort onder koud water en dep ze zorgvuldig droog. Controleer of alle kieuwen verwijderd zijn; deze kunnen een bittere smaak veroorzaken. Verhit de olijfolie in een grote soeppan en bak de graten en koppen gedurende 6–8 minuten op middelhoog tot hoog vuur tot ze licht goudbruin kleuren. Laat ze niet donker verbranden. Neem ze uit de pan en bewaar ze. Ook bij gebruik van kant-en-klare visfond zorgt deze stap voor aanzienlijk meer diepte en een natuurlijke vissmaak."
+        },
+        {
+          "number": 2,
           "action": "Aromaten aanfruiten",
-          "description": "Verhit de olijfolie in een grote soeppan. Fruit de ui, prei, venkel en venkelzaad 8-10 minuten op middelhoog vuur tot zacht. Voeg de knoflook en tomatenpuree toe en bak 2 minuten mee tot de tomatenpuree licht karamelliseert."
+          "description": "Snijd de ui, prei en venkel grof. Kneus het venkelzaad licht in een vijzel. Fruit de groenten en het venkelzaad in dezelfde pan gedurende 8–10 minuten op middelhoog vuur. Voeg de fijngesneden knoflook toe en bak 1 minuut mee. Voeg vervolgens de tomatenpuree toe en bak deze 2–3 minuten totdat hij donkerrood kleurt en zijn rauwe, zure smaak verliest."
         },
         {
-          "action": "Blussen en bouillon opbouwen",
-          "description": "Blus af met de Pastis en laat kort inkoken. Voeg de witte wijn toe en laat grotendeels inkoken. Voeg de tomaten, de kruiden (sinaasappelschil, laurier, tijm, peterseliesteeltjes, peperkorrels), de saffraan (fase 1) en de visfond toe. Breng aan de kook en laat 30-40 minuten zachtjes trekken zonder deksel. Gebruik deze tijd om de rouille te maken (volgende twee stappen)."
+          "number": 3,
+          "action": "De bouillon opbouwen",
+          "description": "Blus af met de Pastis en roer alle aanbaksels los van de bodem. Laat ongeveer 1 minuut inkoken, voeg de witte wijn toe en laat deze tot ongeveer de helft reduceren. Voeg de grofgesneden tomaten, aangebakken visgraten en viskoppen, sinaasappelschil, laurier, tijm, peterseliesteeltjes, peperkorrels en visfond toe. Gebruik uitsluitend het oranje gedeelte van de sinaasappelschil; het witte gedeelte kan de bouillon bitter maken. Kneus de eerste portie saffraan licht en laat deze 10 minuten trekken in 2 el warme bouillon. Voeg de saffraan inclusief het vocht toe aan de pan. Deze eerste toevoeging zorgt voor de diepe kleur en geïntegreerde saffraansmaak. Breng de bouillon langzaam tegen de kook aan en laat 35–40 minuten zonder deksel zachtjes trekken. Schep eventueel schuim van het oppervlak. Laat de bouillon niet hard koken."
         },
         {
-          "action": "Rouille-aardappel koken",
-          "description": "Kook, terwijl de bouillon trekt, een kleine aardappel (in de schil) in een steelpannetje met gezouten water in ongeveer 15-20 minuten gaar. Laat iets afkoelen en pel."
+          "number": 4,
+          "action": "De aardappel voor de rouille koken",
+          "description": "Kook ondertussen de kleine kruimige aardappel in lichtgezouten water in 15–20 minuten gaar. Giet af, laat goed uitdampen en pel de aardappel indien deze met schil is gekookt. Laat afkoelen."
         },
         {
-          "action": "Rouille maken",
-          "description": "Stamp de gare rouille-aardappel samen met de knoflook, eidooier, mosterd, sambal en saffraan in een vijzel of mengkom tot een gladde pasta. Voeg de olijfolie druppelsgewijs toe, al roerend, tot een dikke, glanzende mayonaise-achtige saus ontstaat. Breng op smaak met zout. Dek af en zet tot gebruik in de koelkast."
+          "number": 5,
+          "action": "De saffraanrouille maken",
+          "description": "Kneus de saffraan en laat deze 10 minuten trekken in 1 el warme visbouillon. Gebruik geroosterde rode paprika zonder vel, bijvoorbeeld uit een pot. Laat deze zeer goed uitlekken en pureer volledig glad. Wrijf de knoflook met een snuf zout in een vijzel tot een gladde pasta. Voeg de gekookte aardappel, gepureerde paprika, cayennepeper en saffraanbouillon toe en stamp alles zorgvuldig fijn. Voeg de eidooier en Dijonmosterd toe zodra het mengsel is afgekoeld. Meng goed en voeg de zonnebloemolie eerst druppelsgewijs en daarna in een dun straaltje toe, terwijl je voortdurend roert of klopt. Voeg als laatste de milde olijfolie toe. Gebruik geen uitgesproken bittere extra vierge olijfolie voor de emulsie. Breng op smaak met citroensap en zout. De rouille moet dik, romig, licht pikant en intens knoflookachtig zijn. Voeg eventueel een theelepel visbouillon toe wanneer hij te stevig is. Dek af en bewaar tot gebruik in de koelkast."
         },
         {
-          "action": "Grof blenden en zeven",
-          "description": "Dit is de stap die de bouillabaisse zijn karakteristieke, volle lichaam geeft: blend de bouillon inclusief alle groenten kort en grof met een staafmixer (15-20 seconden, niet volledig glad). Giet daarna door een fijne zeef en druk met de rug van een lepel stevig op de groenten om alle smaak en substantie eruit te persen — gooi pas weg wat echt niet meer door de zeef wil. Breng op smaak met cayennepeper en zout. Je houdt nu ongeveer 1,3 tot 1,5 liter smaakvolle, volle bouillon over — precies genoeg om zo direct alle vis, schaaldieren en aardappelen in te garen. Voeg naar smaak nog een scheutje extra visfond of water toe als de bouillon te dik of te geconcentreerd aanvoelt."
+          "number": 6,
+          "action": "De bouillon grof blenden en zeven",
+          "description": "Verwijder zorgvuldig alle visgraten, viskoppen, laurierblaadjes, sinaasappelschillen, peperkorrels en grove kruidenstelen. Controleer expliciet of er geen losse graten zijn achtergebleven. Blend de resterende bouillon met de groenten gedurende ongeveer 15–20 seconden met een staafmixer. De groenten hoeven niet volledig gepureerd te worden. Giet de bouillon door een fijne zeef en druk met de achterkant van een soeplepel stevig op de groenten, zodat zoveel mogelijk smaak en fijne groentepulp in de bouillon terechtkomt. Deze techniek geeft de bouillon zijn natuurlijke volheid zonder toevoeging van bloem, room of andere bindmiddelen. Het resultaat moet een volle, goudoranje, licht gebonden maar beslist niet dikke visbouillon zijn. Streef naar circa 1,3–1,5 liter. Laat indien nodig iets inkoken of voeg wat extra visfond toe. Breng op smaak met zout en cayennepeper."
         },
         {
-          "action": "Aardappelgarnering garen",
-          "description": "Voeg de aardappelschijfjes pas ná het zeven toe aan de heldere, warme bouillon en laat 15-20 minuten zachtjes garen tot ze net gaar zijn — ze dienen puur als garnituur naast de vis, niet om de soep te binden of dikker te maken. Schep ze eruit en zet apart; ze gaan pas bij het pocheren van de vis weer terug in de pan om mee op te warmen."
+          "number": 7,
+          "action": "De aardappelgarnering garen",
+          "description": "Schil de vastkokende aardappelen en snijd ze in schijfjes van ongeveer 8 mm dik. Laat ze gedurende 12–15 minuten zachtjes in de gezeefde bouillon garen, totdat ze net gaar zijn. Schep de aardappelschijfjes voorzichtig uit de bouillon en bewaar ze afgedekt. Ze dienen als garnituur en mogen de soep niet ongewenst binden."
         },
         {
-          "action": "Stokbrood roosteren",
-          "description": "Bak de schuin gesneden stokbroodschijfjes op 200°C 8-10 minuten tot goudbruin en krokant. Wrijf ze direct na het bakken in met het knoflookteentje."
+          "number": 8,
+          "action": "Het stokbrood roosteren",
+          "description": "Verwarm de oven voor op 200°C. Snijd het stokbrood schuin in schijfjes van ongeveer 1,5 cm dik en bestrijk ze licht met olijfolie. Rooster gedurende 8–10 minuten tot goudbruin en krokant. Halveer het knoflookteentje en wrijf de warme stokbroodschijfjes direct na het roosteren aan één zijde in met de snijkant van de knoflook. De rouille wordt pas na het roosteren op het brood aangebracht en gaat niet mee de oven in."
         },
         {
-          "action": "Vis pocheren",
-          "description": "Breng de bouillon terug tegen de kook aan, laat niet hard koken. Voeg de saffraan (fase 2) toe. Voeg de zeeduivel toe en poch 4 minuten. Voeg de zeebaars, kabeljauw en gambas toe en poch nog 2-3 minuten. Voeg de mosselen toe en poch tot ze opengaan, ongeveer 2 minuten — gooi mosselen weg die dicht blijven. Voeg de aardappelschijfjes (uit de soep, niet de rouille-aardappel) terug toe om ze mee op te warmen."
+          "number": 9,
+          "action": "De saffraan, vis en schaaldieren toevoegen",
+          "description": "Kneus de tweede portie saffraan licht en laat deze 10 minuten trekken in 2 el warme bouillon. Voeg toe aan de pan. Deze tweede toevoeging zorgt voor een uitgesprokener saffraanaroma. Controleer de mosselen, verwijder eventuele baarden en gooi beschadigde exemplaren en mosselen die na aantikken niet sluiten weg. Breng de bouillon tegen de kook aan en voeg de ingrediënten gefaseerd toe: minuut 0 de zeeduivel; minuut 3 de mosselen; minuut 4 de zeebaars of rode poon en de heek of kabeljauw; minuut 5 de gamba’s; minuut 6 de voorgegaarde aardappelschijfjes; minuut 8–10 controleren op gaarheid en serveren. De tijden zijn indicatief en afhankelijk van de dikte van de vis en de temperatuur van de bouillon. Houd de bouillon zachtjes tegen de kook aan en roer zo min mogelijk, zodat de vis intact blijft. Controleer of alle vis gaar is en de gamba’s volledig ondoorzichtig zijn. Verwijder mosselen die na het garen gesloten blijven."
         },
         {
-          "action": "Serveren",
-          "description": "Druppel vlak voor het serveren de citroensap, olijfolie en venkelgroen (uit 'saffraan fase 2') over de vis voor een frisse, laatste afwerking. Verdeel de vis, schaaldieren en aardappelen over warme borden. Schenk de hete bouillon er apart bij aan tafel, vanuit een terrine of grote kan. Serveer met de rouille en de krokante stokbroodschijfjes."
+          "number": 10,
+          "action": "Afwerken en serveren",
+          "description": "Verdeel de vis, gamba’s, mosselen en aardappelschijfjes zorgvuldig over voorverwarmde diepe borden. Zorg dat alle vissoorten herkenbaar blijven en creëer hoogte met de verschillende ingrediënten. Verdeel enkele druppels citroensap, de extra vierge olijfolie en het fijngehakte venkelgroen over de vis. Schenk de hete, geurige bouillon aan tafel rondom de vis vanuit een voorverwarmde terrine of schenkkan. Serveer de saffraanrouille afzonderlijk in een klein schaaltje, samen met de krokante stokbroodschijfjes."
         }
       ],
       "wines": [
         {
           "type": "aanbevolen",
           "naam": "Cassis Blanc AOC — Provence",
-          "druif": "Marsanne, Clairette, Ugni Blanc",
-          "smaakprofiel": "Droog, citrus, witte bloemen, zilt, mediterrane kruiden",
-          "omschrijving": "Droog, mediterraan, fris, licht kruidig, mineraal en ziltig.",
-          "waarom_werkt_dit": "De klassieke wijn bij bouillabaisse uit de kleine appellation vlak naast Marseille. Droge mineraliteit en kruidige tonen sluiten aan op de rijke visbouillon en de Provençaalse aromaten. Serveer gekoeld op 10°C."
+          "druif": "Marsanne, Clairette, Ugni Blanc (afhankelijk van de producent)",
+          "smaakprofiel": "Herkomst: Provence, Frankrijk. Druif: Marsanne, Clairette, Ugni Blanc (afhankelijk van de producent). Smaakprofiel: Droog, citrus, witte bloemen, venkel, mediterrane kruiden en zilte mineraliteit.",
+          "omschrijving": "De klassieke begeleider van bouillabaisse, afkomstig uit de kleine kustappellatie vlak bij Marseille. Voorbeeldproducent: Clos Sainte Magdeleine.",
+          "waarom_werkt_dit": "De wijn bezit voldoende structuur voor de geconcentreerde visbouillon, terwijl de frisse zuren en zilte mineraliteit prachtig aansluiten op de mosselen, zeebaars en schaaldieren. De mediterrane kruidigheid vormt een natuurlijke verbinding met de venkel, saffraan en Pastis. Ook tegenover de romige, krachtige rouille blijft deze wijn mooi overeind.",
+          "serveertemperatuur": "Serveer op 10–12°C."
         },
         {
           "type": "alternatief",
-          "naam": "Bandol Rosé",
-          "druif": "Mourvèdre, Grenache en Cinsault",
-          "smaakprofiel": "Droog, rood fruit, citrus, kruidig, fris",
-          "omschrijving": "Een aanvullende pairing die gekozen is op balans, frisheid en doordrinkbaarheid.",
-          "waarom_werkt_dit": "Biedt meer Mourvèdre-karakter als contrast met de aanbevolen wijn. Werkt bij wie een aromatischer of fruitiger alternatief zoekt bij hetzelfde gerecht."
+          "naam": "Bandol Rosé AOC — Provence",
+          "druif": "Mourvèdre, Grenache, Cinsault",
+          "smaakprofiel": "Herkomst: Provence, Frankrijk. Druif: Mourvèdre, Grenache, Cinsault. Smaakprofiel: Droog, rijp rood fruit, bloedsinaasappel, mediterrane kruiden en mineraliteit.",
+          "omschrijving": "Een gastronomische Bandol Rosé heeft aanzienlijk meer structuur en complexiteit dan een eenvoudige zomerrosé. Voorbeeldproducent: Domaine Tempier.",
+          "waarom_werkt_dit": "Het subtiele rode fruit sluit mooi aan bij de tomaten in de bouillon, terwijl de kruidigheid en frisse zuren tegenwicht bieden aan de rouille. De lichte bitters en mediterrane aroma’s versterken bovendien de subtiele sinaasappeltonen van de bouillabaisse. Een bijzonder geschikte keuze voor een uitgebreide lunch in de zon.",
+          "serveertemperatuur": "Serveer op 10–12°C."
         },
         {
           "type": "alternatief",
-          "naam": "Vermentino di Corsica",
-          "druif": "Vermentino",
-          "smaakprofiel": "Droog, citrus, venkel, amandel, zilt, lichte bitterheid",
-          "omschrijving": "Een aanvullende pairing die gekozen is op balans, frisheid en doordrinkbaarheid.",
-          "waarom_werkt_dit": "Vermentino geeft mediterrane citrus, venkel en een licht zilt bittertje; ideaal bij olijfolie, vis, groene kruiden en citroen. De frisheid houdt de korst krokant in beleving en voorkomt dat vet of beslag log wordt."
+          "naam": "Vermentinu — Corsica",
+          "druif": "Vermentino (Vermentinu)",
+          "smaakprofiel": "Herkomst: Corsica, Frankrijk. Druif: Vermentino (Vermentinu). Smaakprofiel: Droog, citrus, witte perzik, venkel, amandel en zilte mineraliteit.",
+          "omschrijving": "Een hoogwaardige Corsicaanse Vermentino combineert mediterrane rijpheid met frisse zuren, aromatische kruiden en een karakteristiek licht amandelbittertje. Voorbeeld: Domaine Comte Abbatucci Faustine Blanc.",
+          "waarom_werkt_dit": "De wijn heeft voldoende body voor de geconcentreerde visbouillon en de olijfolie in de rouille, zonder de delicate smaak van de vis te overstemmen. De zilte afdronk versterkt de natuurlijke smaak van de schaaldieren, terwijl de citrusaroma’s het gerecht een frisse afronding geven.",
+          "serveertemperatuur": "Serveer op 10–12°C."
         }
       ],
-      "chef_tip": "Waarom blenden en zeven: dit is de stap die de meeste thuiskoks overslaan, en precies die stap geeft de bouillabaisse zijn kenmerkende, volle lichaam in plaats van een dun soepje. Niet overslaan, ook niet als je haast hebt.\n\nSaffraan in twee fasen: gebruik de helft van de saffraan in de bouillon voor kleur, en de andere helft vlak voor het pocheren van de vis voor een fris, krachtig aroma.\n\nPastis doseren: 80 ml geeft diepte zonder dat het gerecht naar drank smaakt — meer wordt al snel te overheersend.\n\nVis pocheren, niet koken: houd de bouillon tegen de kook aan, niet rollend kokend — zo blijft de vis mals in plaats van taai.\n\nVariatie met langoustines: vervang de gambas door langoustines voor een luxere versie.\n\nAlternatief zonder Pastis: vervang de Pastis door extra venkelzaad en 1 tl venkelpoeder voor een vergelijkbaar anijsachtig aroma.\n\nTiming: gaar vis en schaaldieren pas op het allerlaatste moment. Liever iets korter dan iets langer — restwarmte doet meer dan je denkt.\n\nZelf bouillon trekken: wil je toch zelf een fond maken in plaats van kant-en-klare visfond te gebruiken? Bak 1 kg visgraten en -koppen (bij voorkeur van witvis, geen vette vis) 6-8 minuten goed aan in olijfolie tot ze diep gekleurd zijn, blus af met een scheut witte wijn, voeg 1,5 liter koud water toe en laat 30-40 minuten zachtjes trekken. Zeef daarna grondig door een fijne zeef of doek en gebruik deze fond in plaats van de kant-en-klare versie in dit recept.\n\nRouille op het stokbrood vóór het bakken: bestrijk de stokbroodschijfjes met een dun laagje rouille vóórdat ze de oven ingaan, in plaats van los erbij te serveren — de rouille droogt dan iets in en wordt knapperiger, met een intensere smaak gebakken in het brood.\n\nRouille door de soep: laat gasten zelf een lepel rouille direct door hun bord bouillon roeren — dat geeft, voor wie dat wil, alsnog een dikkere, romigere textuur aan de soep zelf, zonder dat je dat standaard in de bereiding hoeft te verwerken."
+      "chef_tip": "Snelle saffraanrouille met mayonaise: Meng 5 el goede, volvette mayonaise met 1 el zeer fijn gepureerde geroosterde rode paprika, 1–2 fijngewreven teentjes knoflook, ¼ tl cayennepeper, 1 tl citroensap en een flinke snuf saffraan die je vooraf 10 minuten hebt laten trekken in 1 tl warme visbouillon. Voeg eventueel 1 tl extra vierge olijfolie en een snuf zout toe. Laat bij voorkeur 15–30 minuten rusten. Gebruik goed uitgelekte geroosterde paprika zonder vel, geen gerookt paprikapoeder en geen tomatenpuree. Een uitstekend alternatief voor de zelfgemaakte rouille, zonder zelf een emulsie te hoeven maken.\n\nDe authentieke viskeuze uit Marseille: Vraag de visboer naar schorpioenvis, rode poon, zeepaling of andere mediterrane rotsvissen. Vooral schorpioenvis geeft de bouillon het karakter dat zo typerend is voor de traditionele bouillabaisse uit Marseille.\n\nBouillon een dag van tevoren: De volledig gezeefde bouillon kan uitstekend een dag eerder worden bereid. Koel hem snel terug en bewaar afgedekt in de koelkast. Dat maakt dit gerecht bijzonder geschikt voor een uitgebreid diner met gasten.\n\nLuxere visselectie: Vervang de heek of kabeljauw door tarbot en de gamba’s door langoustines. Ook coquilles vormen een prachtige aanvulling op een luxueuze restaurantversie.\n\nAlternatief zonder Pastis: Vervang de Pastis door een extra ½ tl lichtgekneusd venkelzaad en eventueel een kwart steranijs. Hiermee behoud je een deel van het karakteristieke anijsaroma zonder anijslikeur te gebruiken. Verwijder de steranijs vóór het blenden.\n\nVolledig zelfgemaakte visfond: Wie geen kant-en-klare visfond wil gebruiken, kan vooraf zelf een basisfond trekken van 1 kg visgraten en viskoppen van witvis, 1,75 liter water en 100 ml witte wijn. Laat deze 25–30 minuten zachtjes trekken en zeef grondig. Gebruik 1,5 liter hiervan als basis voor het recept.\n\nRouille door de bouillon: Laat gasten zelf een kleine lepel rouille door hun bouillon roeren. Dat geeft een romigere structuur en een krachtigere smaak van knoflook, saffraan en peper, waarbij iedere gast zelf de intensiteit bepaalt.\n\nTraditioneel serveren in twee gangen: In Marseille wordt bouillabaisse ook geserveerd met eerst de bouillon en het brood met rouille, gevolgd door de verschillende vissoorten en aardappelen. Een mooie alternatieve presentatie voor een uitgebreid Provençaals diner.\n\nEen Provençaalse lunch: Serveer de bouillabaisse als hoofdgerecht van een mediterrane lunch met vooraf enkele olijven, een lichte salade of oesters. Een uitgebreid voorgerecht is door de rijkdom van de bouillabaisse niet noodzakelijk.",
+      "wine": {
+        "naam": "Cassis Blanc AOC — Provence",
+        "druif": "Marsanne, Clairette, Ugni Blanc (afhankelijk van de producent)",
+        "toelichting": "De klassieke begeleider van bouillabaisse, afkomstig uit de kleine kustappellatie vlak bij Marseille. Voorbeeldproducent: Clos Sainte Magdeleine. De wijn bezit voldoende structuur voor de geconcentreerde visbouillon, terwijl de frisse zuren en zilte mineraliteit prachtig aansluiten op de mosselen, zeebaars en schaaldieren. De mediterrane kruidigheid vormt een natuurlijke verbinding met de venkel, saffraan en Pastis. Ook tegenover de romige, krachtige rouille blijft deze wijn mooi overeind. Serveer op 10–12°C.",
+        "alternatief": "Bandol Rosé AOC — Provence, of Vermentinu — Corsica"
+      }
     },
     {
       "title": "Soupe à l'Oignon Gratinée — de perfecte Franse uiensoep",
@@ -90758,6 +90829,439 @@
         {
           "onderwerp": "Komkommer",
           "tekst": "Frisheid en een koele pauze."
+        }
+      ]
+    },
+    {
+      "title": "Aziatische hotpot met twee bouillons, vis, vlees en groenten",
+      "slug": "aziatische-hotpot-twee-bouillons-vis-vlees-groenten",
+      "location": "Hong Kong",
+      "time": "60 min voorbereiding + circa 80 min bouillons (tegelijk te maken)",
+      "servings": "4 personen",
+      "difficulty": "Gemiddeld",
+      "keuken": "Chinees",
+      "categorie": "soep",
+      "image": "/assets/images/aziatische-hotpot-twee-bouillons-vis-vlees-groenten.jpg",
+      "short_description": "Een rode, kruidig-pittige en een witte, umamirijke bouillon aan tafel, met dunne plakjes vis, ribeye, garnalen en drie dips.",
+      "description": "Eén pan, twee karakters: een rode bouillon met doubanjiang en Sichuanpeper die tintelt, en een witte van kombu en bonito die zacht en diep smaakt. Iedereen gaart zelf dunne plakjes vis, ribeye, garnalen en huisgemaakte gehaktballetjes, en de bouillons worden elke ronde rijker. Die precisie, alles flinterdun gesneden en precies op tijd uit de pot, past bij de Kantonese keuken van Chan Yan Tak, wiens Lung King Heen in Hong Kong in 2009 het eerste Chinese restaurant met drie Michelinsterren werd. Drie dips en glasnoedels als afsluiting maken het feest compleet.",
+      "ingredient_groups": [
+        {
+          "group_name": "Voor de rode bouillon",
+          "ingredients": [
+            {
+              "name": "goede kippenbouillon",
+              "amount": "1,5 l"
+            },
+            {
+              "name": "zonnebloemolie",
+              "amount": "2 el"
+            },
+            {
+              "name": "doubanjiang (Chinese gefermenteerde chilibonenpasta)",
+              "amount": "2 el"
+            },
+            {
+              "name": "tomatenpuree",
+              "amount": "1 el"
+            },
+            {
+              "name": "verse gember",
+              "amount": "40 g"
+            },
+            {
+              "name": "knoflook",
+              "amount": "4 teentjes"
+            },
+            {
+              "name": "lente-uitjes",
+              "amount": "2"
+            },
+            {
+              "name": "gedroogde rode chilipepers",
+              "amount": "2"
+            },
+            {
+              "name": "Sichuanpeper",
+              "amount": "½ tl"
+            },
+            {
+              "name": "steranijs",
+              "amount": "1"
+            },
+            {
+              "name": "klein kaneelstokje",
+              "amount": "1"
+            },
+            {
+              "name": "gedroogde shiitake",
+              "amount": "15 g"
+            },
+            {
+              "name": "Shaoxing-rijstwijn of droge sherry",
+              "amount": "2 el"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "1 el"
+            },
+            {
+              "name": "bruine suiker",
+              "amount": "1 tl"
+            },
+            {
+              "name": "geroosterde sesamolie",
+              "amount": "1 tl"
+            }
+          ]
+        },
+        {
+          "group_name": "Voor de witte bouillon",
+          "ingredients": [
+            {
+              "name": "goede, heldere kippenbouillon",
+              "amount": "1,5 l"
+            },
+            {
+              "name": "kombu (gedroogd zeewier)",
+              "amount": "10 g"
+            },
+            {
+              "name": "bonitovlokken (katsuobushi)",
+              "amount": "5 g"
+            },
+            {
+              "name": "gedroogde shiitake",
+              "amount": "15 g"
+            },
+            {
+              "name": "verse gember",
+              "amount": "40 g"
+            },
+            {
+              "name": "knoflook",
+              "amount": "2 teentjes"
+            },
+            {
+              "name": "lente-uitjes",
+              "amount": "3"
+            },
+            {
+              "name": "prei",
+              "amount": "½"
+            },
+            {
+              "name": "sake of droge sherry",
+              "amount": "2 el"
+            },
+            {
+              "name": "mirin",
+              "amount": "1 el"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "1 el"
+            },
+            {
+              "name": "gemalen witte peper",
+              "amount": "¼ tl"
+            }
+          ]
+        },
+        {
+          "group_name": "Vis, garnalen en vlees",
+          "ingredients": [
+            {
+              "name": "zeebaarsfilet",
+              "amount": "200 g"
+            },
+            {
+              "name": "heilbotfilet en/of zeeduivelfilet",
+              "amount": "200 g"
+            },
+            {
+              "name": "rauwe, gepelde Black Tiger-garnalen (16/20 per pond)",
+              "amount": "250 g"
+            },
+            {
+              "name": "ribeye",
+              "amount": "250 g"
+            },
+            {
+              "name": "kipfilet",
+              "amount": "150 g"
+            }
+          ]
+        },
+        {
+          "group_name": "Voor de Aziatische gehaktballetjes",
+          "ingredients": [
+            {
+              "name": "rundergehakt",
+              "amount": "200 g"
+            },
+            {
+              "name": "lente-ui",
+              "amount": "1"
+            },
+            {
+              "name": "versgeraspte gember",
+              "amount": "1 tl"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "1 tl"
+            },
+            {
+              "name": "Shaoxing-rijstwijn",
+              "amount": "1 tl"
+            },
+            {
+              "name": "geroosterde sesamolie",
+              "amount": "½ tl"
+            },
+            {
+              "name": "maïzena",
+              "amount": "1 tl"
+            },
+            {
+              "name": "koud water",
+              "amount": "1 el"
+            },
+            {
+              "name": "witte peper",
+              "amount": "snufje"
+            }
+          ]
+        },
+        {
+          "group_name": "Groenten en overige ingrediënten",
+          "ingredients": [
+            {
+              "name": "baby paksoi",
+              "amount": "200 g"
+            },
+            {
+              "name": "verse shiitake",
+              "amount": "150 g"
+            },
+            {
+              "name": "koningsoesterzwammen",
+              "amount": "100 g"
+            },
+            {
+              "name": "enokipaddenstoelen",
+              "amount": "100 g"
+            },
+            {
+              "name": "Chinese kool",
+              "amount": "200 g"
+            },
+            {
+              "name": "rettich",
+              "amount": "150 g"
+            },
+            {
+              "name": "sugarsnaps",
+              "amount": "100 g"
+            },
+            {
+              "name": "jonge spinazie",
+              "amount": "100 g"
+            },
+            {
+              "name": "gefrituurde tofublokjes",
+              "amount": "150 g"
+            },
+            {
+              "name": "glasnoedels",
+              "amount": "150 g"
+            },
+            {
+              "name": "lente-uitjes",
+              "amount": "2"
+            }
+          ]
+        },
+        {
+          "group_name": "Voor de romige sesam-pindadip",
+          "ingredients": [
+            {
+              "name": "Chinese sesampasta of tahin",
+              "amount": "3 el"
+            },
+            {
+              "name": "romige pindakaas",
+              "amount": "1 el"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "1 el"
+            },
+            {
+              "name": "rijstazijn",
+              "amount": "1 el"
+            },
+            {
+              "name": "honing",
+              "amount": "1 tl"
+            },
+            {
+              "name": "geroosterde sesamolie",
+              "amount": "1 tl"
+            },
+            {
+              "name": "knoflook, fijn geraspt",
+              "amount": "½ teentje"
+            },
+            {
+              "name": "warm water",
+              "amount": "3–4 el"
+            },
+            {
+              "name": "geroosterd sesamzaad",
+              "amount": "1 tl"
+            }
+          ]
+        },
+        {
+          "group_name": "Voor de frisse limoen-gemberdip",
+          "ingredients": [
+            {
+              "name": "vers limoensap",
+              "amount": "2 el"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "2 el"
+            },
+            {
+              "name": "rijstazijn",
+              "amount": "1 el"
+            },
+            {
+              "name": "water",
+              "amount": "2 el"
+            },
+            {
+              "name": "suiker",
+              "amount": "1 tl"
+            },
+            {
+              "name": "versgeraspte gember",
+              "amount": "1 tl"
+            },
+            {
+              "name": "geroosterde sesamolie",
+              "amount": "½ tl"
+            },
+            {
+              "name": "lente-ui, fijngesneden",
+              "amount": "1"
+            }
+          ]
+        },
+        {
+          "group_name": "Voor de aromatische lente-ui-knoflookdip",
+          "ingredients": [
+            {
+              "name": "lente-uitjes",
+              "amount": "3"
+            },
+            {
+              "name": "knoflook",
+              "amount": "2 teentjes"
+            },
+            {
+              "name": "versgeraspte gember",
+              "amount": "1 tl"
+            },
+            {
+              "name": "milde groene chilipeper, zonder zaadlijsten",
+              "amount": "½"
+            },
+            {
+              "name": "zonnebloemolie",
+              "amount": "3 el"
+            },
+            {
+              "name": "lichte sojasaus",
+              "amount": "1 el"
+            },
+            {
+              "name": "Chinese zwarte azijn of rijstazijn",
+              "amount": "1 el"
+            },
+            {
+              "name": "suiker",
+              "amount": "½ tl"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "action": "Maak de rode bouillon",
+          "description": "Snijd de gember in plakjes, kneus de knoflook en snijd de lente-ui grof. Verwarm de zonnebloemolie in een ruime pan en bak de doubanjiang 2–3 minuten op middelhoog vuur. Voeg de tomatenpuree toe en bak 1 minuut mee. Voeg de gember, knoflook, lente-ui, chilipepers, Sichuanpeper, steranijs en kaneel toe en bak alles nog 1 minuut. Blus af met de Shaoxing-rijstwijn en voeg de kippenbouillon, gedroogde shiitake, sojasaus en bruine suiker toe. Laat de bouillon 35–40 minuten zachtjes trekken. Zeef de bouillon, voeg de sesamolie toe en proef. De bouillon moet kruidig, lichtpittig en vol van smaak zijn, maar niet te zout."
+        },
+        {
+          "action": "Maak de witte bouillon",
+          "description": "Leg de kombu en gedroogde shiitake 30 minuten in de koude kippenbouillon. Verwarm de bouillon langzaam en verwijder de kombu vlak voordat de bouillon begint te koken. Voeg de in plakjes gesneden gember, gekneusde knoflook, grofgesneden lente-ui, prei, sake en mirin toe en laat de bouillon 35 minuten zachtjes trekken. Neem de pan van het vuur, voeg de bonitovlokken toe en laat deze 3 minuten infuseren (niet koken). Zeef de bouillon en breng op smaak met de lichte sojasaus en witte peper."
+        },
+        {
+          "action": "Bereid de vis, garnalen en het vlees voor",
+          "description": "Zeebaars: verwijder huid en eventuele graten en snijd schuin in plakjes van ongeveer 3 mm. Heilbot: snijd in plakjes van 4 mm dik. Zeeduivel: verwijder eventuele vliezen en snijd in plakjes van 4–5 mm. Garnalen: controleer of het darmkanaal is verwijderd en snijd de garnalen langs de rug gedeeltelijk open, zodat ze tijdens het garen mooi openkrullen. Ribeye: snijd dwars op de draad in flinterdunne plakjes van 1–2 mm. Kipfilet: snijd dwars op de draad in dunne plakjes van ongeveer 3 mm. Verdeel alles over afzonderlijke schalen en bewaar afgedekt in de koelkast."
+        },
+        {
+          "action": "Maak de gehaktballetjes",
+          "description": "Snijd de lente-ui zeer fijn. Meng het gehakt met alle overige ingrediënten, inclusief de maïzena en het koude water, en kneed het mengsel tot het licht kleverig wordt. Vorm kleine balletjes van ongeveer 2 cm doorsnede en bewaar ze afgedekt in de koelkast tot gebruik."
+        },
+        {
+          "action": "Bereid de groenten voor",
+          "description": "Halveer of vierendeel de baby paksoi en verwijder de harde steeltjes van de shiitake. Snijd de koningsoesterzwammen in dunne lengteplakken, verwijder de onderkant van de enokipaddenstoelen en verdeel ze in kleine bundeltjes. Snijd de Chinese kool in grove stukken, schil de rettich en schaaf deze in dunne plakjes. Maak de sugarsnaps schoon, was de spinazie en snijd de lente-uitjes in dunne ringetjes. Rangschik de groenten en tofu op een grote schaal. Bereid de glasnoedels volgens de aanwijzingen op de verpakking wanneer je aan de afsluiting toe bent."
+        },
+        {
+          "action": "Maak de drie dips",
+          "description": "Sesam-pindadip: meng de sesampasta, pindakaas, sojasaus, rijstazijn, honing, sesamolie en knoflook. Voeg geleidelijk het warme water toe tot een gladde, romige saus ontstaat en garneer met geroosterd sesamzaad. Limoen-gemberdip: meng alle ingrediënten, roer tot de suiker volledig is opgelost en laat minimaal 20 minuten staan zodat de smaken zich kunnen ontwikkelen. Lente-ui-knoflookdip: snijd de lente-ui, knoflook en groene chilipeper zeer fijn en doe ze samen met de gember in een hittebestendige kom. Verwarm de zonnebloemolie tot deze goed heet is, maar niet rookt, en giet de olie voorzichtig over de ingrediënten (sissen!). Voeg vervolgens de sojasaus, azijn en suiker toe en meng goed. Proef alle dips en stel de verhouding naar smaak bij."
+        },
+        {
+          "action": "Serveer de hotpot",
+          "description": "Schenk de hete bouillons in een tweedelige hotpotpan of gebruik twee aparte pannen op elektrische tafelbranders en houd beide bouillons zachtjes kokend. Verdeel de vis, garnalen, het vlees, de groenten en de dips over de tafel. Laat iedereen naar eigen smaak ingrediënten combineren en volledig gaar koken in een van beide bouillons. Richttijden in zachtjes kokende bouillon: flinterdunne ribeye 10–15 seconden, dunne vis 30–60 seconden, dunne kipplakjes en garnalen 2–3 minuten, gehaktballetjes 4–5 minuten en groenten 1–4 minuten. Voeg aan het einde van de maaltijd de glasnoedels toe en serveer ze in kleine kommen met de inmiddels rijkgevulde bouillon en verse lente-ui."
+        }
+      ],
+      "chef_tip": "Kies voor goede basisbouillons: Dit is geen gerecht waarbij je wilt bezuinigen op de kwaliteit van de bouillon. Gebruik bij voorkeur zelfgetrokken kippenbouillon of een hoogwaardige kant-en-klare variant met weinig zout.\n\nMaak de hotpot niet te pittig: Doubanjiang kan per merk behoorlijk verschillen in scherpte. Voeg bij een pittige variant aanvankelijk minder toe. De rode bouillon moet ook geschikt blijven voor delicate vis.\n\nKies de juiste garnalen: Rauwe Black Tiger-garnalen, maat 16/20 per pond, hebben een stevige, sappige structuur. Hoogwaardige rauwe vannameigarnalen zijn een uitstekend alternatief. Koop geen voorgekookte garnalen.\n\nLeg de ribeye kort in de vriezer: Na ongeveer 30–45 minuten is het vlees steviger en kun je het gemakkelijker flinterdun snijden. Je kunt dit uiteraard ook aan de slager vragen.\n\nVoeg eventueel wontons toe: Enkele wontons gevuld met kip, garnalen of groenten vormen een heerlijke extra toevoeging, vooral aan het einde van de maaltijd. Bereid ze volgens de aanwijzingen op de verpakking.\n\nBegin met de meest delicate ingrediënten: Zeebaars en heilbot komen bijzonder goed tot hun recht in de witte bouillon. Ribeye, gehaktballetjes en paddenstoelen zijn fantastisch in de rode bouillon.\n\nGeef iedere gast een eigen hotpotnetje: Met kleine metalen schepnetjes kun je ingrediënten gemakkelijk terugvinden in de bouillon.\n\nServeer eventueel verse koriander apart: Koriander past goed bij de Aziatische smaken, maar niet iedereen waardeert deze smaak. Zet daarom een klein schaaltje op tafel voor de liefhebbers.\n\nMaak de bouillons een dag van tevoren: Bereid beide bouillons vooraf, koel ze snel terug en bewaar ze in de koelkast. Dat zorgt voor een ontspannen voorbereiding op de dag zelf en de smaak verdiept bovendien door een nachtje rust.\n\nLet op de garing en hygiëne: Gebruik aparte tangen en schalen voor rauwe ingrediënten en eetgerei. Zorg dat met name kip, gehaktballetjes en enokipaddenstoelen volledig gaar zijn. Houd rauwe producten gekoeld en vul de schalen indien nodig tussentijds bij.\n\nHoud extra bouillon achter de hand: Tijdens het tafelen verdampt een deel van de bouillon. Vul aan met hete, ongezouten basisbouillon om te voorkomen dat de smaken te geconcentreerd worden.\n\nMaak er een volwaardige vegan hotpot van: Een vegan hotpot verdient net zoveel aandacht als de versie met vlees en vis. De combinatie van gedroogde shiitake, kombu, geroosterde ui en witte miso zorgt voor een uitzonderlijk rijke plantaardige bouillon. Ingrediënten voor 1,5 l vegan basisbouillon: 1,8 l water, 20 g kombu, 25 g gedroogde shiitake, 100 g koningsoesterzwammen, 1 grote ui, 1 wortel, ½ prei, 40 g gember, 3 teentjes knoflook, 1 el witte miso, 1 el lichte sojasaus of tamari en 1 el mirin. Week de kombu en gedroogde shiitake 30 minuten in het koude water. Halveer de ui en rooster de snijkanten in een droge koekenpan tot ze goudbruin zijn. Snijd de koningsoesterzwammen in plakken en rooster deze eveneens kort. Verwarm het water langzaam en verwijder de kombu voordat het begint te koken. Voeg de geroosterde ui, koningsoesterzwammen, wortel, prei, gember en knoflook toe en laat alles 60 minuten zachtjes trekken. Zeef de bouillon en los de witte miso erin op (niet meer laten koken, want dat tast de smaak aan). Voeg de sojasaus en mirin toe. Gebruik deze bouillon rechtstreeks als witte vegan hotpotbouillon of als basis voor de rode bouillon uit het hoofdrecept; controleer daarbij of de doubanjiang volledig plantaardig is. Vervang de vis en het vlees door extra koningsoesterzwammen, gefrituurde tofu, yuba (tofuvellen), stevige tofu, vegan gehaktballetjes en eventueel vegan wontons. Vooral de luchtige gefrituurde tofublokjes zijn heerlijk omdat ze zich tijdens het garen helemaal volzuigen met bouillon. Vervang de honing in de sesam-pindadip door ahornsiroop en serveer de vegan bouillon in een aparte pan met eigen kookgerei wanneer er ook vis en vlees op tafel staan.\n\nWijnstrategie voor de avond: Start met Manzanilla bij de witte bouillon en de visronde. Schakel halverwege over op Vouvray zodra de rode bouillon serieus wordt (gehaktballetjes, kip). Open bij de ribeye de Fleurie, licht gekoeld. Eindig met pure bouillon, glasnoedels en een laatste restje Vouvray, of overschakelen op thee. Reken op één glas van elke wijn per persoon: zo maakt iedereen de hele smaakreis mee.\n\nWarme jasmijnthee: Een kleine porseleinen theepot met kleine kopjes staat in Hong Kong vrijwel altijd op tafel bij een hotpot. De thee reinigt het gehemelte tussen de rode happen door, hydrateert tegen de pit en verfrist tussen de rondes. Jasmine Pearl of Silver Needle werken het beste.",
+      "wine": {
+        "naam": "Manzanilla — Sanlúcar de Barrameda",
+        "druif": "Palomino Fino",
+        "toelichting": "Het zout in Manzanilla is zacht en integreert met het zout van de bouillon zonder te overheersen. De flor geeft een nootachtig-umami aroma dat de kombu in de witte bouillon perfect ondersteunt, en de droogheid snijdt door het lichte vet van de garnalen en de vis. Daarom past deze wijn het best bij de witte bouillon, vis en garnalen. Serveer op 6–8°C, ijskoud, in een klein witwijnglas (een sherryglas is te klein) en schenk het glas maximaal half vol.",
+        "alternatief": "Vouvray Demi-Sec — Loire, of Fleurie — Beaujolais"
+      },
+      "wines": [
+        {
+          "type": "aanbevolen",
+          "naam": "Manzanilla — Sanlúcar de Barrameda",
+          "druif": "Palomino Fino",
+          "smaakprofiel": "Herkomst: Sanlúcar de Barrameda, Andalusië (Spanje), een gedroogde sherry die onder een laagje flor, een bijzondere gistfilm, rijpt in oude vaten vlak aan zee. Druif: Palomino Fino. Smaakprofiel: Beendroog, ziltig-mineraal en nootachtig-amandelig, met een subtiele zeebries. Alcohol circa 15%.",
+          "omschrijving": "Aroma: Amandel, kamille, groene appel, vers brooddeeg en een zilte zeebries. Smaak en structuur: Beendroog, strak en licht van body, met een zachte zilte toon, een nootachtige afdronk van de flor en een verrassend lange, schone finale.",
+          "waarom_werkt_dit": "Het zout in Manzanilla is zacht en integreert met het zout van de bouillon zonder te overheersen. De flor geeft een nootachtig-umami aroma dat de kombu in de witte bouillon perfect ondersteunt, en de droogheid snijdt door het lichte vet van de garnalen en de vis. Daarom past deze wijn het best bij de witte bouillon, vis en garnalen.",
+          "serveertemperatuur": "Serveer op 6–8°C, ijskoud, in een klein witwijnglas (een sherryglas is te klein) en schenk het glas maximaal half vol."
+        },
+        {
+          "type": "alternatief",
+          "naam": "Vouvray Demi-Sec — Loire",
+          "druif": "Chenin Blanc",
+          "smaakprofiel": "Herkomst: Vouvray, Loire-vallei (Frankrijk). Demi-sec betekent een lichte restzoetheid, maar met een nog steeds frisse structuur. Druif: Chenin Blanc. Smaakprofiel: Honingzoete appel, kweepeer, kamille en honing, met een duidelijke minerale ondertoon en een hoge zuurgraad die de zoetheid in balans houdt. Alcohol 12–13%.",
+          "omschrijving": "Aroma: Honingzoete appel, kweepeer, kamille en honing, met een minerale, bijna vuursteenachtige ondertoon. Smaak en structuur: Zacht en rond door de lichte restzoetheid, maar levendig en strak door de hoge zuurgraad, met een lange, fris-minerale afdronk.",
+          "waarom_werkt_dit": "De restzoetheid tempert de pit van Sichuanpeper en doubanjiang zonder te verdoven. De hoge zuurgraad reinigt het gehemelte tussen de hete happen door, en het honing-minerale karakter van Chenin Blanc past mooi bij kip en gember. Daarom is Vouvray de beste partner bij de rode bouillon, kip en gehaktballetjes.",
+          "serveertemperatuur": "Serveer op 9–10°C, licht gekoeld, in een groot witwijnglas."
+        },
+        {
+          "type": "alternatief",
+          "naam": "Fleurie — Beaujolais",
+          "druif": "Gamay",
+          "smaakprofiel": "Herkomst: Fleurie, Beaujolais (Frankrijk), een cru van 100% Gamay en de meest verfijnde van de Beaujolais-crus: licht, bloemig en elegant. Druif: Gamay. Smaakprofiel: Verse frambozen, viooltjes en witte peper, met zachte tannines, lage alcohol (12,5–13%) en een sappig, energiek karakter.",
+          "omschrijving": "Aroma: Verse frambozen, viooltjes en een toets witte peper. Smaak en structuur: Sappig en energiek, met zacht fruit, zachte tannines en een frisse afdronk.",
+          "waarom_werkt_dit": "De lichte structuur en lage tannines botsen niet met de complexiteit van de Aziatische bouillons, zoals een zware Bordeaux wel zou doen. De frisheid sluit aan op de umami van de paddenstoelen, en licht gekoeld geserveerd blijft het fruit levendig bij het flinterdunne rundvlees. Daarom past Fleurie vooral bij de ribeye en de shiitake.",
+          "serveertemperatuur": "Serveer op 14°C (30 minuten in de koelkast vlak voor het serveren) in een Bourgogne-glas met een bolle kom."
         }
       ]
     }
