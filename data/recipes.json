@@ -60575,32 +60575,28 @@
     },
     {
       "source_recipe_number": 192,
-      "title": "Ultimate English High Tea — zes finger sandwiches",
+      "title": "Ultimate English High Tea — zeven luxe finger sandwiches",
       "slug": "ultimate-english-high-tea-zes-finger-sandwiches",
       "location": "Engeland / klassiek Brits",
-      "time": "45 min voorbereiding + 10 min bereiding",
+      "time": "75 min voorbereiding (deels tegelijk) + 20 min samenstellen",
       "servings": "2 personen",
       "difficulty": "Makkelijk",
       "keuken": "Nederlands",
       "categorie": "hapjes-tapas",
       "image": "/assets/images/ultimate-english-high-tea-zes-finger-sandwiches.jpg",
-      "short_description": "Zes luxe Engelse finger sandwiches zonder korst: komkommer-citroenboter, coronation chicken, rosbief-mierikswortel, oude Goudse met appel, ei mimosa en beenham met honing-mosterd.",
-      "description": "Zes luxe Engelse finger sandwiches zonder korst voor een lunch voor twee — komkommer met citroenboter, fluweelzachte coronation chicken, rosbief met zachte mierikswortelcrème, oude Goudse met appel en sjalottencompote, ei mimosa met bieslook, en beenham met honing-mosterd-crème. Klassiek high tea, maar dan fris, zacht, precies gesneden en veel beter dan de droge hotelversie. Buckingham Palace voor twee personen, in driekwartier op tafel.",
+      "short_description": "Zeven luxe Engelse finger sandwiches zonder korst: komkommer-citroenboter, coronation chicken, rosbief met mierikswortel, oude Goudse met appel, ei mimosa, beenham met honing-mosterdboter en gegrilde groenten met balsamico-uien.",
+      "description": "Zeven luxe Engelse finger sandwiches zonder korst voor een high tea voor twee, elk met een eigen karakter: delicate komkommer met citroen-muntboter, smeuïge coronation chicken met mango en limoen, hartige rosbief met mierikswortelcrème en waterkers, friszoete oude Goudse met appel en sjalottencompote, fluweelzachte ei mimosa met bieslook, zacht-pittige beenham met honing-mosterdroomboter en een mediterrane sandwich met gegrilde groenten, balsamico-uien en zwarte olijven. Klassiek high tea, maar dan fris, zacht, precies gesneden en veel beter dan de droge hotelversie. Buckingham Palace voor twee: 28 kleine driehoekjes, 14 per persoon.",
       "ingredient_groups": [
         {
-          "group_name": "Basis (voor alle 6 sandwiches)",
+          "group_name": "Basis (voor alle 7 sandwiches; de hoeveelheden per sandwich staan bij elke sandwich)",
           "ingredients": [
             {
-              "name": "sneetjes wit casinobrood of milk bread (zacht, fijn, geen zuurdesem)",
-              "amount": "12"
+              "name": "sneetjes zacht wit casinobrood of milk bread (fijne, luchtige structuur, geen zuurdesem, ca. 8–10 mm dik)",
+              "amount": "14"
             },
             {
-              "name": "gezouten roomboter, zacht",
-              "amount": "60–80 g"
-            },
-            {
-              "name": "bakje tuinkers (cress)",
-              "amount": "1"
+              "name": "zachte gezouten roomboter, in totaal (inclusief de boters bij sandwich 1, 4 en 6 en de dunne boterlaagjes bij de andere sandwiches)",
+              "amount": "35–45 g"
             },
             {
               "name": "fijn zeezout",
@@ -60613,176 +60609,172 @@
           ]
         },
         {
-          "group_name": "1. Komkommer met citroenboter en munt",
+          "group_name": "1. Komkommer met citroenboter en munt (per sandwich)",
           "ingredients": [
             {
-              "name": "zachte gezouten roomboter",
-              "amount": "1 el"
+              "name": "zachte gezouten roomboter (onderdeel van de totale hoeveelheid)",
+              "amount": "10 g"
             },
             {
-              "name": "fijne rasp van ¼ citroen",
-              "amount": "1"
+              "name": "citroen, alleen de fijne rasp",
+              "amount": "¼"
             },
             {
-              "name": "citroensap",
-              "amount": "paar druppels"
+              "name": "flinterdunne plakjes komkommer (1–1,5 mm dik)",
+              "amount": "8–10"
             },
             {
-              "name": "flinterdunne plakjes komkommer",
-              "amount": "6–8"
+              "name": "kleine muntblaadjes, zeer fijn gesneden",
+              "amount": "1–2"
             },
             {
-              "name": "muntblaadjes, zeer fijn gesneden",
-              "amount": "2"
+              "name": "zeezout",
+              "amount": "snufje"
             }
           ]
         },
         {
-          "group_name": "2. Coronation chicken met mango en limoen",
+          "group_name": "2. Coronation chicken met mango en limoen (per sandwich)",
           "ingredients": [
             {
-              "name": "gegaarde kipdij of kipfilet, héél fijn geplukt",
+              "name": "gegaarde kipdij, fijn gesneden en geplukt",
               "amount": "60 g"
             },
             {
               "name": "mayonaise",
+              "amount": "2 tl"
+            },
+            {
+              "name": "crème fraîche",
               "amount": "1 tl"
             },
             {
-              "name": "crème fraîche of Griekse yoghurt",
-              "amount": "1 tl"
+              "name": "mangochutney, fijngehakt",
+              "amount": "1–1½ tl"
             },
             {
-              "name": "mango chutney (Sharwood's Major Grey), zeer fijn gehakt",
-              "amount": "½ tl"
-            },
-            {
-              "name": "milde madras-kerriepoeder",
+              "name": "mild Madras-kerriepoeder",
               "amount": "¼ tl"
             },
             {
-              "name": "fijne rasp van ¼ limoen",
-              "amount": "1"
+              "name": "fijne limoenrasp",
+              "amount": "een beetje"
             },
             {
               "name": "limoensap",
               "amount": "2–3 druppels"
             },
             {
-              "name": "abrikozenjam of mangopuree (optioneel)",
-              "amount": "mespunt"
+              "name": "zout",
+              "amount": "snufje"
             }
           ]
         },
         {
-          "group_name": "3. Rosbief met mierikswortelcrème en cornichon",
+          "group_name": "3. Rosbief met mierikswortelcrème, cornichon en waterkers (per sandwich)",
           "ingredients": [
             {
-              "name": "flinterdun gesneden rosbief",
+              "name": "flinterdun gesneden, rosé gebraden rosbief",
               "amount": "50 g"
             },
             {
               "name": "crème fraîche",
-              "amount": "1 tl"
+              "amount": "2 tl"
             },
             {
               "name": "mayonaise",
               "amount": "½ tl"
             },
             {
-              "name": "mierikswortel uit pot (of vers geraspt)",
-              "amount": "¼ tl"
+              "name": "mierikswortel (uit pot of vers geraspt)",
+              "amount": "¼–½ tl"
             },
             {
-              "name": "Dijon-mosterd",
-              "amount": "mespunt"
-            },
-            {
-              "name": "citroensap",
-              "amount": "paar druppels"
-            },
-            {
-              "name": "kleine cornichon, in mini-blokjes",
+              "name": "kleine cornichon, zeer fijn gesneden",
               "amount": "½"
+            },
+            {
+              "name": "blaadjes waterkers",
+              "amount": "enkele"
+            },
+            {
+              "name": "vers gemalen zwarte peper",
+              "amount": "naar smaak"
             }
           ]
         },
         {
-          "group_name": "4. Oude Goudse met appel en sjalottencompote",
+          "group_name": "4. Oude Goudse met appel en sjalottencompote (per sandwich)",
           "ingredients": [
             {
-              "name": "oude Goudse 24 maanden (Beemster Royaal, Reypenaer of boerenkaas), flinterdun geschaafd",
-              "amount": "40 g"
+              "name": "oude Goudse kaas, flinterdun geschaafd",
+              "amount": "30–35 g"
             },
             {
-              "name": "zachte roomboter",
-              "amount": "1 el"
-            },
-            {
-              "name": "Dijon-mosterd of grove mosterd",
-              "amount": "¼ tl"
+              "name": "zachte gezouten roomboter (onderdeel van de totale hoeveelheid)",
+              "amount": "8 g"
             },
             {
               "name": "flinterdunne plakjes Granny Smith",
               "amount": "4–6"
             },
             {
-              "name": "sjalottencompote of uienchutney",
-              "amount": "½ tl"
+              "name": "sjalottencompote",
+              "amount": "1 tl"
             },
             {
-              "name": "citroensap",
+              "name": "citroensap (eventueel, tegen het verkleuren van de appel)",
               "amount": "paar druppels"
             }
           ]
         },
         {
-          "group_name": "5. Ei mimosa met bieslook",
+          "group_name": "5. Ei mimosa met bieslook en tuinkers (per sandwich)",
           "ingredients": [
             {
-              "name": "hardgekookt ei (9 min, volledig koud)",
+              "name": "hardgekookt ei (9–10 min gekookt, volledig afgekoeld)",
               "amount": "1½"
             },
             {
-              "name": "mayonaise",
-              "amount": "1 tl"
+              "name": "goede mayonaise",
+              "amount": "2–3 tl"
             },
             {
-              "name": "crème fraîche",
-              "amount": "½ tl"
+              "name": "bieslook, fijngesneden",
+              "amount": "1 tl"
             },
             {
               "name": "Dijon-mosterd",
-              "amount": "¼ tl"
+              "amount": "mespunt"
             },
             {
-              "name": "bieslook, fijn gesneden",
-              "amount": "1 tl"
+              "name": "verse tuinkers",
+              "amount": "naar smaak"
             },
             {
               "name": "witte peper",
               "amount": "snufje"
+            },
+            {
+              "name": "fijn zeezout",
+              "amount": "naar smaak"
             }
           ]
         },
         {
-          "group_name": "6. Beenham met honing-mosterd-crème",
+          "group_name": "6. Beenham met honing-mosterdroomboter (per sandwich)",
           "ingredients": [
             {
-              "name": "flinterdun gesneden goede beenham of York-ham",
+              "name": "flinterdun gesneden hoogwaardige beenham of York-ham",
               "amount": "50 g"
             },
             {
-              "name": "crème fraîche",
-              "amount": "1 tl"
-            },
-            {
-              "name": "mayonaise",
-              "amount": "½ tl"
+              "name": "zachte roomboter (onderdeel van de totale hoeveelheid)",
+              "amount": "10 g"
             },
             {
               "name": "Dijon-mosterd",
-              "amount": "¼ tl"
+              "amount": "½ tl"
             },
             {
               "name": "grove mosterd",
@@ -60793,86 +60785,134 @@
               "amount": "¼ tl"
             },
             {
-              "name": "citroensap",
-              "amount": "paar druppels"
+              "name": "jonge waterkersblaadjes (eventueel)",
+              "amount": "enkele"
+            }
+          ]
+        },
+        {
+          "group_name": "7. Gegrilde groenten met balsamico-uien en zwarte olijven (per sandwich)",
+          "ingredients": [
+            {
+              "name": "dunne plakjes courgette",
+              "amount": "2"
             },
             {
-              "name": "komkommer, in piepkleine blokjes",
-              "amount": "2 cm"
+              "name": "dunne plakjes aubergine",
+              "amount": "2"
+            },
+            {
+              "name": "geroosterde rode puntpaprika (uit pot of blik, goed uitgelekt)",
+              "amount": "½"
+            },
+            {
+              "name": "kleine rode ui",
+              "amount": "½"
+            },
+            {
+              "name": "balsamicoazijn",
+              "amount": "1 tl"
+            },
+            {
+              "name": "zwarte Taggiasche-olijven, ontpit",
+              "amount": "3"
+            },
+            {
+              "name": "verse basilicumblaadjes",
+              "amount": "2"
+            },
+            {
+              "name": "extra vierge olijfolie (voor de ui, het grillen en het brood)",
+              "amount": "1 el"
+            },
+            {
+              "name": "fijn zeezout",
+              "amount": "naar smaak"
+            },
+            {
+              "name": "vers gemalen zwarte peper",
+              "amount": "naar smaak"
             }
           ]
         }
       ],
       "steps": [
         {
-          "action": "Alle vullingen klaarmaken — doe dit eerst",
-          "description": "Maak eerst alle zes vullingen klaar voordat je begint met beleggen — dan kun je achter elkaar door zonder onderbrekingen."
+          "action": "Voorbereiden — doe dit eerst",
+          "description": "Begin met wat het langst duurt: zet de rode ui voor sandwich 7 op laag vuur (20–25 minuten), kook de eieren voor sandwich 5 en laat ze volledig afkoelen, meng de saus voor sandwich 2 (die moet 20–30 minuten rusten) en zout de komkommer voor sandwich 1. Maak daarna de overige vullingen en boters klaar. Leg pas brood op de plank als alle vullingen klaarstaan, dan kun je achter elkaar door beleggen."
         },
         {
           "action": "1. Komkommer met citroenboter en munt",
-          "description": "Meng de zachte boter met citroenrasp en paar druppels citroensap tot citroenboter. Schaaf de komkommer flinterdun, leg op keukenpapier, strooi heel licht zout — laat 5–10 min liggen, dep grondig droog. Besmeer beide sneetjes brood dun met citroenboter. Leg komkommer dakpansgewijs op één snee. Strooi munt, tuinkers en heel weinig zwarte peper. Sluit, druk zacht aan, korsten weg, diagonaal in 2 driehoekjes."
+          "description": "Snijd de komkommer circa 1–1,5 mm dik. Leg de plakjes op keukenpapier, bestrooi ze licht met zeezout, laat ze 10 minuten rusten en dep ze zorgvuldig droog. Roer de zachte boter met de fijne citroenrasp en de fijngesneden munt tot citroen-muntboter. Gebruik geen citroensap, want dat maakt de boter te nat. Besmeer beide sneetjes brood dun met de boter en leg de komkommer in twee overlappende lagen op één snee. Sluit en druk zacht aan."
         },
         {
-          "action": "2. Fluweelzachte coronation chicken met mango en limoen",
-          "description": "Meng mayonaise, crème fraîche, mango chutney, kerrie, limoenrasp, limoensap en eventueel abrikozenjam. Schep de heel fijn geplukte kip erdoor — fluweelzacht maar geen puree. Proef en stel af: de kerrie moet op de achtergrond zitten. Besmeer beide sneetjes brood dun met boter. Verdeel de coronation chicken over één snee. Strooi tuinkers. Sluit, drukken, korsten weg, diagonaal in 2 driehoekjes."
+          "action": "2. Coronation chicken met mango en limoen",
+          "description": "Meng in een kom de mayonaise, crème fraîche, mangochutney, kerriepoeder, limoenrasp, limoensap en zout tot een gladde saus. Laat de saus 20–30 minuten rusten, zodat het kerriepoeder zacht wordt, en roer daarna de geplukte kipdij erdoor. De vulling moet smeuïg blijven met herkenbare stukjes kip. Proef en stel de verhouding naar smaak bij: de kerrie blijft op de achtergrond en de limoen geeft frisheid. Besmeer beide sneetjes brood dun met boter, verdeel de vulling over één snee, sluit en druk zacht aan."
         },
         {
-          "action": "3. Rosbief met zachte mierikswortelcrème, cornichon en tuinkers",
-          "description": "Meng crème fraîche, mayonaise, mierikswortel, Dijon, citroensap, peper en zout — liever bouwen van weinig naar meer dan in één keer te veel mierikswortel. Besmeer beide sneetjes brood dun met boter. Smeer op één snee een dun laagje mierikswortelcrème. Leg de rosbief in losse plooien erop. Strooi mini-cornichon-blokjes en tuinkers. Sluit, drukken, korsten weg, diagonaal in 2 driehoekjes."
+          "action": "3. Rosbief met mierikswortelcrème, cornichon en waterkers",
+          "description": "Meng de crème fraîche met de mayonaise en bouw de mierikswortel op van ¼ tot ½ tl: de crème moet fris-scherp zijn, niet agressief. Dep de fijngesneden cornichon zorgvuldig droog. Besmeer beide sneetjes brood dun met boter en smeer op één snee een dun laagje mierikswortelcrème. Leg de rosbief luchtig in dunne plooien erop, verdeel de cornichon en enkele blaadjes waterkers erover en draai er wat zwarte peper over. Sluit en druk zacht aan."
         },
         {
-          "action": "4. Oude Goudse met appel, mosterdboter en sjalottencompote",
-          "description": "Meng de zachte boter met de mosterd tot mosterdboter. Besprenkel de appelplakjes heel licht met citroensap (voorkomt verkleuring) en dep droog. Besmeer beide sneetjes brood dun met mosterdboter. Leg op één snee de oude Goudse, dan de appel, dan een héél dun spoor sjalottencompote — niet te veel, anders wordt het te zoet. Strooi tuinkers, draai zwarte peper. Sluit, drukken, korsten weg, diagonaal in 2 driehoekjes."
+          "action": "4. Oude Goudse met appel en sjalottencompote",
+          "description": "Besmeer beide sneetjes brood dun met de zachte roomboter. Smeer de sjalottencompote dun over één snee en leg daarop de flinterdun geschaafde kaas. Beleg met de appelplakjes; bij de appel hoort alleen eventueel een paar druppels citroensap, dep de plakjes daarna droog. Er gaat geen mosterd bij: oude kaas, frisse appel, roomboter en zoete sjalot hebben verder niets nodig. Sluit en druk zacht aan."
         },
         {
-          "action": "5. Ei mimosa met bieslook, tuinkers en gezouten boter",
-          "description": "Rasp het koude hardgekookt ei op een grove rasp — niet prakken; geraspt geeft luchtige mimosa-textuur. Meng mayonaise, crème fraîche, Dijon, bieslook, witte peper en zout. Schep het geraspte ei voorzichtig erdoor — vulling moet luchtig blijven. Besmeer beide sneetjes brood dun met gezouten boter. Verdeel de ei mimosa over één snee. Strooi tuinkers. Sluit, drukken, korsten weg, diagonaal in 2 driehoekjes."
+          "action": "5. Ei mimosa met bieslook en tuinkers",
+          "description": "Kook de eieren 9–10 minuten (reken 2 eieren; van het laatste gebruik je de helft) en laat ze volledig afkoelen. Pel ze en scheid de dooiers van de eiwitten. Prak de dooiers met de mayonaise, de Dijon-mosterd, witte peper en zout tot een fluweelzachte crème. Snijd de eiwitten in kleine blokjes en spatel ze met de bieslook voorzichtig door de dooiercrème. Proef en stel de verhouding naar smaak bij. Besmeer beide sneetjes brood dun met boter, verdeel de vulling over één snee, leg er verse tuinkers op, sluit en druk zacht aan."
         },
         {
-          "action": "6. Beenham met honing-mosterd-crème, komkommer en tuinkers",
-          "description": "Snijd de komkommer in piepkleine blokjes, strooi snufje zout, laat 5 min staan en dep grondig droog. Meng crème fraîche, mayonaise, Dijon, grove mosterd, honing, citroensap en zwarte peper tot een zachte honing-mosterd-crème. Besmeer beide sneetjes brood dun met boter. Smeer op één snee een dun laagje honing-mosterd-crème. Leg de beenham in zachte plooien erop. Strooi komkommer-blokjes en tuinkers. Sluit, drukken, korsten weg, diagonaal in 2 driehoekjes."
+          "action": "6. Beenham met honing-mosterdroomboter",
+          "description": "Roer de zachte boter met de Dijon-mosterd, de grove mosterd en de honing tot een gladde, luchtige boter. Besmeer beide sneetjes brood hiermee. Beleg één snee met de luchtig gevouwen beenham en leg er eventueel enkele jonge waterkersblaadjes op. Sluit en druk zacht aan."
+        },
+        {
+          "action": "7. Gegrilde groenten met balsamico-uien en zwarte olijven",
+          "description": "Snijd de rode ui in flinterdunne halve ringen en karamelliseer deze 20–25 minuten op laag vuur in een deel van de olijfolie. Voeg aan het einde de balsamicoazijn toe en laat die volledig inkoken; voeg geen suiker toe. Snijd de courgette en aubergine in dunne plakken van circa 3 mm, bestrijk ze licht met olijfolie en gril ze tot ze volledig gaar zijn en mooie grillstrepen hebben. Laat de geroosterde paprika zorgvuldig uitlekken. Laat alle groenten afkoelen en dep ze droog. Hak de zwarte olijven zeer fijn en meng ze met de balsamico-uien. Bestrijk beide sneetjes brood licht met olijfolie en beleg één snee met de gegrilde groenten, de balsamico-uien met olijven, de basilicum, zout en peper. Voeg geen kaas, mayonaise, knoflook, pesto of tapenade toe. Sluit en druk zacht aan."
         },
         {
           "action": "Montage en afwerking",
-          "description": "Leg de gevulde sandwiches 10 min onder een vel bakpapier met een lichte plank erop — niet pletten, alleen zacht aandrukken. Dit hecht het beleg aan het brood en maakt het snijden makkelijker. Snijd dan met scherp kartelmes de 4 korsten af in één gladde beweging. Snijd elke sandwich diagonaal in 2 driehoekjes. Veeg het mes schoon tussen de verschillende smaken — vooral na ei mimosa en coronation chicken."
+          "description": "Leg de gevulde sandwiches 10 minuten onder een vel bakpapier met een lichte plank erop; alleen zacht aandrukken. Snijd de korsten pas nu weg met een scherp kartelmes in één gladde beweging en snijd iedere sandwich tweemaal diagonaal door tot vier driehoekjes. Veeg het mes schoon tussen de verschillende smaken, vooral na ei mimosa en coronation chicken. Bewaar de driehoekjes tot het serveren afgedekt in de koelkast."
         },
         {
           "action": "Presenteren en serveren",
-          "description": "Leg de 12 driehoekjes op een mooie schaal, kleine etagère of houten plank. Serveer van licht naar krachtig: komkommer → ei mimosa → coronation chicken → beenham → oude Goudse met appel → rosbief met mierikswortel. Garneer alleen met een beetje tuinkers tussen de groepjes — geen tomaatjes, geen sla, geen losse komkommerschijven. Strak en elegant houden. Serveer koel, niet koelkast-koud."
+          "description": "Leg de 28 driehoekjes (14 per persoon) op een mooie schaal, kleine etagère of houten plank. Serveer van licht naar krachtig: komkommer, ei mimosa, gegrilde groenten, coronation chicken, beenham, oude Goudse met appel, rosbief met mierikswortel. Garneer niet extra; de sandwiches zijn zelf al af. Haal ze kort voor het serveren uit de koelkast, want ze smaken het best koel, niet ijskoud."
         }
       ],
-      "chef_tip": "Mise-en-place: maak eerst alle zes vullingen klaar voordat je begint met beleggen — dan kun je achter elkaar door zonder onderbrekingen. Bewaar de sandwiches maximaal 2–3 uur vooraf onder vochtig keukenpapier en folie; vlak voor de gasten arriveren snijden en presenteren.\n\nTechniek: boter is hier zowel functioneel als smaakgevend. Een dun laagje op beide sneetjes brood beschermt tegen vocht uit komkommer, ei, appel en crèmes. Zachte boter smeert dunner uit zonder het brood te scheuren — gebruik nooit koude boter.\n\nPresentatie: serveer van licht naar krachtig: komkommer (lichtste) → ei mimosa → coronation chicken → beenham met honing-mosterd → oude Goudse met appel → rosbief met mierikswortel (krachtigste). Garneer alleen met een beetje tuinkers tussen de groepjes — geen tomaatjes, geen losse komkommerschijven. Strak en elegant houden op bone-china, witte porseleinen plank of houten plank met wit linnen.\n\nVariatie: vervang de sjalottencompote bij sandwich 4 door vijgenmoes (figuera) voor een Frans-Hollandse twist — oude Goudse, appel en vijgenmoes is een gastronomische winnaar.\n\nAlternatief voor sandwich 2 (coronation chicken): gebruik geen kant-en-klare kip-kerrie-salade. De kerrie moet op de achtergrond zitten; limoen is de geheime spanning. Fijn geplukte kipdij geeft de beste textuur.\n\nDep alles droog dat nat is: komkommer, appel, cornichon, ei-rasp — altijd 5 minuten op keukenpapier met een snufje zout en daarna grondig deppen. Fris is goed, vocht is funest voor de structuur van de sandwich.\n\nEi op grove rasp, nooit prakken: koud hardgekookt ei op de grove rasp geeft de typische luchtige mimosa-textuur. Geprakt wordt het een zware paste die het brood doordrenkt en de elegantie breekt.\n\nMierikswortel bouwen van weinig naar meer: liever na proeven bijdoseren dan in één keer te veel. Mierikswortel moet fris-scherp zijn, niet agressief — het is een finger sandwich, geen biefstuk.\n\nVullingen fijner maken dan normaal: voor finger-sandwich-formaat alles kleiner snijden dan je gewend bent — kip héél fijn geplukt, komkommer in piepkleine blokjes, cornichon in mini-mini-blokjes. Grote stukken maken kleine driehoekjes rommelig en moeilijk te eten.\n\nOnder vochtig keukenpapier en folie bewaren — maximaal 2–3 uur vooraf. Vochtig papier voorkomt uitdroging; folie houdt het verzegeld. Ideaal: vlak voor de gasten arriveren snijden en op de stand zetten.\n\nVariatie luxe-upgrade #4 (kaas): vervang de sjalottencompote door vijgenmoes (figuera) voor een Frans-Hollandse twist. Oude Goudse + appel + vijgenmoes is een gastronomische winnaar.\n\nNiet meer dan 10 min na samenstellen wachten met serveren. Salade met cocktailsaus wacht niet — de sla zakt in, de kaas absorbeert vocht, de hele balans verandert. Maak alles klaar, stel pas samen wanneer iedereen klaar is om te eten.",
+      "chef_tip": "Mise-en-place: Bereid alle vullingen vooraf, maar stel de sandwiches kort voor het serveren samen. Dek ze af met vochtig keukenpapier en folie in de koelkast, zodat ze niet uitdrogen, en haal ze kort voor het serveren eruit: ze smaken het best koel, niet ijskoud.\n\nBrood: Zacht wit casinobrood of milk bread met een fijne, luchtige structuur in sneetjes van circa 8–10 mm geeft een totale sandwichdikte van circa 2,5–3 cm. Dikker brood overheerst de vulling; dunner brood scheurt bij het besmeren.\n\nBoter: Boter is hier functioneel en smaakgevend. De samengestelde boters (citroen-munt en honing-mosterd) en dunne laagjes op de overige sneetjes beschermen het brood tegen vocht uit komkommer, ei, appel en crèmes. Reken in totaal op circa 35–45 g zachte roomboter; zachte boter smeert dunner uit zonder het brood te scheuren, dus gebruik nooit koude boter.\n\nEigen smaakprofiel: Iedere sandwich heeft een eigen identiteit: delicaat (komkommer), romig (coronation chicken), hartig (rosbief), friszoet (oude Goudse), fluweelzacht (ei mimosa), zacht-pittig (beenham) en mediterraan (gegrilde groenten). Elke sandwich heeft ook een eigen basis. Voeg dus geen extra smaakmakers toe en gebruik tuinkers alleen waar het genoemd wordt, niet standaard bij elke sandwich.\n\nSnijden: Snijd de korsten pas na het beleggen weg: het brood blijft dan zacht en het beleg blijft op zijn plek. Met een scherp kartelmes en één gladde beweging krijg je schone randen.\n\nDep alles droog dat nat is: Komkommer, cornichon, appel en gegrilde groenten geven vocht af. Dep ze altijd grondig droog, zodat het brood niet doorweekt raakt. Fris is goed, vocht is funest voor de structuur van de sandwich.\n\nEi mimosa: De dooiers worden eerst tot een fluweelzachte crème geprakt en de eiwitten als kleine blokjes er voorzichtig doorheen gespatseld. Zo behoudt de vulling structuur en wordt het geen zware paste die het brood doordrenkt.\n\nMierikswortel: Bouw de mierikswortel op van weinig naar meer en proef tussendoor. Het is een finger sandwich, geen biefstuk: de mierikswortel moet fris-scherp zijn, niet agressief.\n\nCoronation chicken: Gebruik geen kant-en-klare kip-kerriesalade. De kerrie moet op de achtergrond zitten en limoen geeft de spanning. Kipdij blijft smeuïger dan kipfilet; kipfilet kan ook, maar snijd die dan extra fijn.\n\nVullingen fijner maken dan normaal: Voor het finger-sandwichformaat is alles kleiner gesneden dan je gewend bent: kip fijn geplukt, cornichon zeer fijn gesneden en olijven fijngehakt. Grote stukken maken kleine driehoekjes rommelig en moeilijk te eten.\n\nGegrilde groenten: Gril de groenten in één laag zonder gedrang, zodat ze grillen in plaats van stomen. De groenten en balsamico-uien kunnen een dag vooraf klaargemaakt worden; houd ze gescheiden van het brood tot vlak voor het serveren.\n\nVeganistisch: De sandwich met gegrilde groenten, balsamico-uien en zwarte olijven is volledig veganistisch wanneer plantaardig brood wordt gebruikt.\n\nVariatie: Vervang de sjalottencompote bij de oude Goudse door vijgenmoes (figuera) voor een Frans-Hollandse twist: oude Goudse, appel en vijgenmoes is een sterke combinatie.",
       "wines": [
         {
           "type": "aanbevolen",
-          "naam": "Champagne Brut Nature — Champagne, Frankrijk",
-          "druif": "Chardonnay en/of Pinot Noir",
-          "smaakprofiel": "Volledig droog (geen toegevoegde dosage), fijne persistente mousse, citrus, lichte gistigheid, krijt-mineraliteit en een strakke, frisse afdronk. Minder suiker dan standaard Brut.",
-          "omschrijving": "Tarlant Brut Nature, Drappier Brut Nature, Larmandier-Bernier Latitude Extra-Brut. €25–45. Serveer ijskoud op 6–8°C in een champagneflûte of breed Champagneglas.",
-          "waarom_werkt_dit": "Champagne is de iconische Britse luxe-pairing voor afternoon tea — Brut Nature specifiek omdat het droger is dan standaard Brut, waardoor de zoete-zoute belegingen (mango chutney, honing-mosterd, sjalottencompote, appel) niet worden verzwaard. De fijne mousse verfrist het palet tussen elk driehoekje; de citrus-mineraliteit snijdt door rijke mayo en boter; en de gistige diepte verbindt met het zachte casinobrood. Elk van de zes sandwiches profiteert op zijn eigen manier."
+          "naam": "Champagne Brut — Champagne, Frankrijk",
+          "druif": "Chardonnay, Pinot Noir en/of Pinot Meunier",
+          "smaakprofiel": "Herkomst: Champagne, Frankrijk. Druif: Chardonnay, Pinot Noir en/of Pinot Meunier. Smaakprofiel: Droog, elegant en fris, met een fijne, persistente mousse, citrus, witte bloemen en een toets gist en brioche.",
+          "omschrijving": "Aroma: Citrus, groene appel, witte bloemen, krijt en een zachte toets brioche. Smaak en structuur: Droog en strak, met een romige maar fijne mousse, levendige zuren en een lange, frisse afdronk. Een Brut heeft een heel klein beetje meer rondheid dan een Brut Nature.",
+          "waarom_werkt_dit": "Champagne is de klassieke Britse luxe-pairing bij afternoon tea. De fijne mousse en frisse zuren snijden door boter, mayonaise en crème fraîche en verfrissen het palet tussen elk driehoekje. De lichte rondheid van een Brut gaat soepel om met de zoete en pittige accenten van mangochutney, appel, sjalottencompote, honing-mosterd en balsamico-uien, terwijl de gistige diepte verbindt met het zachte casinobrood. Elk van de zeven sandwiches profiteert daar op een eigen manier van.",
+          "serveertemperatuur": "Serveer op 8–10°C in een champagneflûte of een breed champagneglas."
         },
         {
           "type": "alternatief",
           "naam": "Verse pot losse thee — Darjeeling, Earl Grey of Assam",
           "druif": "Thee",
-          "smaakprofiel": "Darjeeling First Flush: licht, bloemig, citrus, lichte astringentie. Earl Grey: bergamot, zwarte thee, aromatisch. Assam: krachtig, mout, volle body.",
-          "omschrijving": "Mariage Frères, Fortnum & Mason, Twinings Premium Loose Leaf. €15–25 per 100g. Zet met water van 90°C, 3–4 minuten trekken. Serveer met melk apart (Assam) of puur (Darjeeling, Earl Grey).",
-          "waarom_werkt_dit": "Thee is het culturele hart van Britse afternoon tea — geen wijn kan dit vervangen. Darjeeling First Flush (de 'Champagne van de thee') past geweldig bij komkommer, ei mimosa en oude Goudse. Earl Grey bij coronation chicken en beenham. Assam bij de rosbief met mierikswortel. De getannineerde structuur snijdt door boter, mayonaise en crème precies zoals Champagne dat doet — maar dan warm, rustgevend en onmiskenbaar Brits."
+          "smaakprofiel": "Herkomst: India en wereldwijd, in de Britse theecultuur. Druif: Thee. Smaakprofiel: Darjeeling First Flush: licht, bloemig, citrus, lichte astringentie. Earl Grey: bergamot en zwarte thee, aromatisch. Assam: krachtig, moutig, volle body.",
+          "omschrijving": "Aroma: Bloemen en citrus (Darjeeling), bergamot (Earl Grey) of mout en donker fruit (Assam). Smaak en structuur: Een lichte tot volle body met een getannineerde, frisse afdronk die door boter en crème snijdt.",
+          "waarom_werkt_dit": "Thee is het culturele hart van Britse afternoon tea en kan door geen wijn worden vervangen. Darjeeling First Flush past goed bij komkommer, ei mimosa en oude Goudse. Earl Grey komt tot zijn recht bij coronation chicken en beenham, en Assam bij de rosbief met mierikswortel. De getannineerde structuur snijdt door boter, mayonaise en crème zoals Champagne dat doet, maar dan warm, rustgevend en onmiskenbaar Brits.",
+          "serveertemperatuur": "Zet met water van 90°C en laat 3–4 minuten trekken. Serveer Assam met melk apart, Darjeeling en Earl Grey puur."
         },
         {
           "type": "meest-toegankelijk",
           "naam": "Chenin Blanc droog — Loire, Frankrijk",
           "druif": "Chenin Blanc",
-          "smaakprofiel": "Droog, groene appel, kweepeer, witte bloemen, lichte honingtoon en frisse krachtige zuren. Goede body, lange mineralige afdronk.",
-          "omschrijving": "Domaine Huet Vouvray Le Mont Sec, Domaine des Roches Neuves Saumur, Coulée de Serrant Savennières. €12–22. Serveer op 9–11°C.",
-          "waarom_werkt_dit": "Chenin Blanc kan tegelijkertijd omgaan met ei, kip, ham, oude kaas, appel en mosterd — precies de zes belegingen van deze high tea. De appel-kweepeer-aroma's vinden de Granny Smith en mango chutney; de lichte honingtoon past bij de honing-mosterd-crème van de beenham; en de krachtige frisse zuren snijden door alle mayo-crème-belegingen. Voor wie liever een glas witte wijn inschenkt dan bubbels."
+          "smaakprofiel": "Herkomst: Loire-vallei, Frankrijk. Druif: Chenin Blanc. Smaakprofiel: Droog, groene appel, kweepeer, witte bloemen en een lichte honingtoon, met frisse, krachtige zuren.",
+          "omschrijving": "Aroma: Groene appel, kweepeer, witte bloemen en een lichte honingtoon. Smaak en structuur: Droog, met goede body, levendige zuren en een lange, minerale afdronk.",
+          "waarom_werkt_dit": "Chenin Blanc kan tegelijkertijd overweg met ei, kip, ham, oude kaas, appel, mosterd en mediterrane groenten, en daarmee met alle zeven sandwiches. De appel- en kweepeeraroma's vinden de Granny Smith en de mangochutney, de lichte honingtoon past bij de honing-mosterdroomboter van de beenham, en de frisse zuren snijden door alle mayonaise-, crème- en botercomponenten. Voor wie liever een glas witte wijn dan bubbels inschenkt.",
+          "serveertemperatuur": "Serveer op 9–11°C in een witwijnglas."
         }
       ],
       "wine": {
-        "naam": "Champagne Brut Nature",
-        "druif": "Chardonnay en/of Pinot Noir",
-        "toelichting": "Volledig droog, fijne mousse, citrus en mineraliteit — Tarlant, Drappier of Larmandier-Bernier (€25–45). De iconische Britse luxe-pairing voor afternoon tea, snijdt door alle zes belegingen zonder eraan vast te kleven. Serveer op 6–8°C.",
-        "alternatief": "Chenin Blanc droog (Loire) — appel, kweepeer, lichte honing, frisse zuren (Domaine Huet, €12–22). Universeel passend bij alle zes smaken tegelijk."
+        "naam": "Champagne Brut",
+        "druif": "Chardonnay, Pinot Noir en/of Pinot Meunier",
+        "toelichting": "Champagne is de klassieke Britse luxe-pairing bij afternoon tea. De fijne mousse en frisse zuren snijden door boter, mayonaise en crème fraîche en verfrissen het palet tussen elk driehoekje. De lichte rondheid van een Brut gaat soepel om met de zoete en pittige accenten van mangochutney, appel, sjalottencompote, honing-mosterd en balsamico-uien, terwijl de gistige diepte verbindt met het zachte casinobrood. Elk van de zeven sandwiches profiteert daar op een eigen manier van. Serveer op 8–10°C in een champagneflûte of een breed champagneglas.",
+        "alternatief": "Verse pot losse thee (Darjeeling, Earl Grey of Assam), of droge Chenin Blanc uit de Loire"
       }
     },
     {
