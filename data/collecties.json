@@ -1,0 +1,1286 @@
+{
+ "_uitleg": "Beheer van de Fine dining-collectie. 'top' = vaste top 12 (verandert nooit vanzelf). 'voorrang' = de 12 daaronder. 'leden' = overige collectie in vaste volgorde; een nieuw recept toevoegen = slug onderaan 'leden' zetten (gang, basis, dieet, keuken en niveau worden uit het recept afgeleid; 'overrides' kan dat per recept corrigeren). 'laag' = onderaan de collectie. 'herkomst' = eigen creatie, klassieker of geïnspireerd op (alleen met bron die in de recepttekst staat).",
+ "fine-dining": {
+  "top": [
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus",
+   "bloemkoolsoep-geschroeide-coquille-kaviaar",
+   "steak-diane-tafeltheater-cognacsaus",
+   "mangorolletje-krabsalade-limoen-piment-espelette",
+   "zeebaars-champagne-beurre-blanc-prei-hazelnoot",
+   "gamba-appel-meloensalsa-kokos-kerriecreme-serrano",
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar",
+   "krab-tarteletje-wasabi-limoen-granny-smith-tobiko",
+   "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant",
+   "tarbot-champagne-mosterdsaus-groene-druiven-spinazie",
+   "langoustine-filodeeg-appel-gember-dragon",
+   "briochetoast-eendenlever-appel-gember-oude-balsamico"
+  ],
+  "voorrang": [
+   "coquilles-granny-smith-passievrucht-beurre-blanc",
+   "krokante-aardappelrosti-zure-room-kaviaar",
+   "steak-tartaar-toast-eidooieremulsie",
+   "kreeftkroket-vloeibare-bisquekern",
+   "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie",
+   "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast",
+   "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo",
+   "heilbot-honing-boterconfit-venkel-appelsap-balsamico-steirereck",
+   "chocolademousse-olijfolie-fleur-de-sel-krokante-amandel",
+   "sashimi-coquille-shiso-olie-dashi-gelei",
+   "vitello-tonnato-moderno-briochechip",
+   "beef-wellington-flinterdunne-champignonlaag"
+  ],
+  "leden": [
+   "lick-it-up-geroosterde-bloemkool-broccoli-drie-indiase-smeren",
+   "hot-potato-cold-potato-aardappelcreme-spekcrumble",
+   "pad-kaprao-entrecote-krokant-ei-jasmijnrijst-chili-limoenrelish-nusara",
+   "ananascarpaccio-kokosijs-korianderolie",
+   "gepofte-aardappel-zoutkorst-beurre-noisette-parmigiano-essence",
+   "buttermilk-fried-chicken-dennenzout-clove-club",
+   "san-bei-ji-drie-kop-kip-thaise-basilicum-gestoofd-knoflook-betty-liu",
+   "gegrilde-perzik-abrikoos-yoghurtcreme-honing-pistache",
+   "geroosterde-broccoli-ansjovis-knoflook-chili",
+   "gillardeau-oester-witte-chocoladecreme-oscietra-kaviaar",
+   "scheermesjes-houtskoolbbq-beukenrookboter-gerookt-zeezout",
+   "vanille-roomijs-warme-beurre-noisette-geroosterde-hazelnoot-zeezout",
+   "hollandse-garnalen-karnemelk-mierikswortel-dille",
+   "krokante-nori-rijstblokjes-krabsalade-pruimenchutney",
+   "bacalao-pil-pil-kabeljauw-baskische-emulsiesaus-arzak",
+   "appel-tatin-deconstructed-bladerdeegcrunch-vanilleroom",
+   "komkommersalade-wasabi-yoghurt-dille",
+   "krokante-rijstblokjes-tonijntartaar-avocado-gochujang-nobu",
+   "bourride-a-la-provencale-zeebaars-aioli-venkel",
+   "crepes-suzette-sinaasappel-grand-marnier",
+   "langoustines-wasabi-creme-mango-passievrucht-riesling-zuurkool-tim-raue",
+   "zalm-cornets-citroencreme-kaviaar",
+   "deconstructed-lasagne-krokante-hoekjes-bottura-michelin",
+   "ultieme-franse-madeleine-boterzacht",
+   "sopa-de-tortilla-pasilla-guajillo-queso-fresco-maximo-bistrot",
+   "pintxo-noordzeegarnalen-avocado-tomaat",
+   "entrecote-sauce-espelette-rouge-sjalottenjus",
+   "franse-beignets-vanilleroom",
+   "tongfilets-manzanilla-melk-geroosterde-amandel-venkel",
+   "tomaat-sashimi-vanille-rijstazijn",
+   "korean-beef-tartare-ossenhaas-peer-gochugaru-jungsik",
+   "geflambeerde-peperaardbeien-vanille-ijs",
+   "de-aardappel-dulse-beurre-blanc-forel-haringkuit-azijnchip",
+   "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona",
+   "visterrine-heek-pastel-salsa-rosa",
+   "gepocheerde-peer-saffraan-vanille-amandelcrunch",
+   "geglaceerde-mosselen-met-prei-moules-glacees-aux-poireaux",
+   "bladerdeeg-foie-gras-vijgen",
+   "chinese-kippenvleugeltjes-vijfkruiden-honingglazuur",
+   "ijskoude-chocoladewijn-maury",
+   "geroosterde-courgette-pindacreme-chiliolie",
+   "croquetas-de-jamon-casa-marcial",
+   "gewokte-garnalen-gezouten-eidooier",
+   "mille-feuille-aardbei-zwarte-zomertruffel-citroencreme",
+   "gestoomde-gambas-geroosterde-trassi-a-wong",
+   "crepes-vonnassiennes-georges-blanc",
+   "konigsberg-klopse-kalfsgehaktballetjes-saffraan-kappertjessaus",
+   "chocoladeganache-earl-grey-bergamot",
+   "groene-fluwelen-muntsoep-oesterjus-kokkels-gebrande-munt-uliassi",
+   "gekloonde-tomaat-tomatentartaar-watermeloen",
+   "moo-krob-krokante-varkensbuik-thai-chinese-fermentglaze",
+   "torrija-pan-de-aceite-chocoladecreme-olijfolie-fleur-de-sel",
+   "hollandse-witte-asperges-dashi-vinaigrette-miso-creme-gepocheerd-ei",
+   "gebakken-gevulde-eieren-oeufs-jeannette",
+   "ravioli-di-sogliola-tong-citroenbottersaus",
+   "witte-chocolademousse-passievrucht-wasabi",
+   "la-roja-gazpacho-burrata-tomatentartaar",
+   "perfect-ei-rosti-comte-creme-kaviaar",
+   "ravioli-tarbot-spinazie-champagne-beurre-blanc",
+   "citroentartelette-glas-lemon-curd-zanddeegcrumble-creme-fraiche-basilicum",
+   "moules-thermidor-gegratineerde-mosselen-parijse-haute-cuisine",
+   "langoustine-taco-chipotle-saus-zeekraal-kol",
+   "risotto-courgette-burrata-rauwe-garnaal",
+   "mango-kokoscreme-limoen-chili-geroosterde-kokos",
+   "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn",
+   "lauwwarme-oester-schorseneer-kaviaar",
+   "boeuf-bourguignon-de-la-gloire-hemelse-versie",
+   "banaan-avocadomousse-limoen-passievrucht",
+   "scheermesjes-selderijhart-perzikbloesem-siltimur-olie-uliassi",
+   "mossel-vol-au-vent-champignon-cognac-room",
+   "heilbot-tandoorikorst-tuinbonencreme",
+   "sint-jakobsschelpen-geklaarde-boter-citrus-beurre-blanc-zeekruidenvinaigrette-aubergine",
+   "mosselparfait-schelp-bokkom-boter-zeekraal-zuurdesem-wolfgat",
+   "ossenhaas-reverse-sear-paddenstoelenjus-pommes-anna",
+   "tongfilets-manzanilla-jus-sugar-snaps-doperwten-dragon",
+   "pintxo-bacalao-paprika-tomaat",
+   "plin-brasato-rund-krenten-jus-hazelnoot-crumble-mammoliti",
+   "tongrolletje-zee-minestrone-mosseljus-lavasolie-zeekraal",
+   "pintxo-chorizo-del-mar-tonijntartaar",
+   "zeetong-witlof-sinaasappel-beurre-blanc",
+   "vichyssoise-bieslookolie-roomijs",
+   "pintxo-kip-wortelglazuur-krokante-kippenhuid",
+   "bouillabaisse-marseillaise-rouille",
+   "witte-asperges-hollandaise-legere-sinaasappelsaus",
+   "siu-mai-varkensvlees-garnaal-shiitake-kantonese-dim-sum",
+   "krabsalade-mango-kaffir-crisp",
+   "aardappellamellen-majoraan-venkeljus-kokkels-zilverui-spek-uliassi",
+   "uovo-in-camicia-fonduta-piemontese",
+   "langoustineskewer-passievrucht",
+   "zeebaars-sashimi-tomaat-vijf-texturen-tomaten-dashi-singlethread",
+   "gepocheerd-ei-fonduta-parmigiano-zwarte-truffel-kaviaar",
+   "coquilles-kokos-limoenschuim-citroengras",
+   "wortel-gembermousse-sinaasappel-pistache",
+   "watermeloen-currysaus-krokante-aardappelgarnalen",
+   "gnocchi-parisienne-croque-monsieur",
+   "gegrild-eekhoorntjesbrood-cafe-de-paris-geconfijte-eidooier",
+   "zacht-gegaard-ei-pompoencreme-paddenstoel-toscaanse-kaas-culatello",
+   "kobujime-zeebaars-gember-witte-soja",
+   "truffelei-paddenstoelensabayon",
+   "gepocheerde-oesters-heldere-preibouillon",
+   "langoustine-filodeeg-appel-dragon",
+   "langoustines-a-la-nage-bloemkoolcreme-schaaldierennage",
+   "oesters-parels-tapioca-sabayon-kaviaar",
+   "navajas-plancha-warme-escabeche-peterselie-olie-marcona-amandelkruim",
+   "sint-jakobsschelp-zeewier-cascabel-beurre-blanc-zeekraal-nublo",
+   "ajo-blanco-druif-komkommer-peterselie-olie",
+   "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp",
+   "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq",
+   "mini-zuid-thaise-krabcurry-little-gem-sorn-bangkok",
+   "prei-hazelnoot-vinaigrette-zachtgekookt-ei",
+   "nori-chip-avocado-wasabicreme",
+   "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel",
+   "arroz-negro-crujiente-zwarte-rijstkubusjes-pijlinktvis",
+   "tomaat-aardbei-burrata-oude-balsamico-basilicum",
+   "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile",
+   "aardappelcreme-paddenstoel-zacht-ei-krokante-aardappel-balsamico",
+   "daikonrol-rundertartaar-yuzu",
+   "gegrilde-watermeloen-tomaat",
+   "ensalada-pulpo-glaasje",
+   "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes",
+   "gestoomde-eiercustard-coquille-sinaasappel",
+   "langoustine-vanille-boter-citroen-aan-tafel-geopend",
+   "michelin-tafelbrood-restaurantboter",
+   "tomaat-als-steak-tomatenjus-basilicumolie",
+   "krokante-aardappeltegel-huzarensalade-geraspt-ei",
+   "tomatenbouillon-geroosterde-witte-druif-basilicum",
+   "krokante-garnalenlava-garnalenbisque",
+   "tomatendashi-perzik-burrata-nori-zout",
+   "krokante-mini-aardappel-forelkuit-dille-nori",
+   "kreeftstaart-singapore-chili-lacquer-ei-lintjes-mantou",
+   "krokante-viswonton-thaise-basilicum-chilidip",
+   "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander",
+   "mini-krab-tartelet-schaaldiercreme-crispy-nori",
+   "mossel-schelp-tomaat-oloroso-saus-gegrilde-eidooierroom",
+   "nori-cannoli-tonijncreme",
+   "pan-de-cristal-tegel-geroosterde-tomaat-ansjovis-sabayon-eidooiermousse",
+   "sambal-goreng-udang-peteh-amuse",
+   "gelakt-buikspek-noordzeekrab",
+   "michelin-briochebrood-restaurantboter",
+   "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel",
+   "sushi-kokertje-tonijn-gember-wasabi",
+   "pulpo-glaasje-aardappelcreme"
+  ],
+  "laag": [
+   "transparante-pesto-ravioli-parmigiano-saus-disfrutar",
+   "olie-gegaarde-ossenhaas-piemontese-salsa-verde-cantabrische-ansjovis",
+   "bottura-psychedelic-veal-kalf-eetbaar-schilderij",
+   "de-rolex-pancetta-foie-gras-eidooier",
+   "zwarte-truffel-warme-vanilleroom-aardappelcrunch",
+   "plastic-soep-coquille-komkommerwater-zeekraal-dilleolie",
+   "kalf-in-dashi-gefermenteerde-bosbes-manoir-tokio",
+   "raviolo-al-uovo-vloeibare-eidooier-ricotta-salieboter",
+   "daikon-helder-zeewater-water-hoofdingredient-myojaku",
+   "eetbare-stenen-krieltjes-asmantel-knoflookaioli-mugaritz",
+   "dumpling-jamon-iberico-truffeldooier-sherrybouillon",
+   "zakken-door-het-ijs-oester-vermouth-komkommerijs-zeekraal-oscietra",
+   "tajarin-bevroren-ansjovisboter-zwarte-olijfkruim-blauwe-bessen-uliassi",
+   "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi",
+   "palmhart-fettuccine-beurre-noisette-salie-parmigiano-popcornpoeder-dom",
+   "cappuccino-inktvis-aardappelschuim"
+  ],
+  "tagline": {
+   "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": "Fruitig, kokos, krokante serrano",
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": "Krokant vel, umami, citrus",
+   "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": "Koud, fris, scherp, krokant",
+   "bloemkoolsoep-geschroeide-coquille-kaviaar": "Zijdezacht, zilt, drie witte smaken",
+   "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant": "Citrus, thee, krokante scherf",
+   "langoustine-filodeeg-appel-gember-dragon": "Krokant filodeeg, fris en fruitig",
+   "steak-diane-tafeltheater-cognacsaus": "Cognac, Dijon, glanzende panjus",
+   "zeebaars-champagne-beurre-blanc-prei-hazelnoot": "Krokante huid, champagne-beurre blanc",
+   "mangorolletje-krabsalade-limoen-piment-espelette": "Mango, krabsalade, limoen",
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": "Rauw, peer, venkel-jalapeñobouillon",
+   "tarbot-champagne-mosterdsaus-groene-druiven-spinazie": "Champagne-mosterdsaus, groene druiven",
+   "briochetoast-eendenlever-appel-gember-oude-balsamico": "Eendenlever, appel-gember, balsamico"
+  },
+  "herkomst": {
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": {
+    "type": "eigen"
+   },
+   "bloemkoolsoep-geschroeide-coquille-kaviaar": {
+    "type": "eigen"
+   },
+   "steak-diane-tafeltheater-cognacsaus": {
+    "type": "klassieker"
+   },
+   "mangorolletje-krabsalade-limoen-piment-espelette": {
+    "type": "eigen"
+   },
+   "zeebaars-champagne-beurre-blanc-prei-hazelnoot": {
+    "type": "eigen"
+   },
+   "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": {
+    "type": "eigen"
+   },
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
+    "type": "eigen"
+   },
+   "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": {
+    "type": "eigen"
+   },
+   "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant": {
+    "type": "eigen"
+   },
+   "tarbot-champagne-mosterdsaus-groene-druiven-spinazie": {
+    "type": "inspiratie",
+    "bron": "Cheval Blanc"
+   },
+   "langoustine-filodeeg-appel-gember-dragon": {
+    "type": "eigen"
+   },
+   "briochetoast-eendenlever-appel-gember-oude-balsamico": {
+    "type": "eigen"
+   },
+   "coquilles-granny-smith-passievrucht-beurre-blanc": {
+    "type": "eigen"
+   },
+   "krokante-aardappelrosti-zure-room-kaviaar": {
+    "type": "eigen"
+   },
+   "steak-tartaar-toast-eidooieremulsie": {
+    "type": "eigen"
+   },
+   "kreeftkroket-vloeibare-bisquekern": {
+    "type": "eigen"
+   },
+   "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": {
+    "type": "eigen"
+   },
+   "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast": {
+    "type": "eigen"
+   },
+   "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo": {
+    "type": "inspiratie",
+    "bron": "Maido"
+   },
+   "heilbot-honing-boterconfit-venkel-appelsap-balsamico-steirereck": {
+    "type": "inspiratie",
+    "bron": "Steirereck"
+   },
+   "chocolademousse-olijfolie-fleur-de-sel-krokante-amandel": {
+    "type": "eigen"
+   },
+   "sashimi-coquille-shiso-olie-dashi-gelei": {
+    "type": "eigen"
+   },
+   "vitello-tonnato-moderno-briochechip": {
+    "type": "klassieker"
+   },
+   "beef-wellington-flinterdunne-champignonlaag": {
+    "type": "klassieker"
+   },
+   "lick-it-up-geroosterde-bloemkool-broccoli-drie-indiase-smeren": {
+    "type": "inspiratie",
+    "bron": "Gaggan"
+   },
+   "hot-potato-cold-potato-aardappelcreme-spekcrumble": {
+    "type": "inspiratie",
+    "bron": "Alinea (Grant Achatz)"
+   },
+   "pad-kaprao-entrecote-krokant-ei-jasmijnrijst-chili-limoenrelish-nusara": {
+    "type": "inspiratie",
+    "bron": "Nusara"
+   },
+   "ananascarpaccio-kokosijs-korianderolie": {
+    "type": "inspiratie",
+    "bron": "Anne-Sophie Pic"
+   },
+   "gepofte-aardappel-zoutkorst-beurre-noisette-parmigiano-essence": {
+    "type": "inspiratie",
+    "bron": "Reale"
+   },
+   "buttermilk-fried-chicken-dennenzout-clove-club": {
+    "type": "inspiratie",
+    "bron": "The Clove Club"
+   },
+   "san-bei-ji-drie-kop-kip-thaise-basilicum-gestoofd-knoflook-betty-liu": {
+    "type": "inspiratie",
+    "bron": "Betty Liu"
+   },
+   "gegrilde-perzik-abrikoos-yoghurtcreme-honing-pistache": {
+    "type": "klassieker"
+   },
+   "geroosterde-broccoli-ansjovis-knoflook-chili": {
+    "type": "inspiratie",
+    "bron": "Alain Passard & Massimo Bottura"
+   },
+   "gillardeau-oester-witte-chocoladecreme-oscietra-kaviaar": {
+    "type": "inspiratie",
+    "bron": "Heston Blumenthal"
+   },
+   "scheermesjes-houtskoolbbq-beukenrookboter-gerookt-zeezout": {
+    "type": "inspiratie",
+    "bron": "Etxebarri"
+   },
+   "vanille-roomijs-warme-beurre-noisette-geroosterde-hazelnoot-zeezout": {
+    "type": "klassieker"
+   },
+   "hollandse-garnalen-karnemelk-mierikswortel-dille": {
+    "type": "inspiratie",
+    "bron": "Geranium"
+   },
+   "krokante-nori-rijstblokjes-krabsalade-pruimenchutney": {
+    "type": "inspiratie",
+    "bron": "Atomix"
+   },
+   "bacalao-pil-pil-kabeljauw-baskische-emulsiesaus-arzak": {
+    "type": "inspiratie",
+    "bron": "Baskische Klassieker In Arzak"
+   },
+   "appel-tatin-deconstructed-bladerdeegcrunch-vanilleroom": {
+    "type": "klassieker"
+   },
+   "komkommersalade-wasabi-yoghurt-dille": {
+    "type": "inspiratie",
+    "bron": "Alain Ducasse"
+   },
+   "krokante-rijstblokjes-tonijntartaar-avocado-gochujang-nobu": {
+    "type": "inspiratie",
+    "bron": "Nobu"
+   },
+   "bourride-a-la-provencale-zeebaars-aioli-venkel": {
+    "type": "klassieker"
+   },
+   "crepes-suzette-sinaasappel-grand-marnier": {
+    "type": "klassieker"
+   },
+   "langoustines-wasabi-creme-mango-passievrucht-riesling-zuurkool-tim-raue": {
+    "type": "inspiratie",
+    "bron": "Tim Raue"
+   },
+   "zalm-cornets-citroencreme-kaviaar": {
+    "type": "inspiratie",
+    "bron": "Thomas Keller"
+   },
+   "deconstructed-lasagne-krokante-hoekjes-bottura-michelin": {
+    "type": "inspiratie",
+    "bron": "Bottura"
+   },
+   "ultieme-franse-madeleine-boterzacht": {
+    "type": "klassieker"
+   },
+   "sopa-de-tortilla-pasilla-guajillo-queso-fresco-maximo-bistrot": {
+    "type": "inspiratie",
+    "bron": "Máximo Bistrot"
+   },
+   "pintxo-noordzeegarnalen-avocado-tomaat": {
+    "type": "inspiratie",
+    "bron": "Jonnie Boer (De Librije)"
+   },
+   "entrecote-sauce-espelette-rouge-sjalottenjus": {
+    "type": "inspiratie",
+    "bron": "Baskisch-Bourgondische"
+   },
+   "franse-beignets-vanilleroom": {
+    "type": "klassieker"
+   },
+   "tongfilets-manzanilla-melk-geroosterde-amandel-venkel": {
+    "type": "inspiratie",
+    "bron": "Gagnaire"
+   },
+   "tomaat-sashimi-vanille-rijstazijn": {
+    "type": "inspiratie",
+    "bron": "Den (Zaiyu Hasegawa)"
+   },
+   "korean-beef-tartare-ossenhaas-peer-gochugaru-jungsik": {
+    "type": "inspiratie",
+    "bron": "Jungsik"
+   },
+   "geflambeerde-peperaardbeien-vanille-ijs": {
+    "type": "klassieker"
+   },
+   "de-aardappel-dulse-beurre-blanc-forel-haringkuit-azijnchip": {
+    "type": "inspiratie",
+    "bron": "Clare Smyth (Core)"
+   },
+   "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona": {
+    "type": "inspiratie",
+    "bron": "Azurmendi"
+   },
+   "visterrine-heek-pastel-salsa-rosa": {
+    "type": "inspiratie",
+    "bron": "Juan Mari Arzak"
+   },
+   "gepocheerde-peer-saffraan-vanille-amandelcrunch": {
+    "type": "inspiratie",
+    "bron": "Anne-Sophie Pic"
+   },
+   "geglaceerde-mosselen-met-prei-moules-glacees-aux-poireaux": {
+    "type": "klassieker"
+   },
+   "bladerdeeg-foie-gras-vijgen": {
+    "type": "inspiratie",
+    "bron": "Lhardy, Madrid"
+   },
+   "chinese-kippenvleugeltjes-vijfkruiden-honingglazuur": {
+    "type": "inspiratie",
+    "bron": "Pierre Gagnaire & Julien Royer"
+   },
+   "ijskoude-chocoladewijn-maury": {
+    "type": "inspiratie",
+    "bron": "Heston Blumenthal"
+   },
+   "geroosterde-courgette-pindacreme-chiliolie": {
+    "type": "inspiratie",
+    "bron": "Alexandre Mazzia"
+   },
+   "croquetas-de-jamon-casa-marcial": {
+    "type": "inspiratie",
+    "bron": "Casa Marcial"
+   },
+   "gewokte-garnalen-gezouten-eidooier": {
+    "type": "inspiratie",
+    "bron": "Julien Royer"
+   },
+   "mille-feuille-aardbei-zwarte-zomertruffel-citroencreme": {
+    "type": "klassieker"
+   },
+   "gestoomde-gambas-geroosterde-trassi-a-wong": {
+    "type": "inspiratie",
+    "bron": "Andrew Wong (A. Wong)"
+   },
+   "crepes-vonnassiennes-georges-blanc": {
+    "type": "inspiratie",
+    "bron": "Georges Blanc"
+   },
+   "konigsberg-klopse-kalfsgehaktballetjes-saffraan-kappertjessaus": {
+    "type": "inspiratie",
+    "bron": "Sühring (Bangkok)"
+   },
+   "chocoladeganache-earl-grey-bergamot": {
+    "type": "inspiratie",
+    "bron": "Anne-Sophie Pic"
+   },
+   "groene-fluwelen-muntsoep-oesterjus-kokkels-gebrande-munt-uliassi": {
+    "type": "inspiratie",
+    "bron": "Uliassi"
+   },
+   "gekloonde-tomaat-tomatentartaar-watermeloen": {
+    "type": "inspiratie",
+    "bron": "Paul Pairet"
+   },
+   "moo-krob-krokante-varkensbuik-thai-chinese-fermentglaze": {
+    "type": "inspiratie",
+    "bron": "Potong"
+   },
+   "torrija-pan-de-aceite-chocoladecreme-olijfolie-fleur-de-sel": {
+    "type": "klassieker"
+   },
+   "hollandse-witte-asperges-dashi-vinaigrette-miso-creme-gepocheerd-ei": {
+    "type": "inspiratie",
+    "bron": "Sézanne"
+   },
+   "gebakken-gevulde-eieren-oeufs-jeannette": {
+    "type": "klassieker"
+   },
+   "ravioli-di-sogliola-tong-citroenbottersaus": {
+    "type": "klassieker"
+   },
+   "witte-chocolademousse-passievrucht-wasabi": {
+    "type": "inspiratie",
+    "bron": "Pierre Gagnaire"
+   },
+   "la-roja-gazpacho-burrata-tomatentartaar": {
+    "type": "inspiratie",
+    "bron": "Martín Berasategui"
+   },
+   "perfect-ei-rosti-comte-creme-kaviaar": {
+    "type": "klassieker"
+   },
+   "ravioli-tarbot-spinazie-champagne-beurre-blanc": {
+    "type": "klassieker"
+   },
+   "citroentartelette-glas-lemon-curd-zanddeegcrumble-creme-fraiche-basilicum": {
+    "type": "eigen"
+   },
+   "moules-thermidor-gegratineerde-mosselen-parijse-haute-cuisine": {
+    "type": "klassieker"
+   },
+   "langoustine-taco-chipotle-saus-zeekraal-kol": {
+    "type": "inspiratie",
+    "bron": "Kol"
+   },
+   "risotto-courgette-burrata-rauwe-garnaal": {
+    "type": "inspiratie",
+    "bron": "trattoria L'Angolo Tondo"
+   },
+   "mango-kokoscreme-limoen-chili-geroosterde-kokos": {
+    "type": "eigen"
+   },
+   "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn": {
+    "type": "inspiratie",
+    "bron": "Atelier Crenn"
+   },
+   "lauwwarme-oester-schorseneer-kaviaar": {
+    "type": "inspiratie",
+    "bron": "Erik van Loo"
+   },
+   "boeuf-bourguignon-de-la-gloire-hemelse-versie": {
+    "type": "klassieker"
+   },
+   "banaan-avocadomousse-limoen-passievrucht": {
+    "type": "eigen"
+   },
+   "scheermesjes-selderijhart-perzikbloesem-siltimur-olie-uliassi": {
+    "type": "inspiratie",
+    "bron": "Uliassi"
+   },
+   "mossel-vol-au-vent-champignon-cognac-room": {
+    "type": "klassieker"
+   },
+   "heilbot-tandoorikorst-tuinbonencreme": {
+    "type": "inspiratie",
+    "bron": "Soenil Bahadoer (GEM)"
+   },
+   "sint-jakobsschelpen-geklaarde-boter-citrus-beurre-blanc-zeekruidenvinaigrette-aubergine": {
+    "type": "inspiratie",
+    "bron": "Aubergine"
+   },
+   "mosselparfait-schelp-bokkom-boter-zeekraal-zuurdesem-wolfgat": {
+    "type": "inspiratie",
+    "bron": "Wolfgat"
+   },
+   "ossenhaas-reverse-sear-paddenstoelenjus-pommes-anna": {
+    "type": "klassieker"
+   },
+   "tongfilets-manzanilla-jus-sugar-snaps-doperwten-dragon": {
+    "type": "inspiratie",
+    "bron": "Darroze"
+   },
+   "pintxo-bacalao-paprika-tomaat": {
+    "type": "inspiratie",
+    "bron": "Arzak & Berasategui"
+   },
+   "plin-brasato-rund-krenten-jus-hazelnoot-crumble-mammoliti": {
+    "type": "inspiratie",
+    "bron": "Mammoliti"
+   },
+   "tongrolletje-zee-minestrone-mosseljus-lavasolie-zeekraal": {
+    "type": "inspiratie",
+    "bron": "Core"
+   },
+   "pintxo-chorizo-del-mar-tonijntartaar": {
+    "type": "inspiratie",
+    "bron": "Ángel León (Aponiente)"
+   },
+   "zeetong-witlof-sinaasappel-beurre-blanc": {
+    "type": "inspiratie",
+    "bron": "Georges Blanc"
+   },
+   "vichyssoise-bieslookolie-roomijs": {
+    "type": "klassieker"
+   },
+   "pintxo-kip-wortelglazuur-krokante-kippenhuid": {
+    "type": "inspiratie",
+    "bron": "Arzak & Berasategui"
+   },
+   "bouillabaisse-marseillaise-rouille": {
+    "type": "klassieker"
+   },
+   "witte-asperges-hollandaise-legere-sinaasappelsaus": {
+    "type": "klassieker"
+   },
+   "siu-mai-varkensvlees-garnaal-shiitake-kantonese-dim-sum": {
+    "type": "inspiratie",
+    "bron": "Kantonese Dim Sum"
+   },
+   "krabsalade-mango-kaffir-crisp": {
+    "type": "eigen"
+   },
+   "aardappellamellen-majoraan-venkeljus-kokkels-zilverui-spek-uliassi": {
+    "type": "inspiratie",
+    "bron": "Uliassi"
+   },
+   "uovo-in-camicia-fonduta-piemontese": {
+    "type": "klassieker"
+   },
+   "langoustineskewer-passievrucht": {
+    "type": "eigen"
+   },
+   "zeebaars-sashimi-tomaat-vijf-texturen-tomaten-dashi-singlethread": {
+    "type": "inspiratie",
+    "bron": "Singlethread"
+   },
+   "gepocheerd-ei-fonduta-parmigiano-zwarte-truffel-kaviaar": {
+    "type": "klassieker"
+   },
+   "coquilles-kokos-limoenschuim-citroengras": {
+    "type": "eigen"
+   },
+   "wortel-gembermousse-sinaasappel-pistache": {
+    "type": "inspiratie",
+    "bron": "Anne-Sophie Pic"
+   },
+   "watermeloen-currysaus-krokante-aardappelgarnalen": {
+    "type": "inspiratie",
+    "bron": "Simon Hulstone (The Elephant)"
+   },
+   "gnocchi-parisienne-croque-monsieur": {
+    "type": "eigen"
+   },
+   "gegrild-eekhoorntjesbrood-cafe-de-paris-geconfijte-eidooier": {
+    "type": "inspiratie",
+    "bron": "Alain Passard (L'Arpège)"
+   },
+   "zacht-gegaard-ei-pompoencreme-paddenstoel-toscaanse-kaas-culatello": {
+    "type": "inspiratie",
+    "bron": "trattoria L'Angolo Tondo"
+   },
+   "kobujime-zeebaars-gember-witte-soja": {
+    "type": "eigen"
+   },
+   "truffelei-paddenstoelensabayon": {
+    "type": "inspiratie",
+    "bron": "Gilles Goujon"
+   },
+   "gepocheerde-oesters-heldere-preibouillon": {
+    "type": "inspiratie",
+    "bron": "Eric Ripert (Le Bernardin)"
+   },
+   "langoustine-filodeeg-appel-dragon": {
+    "type": "eigen"
+   },
+   "langoustines-a-la-nage-bloemkoolcreme-schaaldierennage": {
+    "type": "klassieker"
+   },
+   "oesters-parels-tapioca-sabayon-kaviaar": {
+    "type": "inspiratie",
+    "bron": "Thomas Keller"
+   },
+   "navajas-plancha-warme-escabeche-peterselie-olie-marcona-amandelkruim": {
+    "type": "eigen"
+   },
+   "sint-jakobsschelp-zeewier-cascabel-beurre-blanc-zeekraal-nublo": {
+    "type": "inspiratie",
+    "bron": "Nublo"
+   },
+   "ajo-blanco-druif-komkommer-peterselie-olie": {
+    "type": "eigen"
+   },
+   "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": {
+    "type": "eigen"
+   },
+   "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq": {
+    "type": "inspiratie",
+    "bron": "Christian Le Squer"
+   },
+   "mini-zuid-thaise-krabcurry-little-gem-sorn-bangkok": {
+    "type": "eigen"
+   },
+   "prei-hazelnoot-vinaigrette-zachtgekookt-ei": {
+    "type": "eigen"
+   },
+   "nori-chip-avocado-wasabicreme": {
+    "type": "eigen"
+   },
+   "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel": {
+    "type": "eigen"
+   },
+   "arroz-negro-crujiente-zwarte-rijstkubusjes-pijlinktvis": {
+    "type": "eigen"
+   },
+   "tomaat-aardbei-burrata-oude-balsamico-basilicum": {
+    "type": "eigen"
+   },
+   "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile": {
+    "type": "eigen"
+   },
+   "aardappelcreme-paddenstoel-zacht-ei-krokante-aardappel-balsamico": {
+    "type": "eigen"
+   },
+   "daikonrol-rundertartaar-yuzu": {
+    "type": "eigen"
+   },
+   "gegrilde-watermeloen-tomaat": {
+    "type": "eigen"
+   },
+   "ensalada-pulpo-glaasje": {
+    "type": "eigen"
+   },
+   "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes": {
+    "type": "eigen"
+   },
+   "gestoomde-eiercustard-coquille-sinaasappel": {
+    "type": "eigen"
+   },
+   "langoustine-vanille-boter-citroen-aan-tafel-geopend": {
+    "type": "eigen"
+   },
+   "michelin-tafelbrood-restaurantboter": {
+    "type": "eigen"
+   },
+   "tomaat-als-steak-tomatenjus-basilicumolie": {
+    "type": "eigen"
+   },
+   "krokante-aardappeltegel-huzarensalade-geraspt-ei": {
+    "type": "eigen"
+   },
+   "tomatenbouillon-geroosterde-witte-druif-basilicum": {
+    "type": "eigen"
+   },
+   "krokante-garnalenlava-garnalenbisque": {
+    "type": "eigen"
+   },
+   "tomatendashi-perzik-burrata-nori-zout": {
+    "type": "eigen"
+   },
+   "krokante-mini-aardappel-forelkuit-dille-nori": {
+    "type": "eigen"
+   },
+   "kreeftstaart-singapore-chili-lacquer-ei-lintjes-mantou": {
+    "type": "eigen"
+   },
+   "krokante-viswonton-thaise-basilicum-chilidip": {
+    "type": "eigen"
+   },
+   "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander": {
+    "type": "eigen"
+   },
+   "mini-krab-tartelet-schaaldiercreme-crispy-nori": {
+    "type": "eigen"
+   },
+   "mossel-schelp-tomaat-oloroso-saus-gegrilde-eidooierroom": {
+    "type": "eigen"
+   },
+   "nori-cannoli-tonijncreme": {
+    "type": "eigen"
+   },
+   "pan-de-cristal-tegel-geroosterde-tomaat-ansjovis-sabayon-eidooiermousse": {
+    "type": "eigen"
+   },
+   "sambal-goreng-udang-peteh-amuse": {
+    "type": "eigen"
+   },
+   "gelakt-buikspek-noordzeekrab": {
+    "type": "eigen"
+   },
+   "michelin-briochebrood-restaurantboter": {
+    "type": "eigen"
+   },
+   "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel": {
+    "type": "eigen"
+   },
+   "sushi-kokertje-tonijn-gember-wasabi": {
+    "type": "eigen"
+   },
+   "pulpo-glaasje-aardappelcreme": {
+    "type": "eigen"
+   },
+   "transparante-pesto-ravioli-parmigiano-saus-disfrutar": {
+    "type": "inspiratie",
+    "bron": "Disfrutar"
+   },
+   "olie-gegaarde-ossenhaas-piemontese-salsa-verde-cantabrische-ansjovis": {
+    "type": "eigen"
+   },
+   "bottura-psychedelic-veal-kalf-eetbaar-schilderij": {
+    "type": "inspiratie",
+    "bron": "Massimo Bottura"
+   },
+   "de-rolex-pancetta-foie-gras-eidooier": {
+    "type": "eigen"
+   },
+   "zwarte-truffel-warme-vanilleroom-aardappelcrunch": {
+    "type": "eigen"
+   },
+   "plastic-soep-coquille-komkommerwater-zeekraal-dilleolie": {
+    "type": "eigen"
+   },
+   "kalf-in-dashi-gefermenteerde-bosbes-manoir-tokio": {
+    "type": "eigen"
+   },
+   "raviolo-al-uovo-vloeibare-eidooier-ricotta-salieboter": {
+    "type": "eigen"
+   },
+   "daikon-helder-zeewater-water-hoofdingredient-myojaku": {
+    "type": "inspiratie",
+    "bron": "Myojaku"
+   },
+   "eetbare-stenen-krieltjes-asmantel-knoflookaioli-mugaritz": {
+    "type": "inspiratie",
+    "bron": "Mugaritz"
+   },
+   "dumpling-jamon-iberico-truffeldooier-sherrybouillon": {
+    "type": "eigen"
+   },
+   "zakken-door-het-ijs-oester-vermouth-komkommerijs-zeekraal-oscietra": {
+    "type": "eigen"
+   },
+   "tajarin-bevroren-ansjovisboter-zwarte-olijfkruim-blauwe-bessen-uliassi": {
+    "type": "inspiratie",
+    "bron": "Uliassi"
+   },
+   "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi": {
+    "type": "inspiratie",
+    "bron": "Uliassi"
+   },
+   "palmhart-fettuccine-beurre-noisette-salie-parmigiano-popcornpoeder-dom": {
+    "type": "inspiratie",
+    "bron": "D.O.M."
+   },
+   "cappuccino-inktvis-aardappelschuim": {
+    "type": "eigen"
+   }
+  },
+  "overrides": {
+   "krokante-aardappelrosti-zure-room-kaviaar": {
+    "basis": "Groente, ei & kaas"
+   },
+   "geroosterde-broccoli-ansjovis-knoflook-chili": {
+    "basis": "Groente, ei & kaas"
+   },
+   "konigsberg-klopse-kalfsgehaktballetjes-saffraan-kappertjessaus": {
+    "basis": "Vlees",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona": {
+    "basis": "Groente, ei & kaas"
+   },
+   "perfect-ei-rosti-comte-creme-kaviaar": {
+    "basis": "Groente, ei & kaas"
+   },
+   "sambal-goreng-udang-peteh-amuse": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "lick-it-up-geroosterde-bloemkool-broccoli-drie-indiase-smeren": {
+    "basis": "Groente, ei & kaas",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "komkommersalade-wasabi-yoghurt-dille": {
+    "basis": "Groente, ei & kaas"
+   },
+   "geroosterde-courgette-pindacreme-chiliolie": {
+    "basis": "Groente, ei & kaas",
+    "dieet": {
+     "klasse": "vegan",
+     "reden": "handmatig gecontroleerd: pindakaas, kokosmelk, soja: geen dierlijke ingrediënten; \"vlees\" is het vruchtvlees"
+    }
+   },
+   "tomatenbouillon-geroosterde-witte-druif-basilicum": {
+    "basis": "Groente, ei & kaas",
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "ajo-blanco-druif-komkommer-peterselie-olie": {
+    "basis": "Groente, ei & kaas"
+   },
+   "tomaat-aardbei-burrata-oude-balsamico-basilicum": {
+    "basis": "Groente, ei & kaas"
+   },
+   "zwarte-truffel-warme-vanilleroom-aardappelcrunch": {
+    "basis": "Groente, ei & kaas"
+   },
+   "hot-potato-cold-potato-aardappelcreme-spekcrumble": {
+    "basis": "Groente, ei & kaas"
+   },
+   "gepofte-aardappel-zoutkorst-beurre-noisette-parmigiano-essence": {
+    "basis": "Groente, ei & kaas"
+   },
+   "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast": {
+    "basis": "Groente, ei & kaas"
+   },
+   "gekloonde-tomaat-tomatentartaar-watermeloen": {
+    "basis": "Groente, ei & kaas"
+   },
+   "tomaat-sashimi-vanille-rijstazijn": {
+    "basis": "Groente, ei & kaas",
+    "dieet": {
+     "klasse": "vegetarisch",
+     "reden": "handmatig gecontroleerd: roomboter; vis wordt alleen als vergelijking genoemd"
+    }
+   },
+   "la-roja-gazpacho-burrata-tomatentartaar": {
+    "basis": "Groente, ei & kaas"
+   },
+   "tomatendashi-perzik-burrata-nori-zout": {
+    "basis": "Groente, ei & kaas",
+    "dieet": {
+     "klasse": "controleren",
+     "reden": "\"lichte dashi (instant)\": instant-dashi bevat vaak bonito (vis); samenstelling onbekend, daarom niet in de dieetfilters"
+    }
+   },
+   "deconstructed-lasagne-krokante-hoekjes-bottura-michelin": {
+    "basis": "Vlees"
+   },
+   "bottura-psychedelic-veal-kalf-eetbaar-schilderij": {
+    "basis": "Vlees"
+   },
+   "kalf-in-dashi-gefermenteerde-bosbes-manoir-tokio": {
+    "basis": "Vlees",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "olie-gegaarde-ossenhaas-piemontese-salsa-verde-cantabrische-ansjovis": {
+    "basis": "Vlees",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "de-rolex-pancetta-foie-gras-eidooier": {
+    "basis": "Vlees"
+   },
+   "buttermilk-fried-chicken-dennenzout-clove-club": {
+    "basis": "Vlees",
+    "gang": [
+     "Amuse & kleine hap"
+    ]
+   },
+   "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel": {
+    "basis": "Vlees"
+   },
+   "bladerdeeg-foie-gras-vijgen": {
+    "basis": "Vlees",
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "gegrild-eekhoorntjesbrood-cafe-de-paris-geconfijte-eidooier": {
+    "basis": "Groente, ei & kaas"
+   },
+   "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq": {
+    "basis": "Vis",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "ravioli-tarbot-spinazie-champagne-beurre-blanc": {
+    "basis": "Vis"
+   },
+   "ravioli-di-sogliola-tong-citroenbottersaus": {
+    "basis": "Vis"
+   },
+   "dumpling-jamon-iberico-truffeldooier-sherrybouillon": {
+    "basis": "Vlees",
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "heilbot-tandoorikorst-tuinbonencreme": {
+    "basis": "Vis",
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "daikon-helder-zeewater-water-hoofdingredient-myojaku": {
+    "basis": "Groente, ei & kaas"
+   },
+   "eetbare-stenen-krieltjes-asmantel-knoflookaioli-mugaritz": {
+    "basis": "Groente, ei & kaas"
+   },
+   "palmhart-fettuccine-beurre-noisette-salie-parmigiano-popcornpoeder-dom": {
+    "basis": "Groente, ei & kaas",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "transparante-pesto-ravioli-parmigiano-saus-disfrutar": {
+    "basis": "Groente, ei & kaas"
+   },
+   "raviolo-al-uovo-vloeibare-eidooier-ricotta-salieboter": {
+    "basis": "Groente, ei & kaas"
+   },
+   "zacht-gegaard-ei-pompoencreme-paddenstoel-toscaanse-kaas-culatello": {
+    "basis": "Groente, ei & kaas"
+   },
+   "michelin-tafelbrood-restaurantboter": {
+    "basis": "Groente, ei & kaas"
+   },
+   "michelin-briochebrood-restaurantboter": {
+    "basis": "Groente, ei & kaas"
+   },
+   "gnocchi-parisienne-croque-monsieur": {
+    "basis": "Groente, ei & kaas",
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "tajarin-bevroren-ansjovisboter-zwarte-olijfkruim-blauwe-bessen-uliassi": {
+    "basis": "Vis"
+   },
+   "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "cappuccino-inktvis-aardappelschuim": {
+    "basis": "Schaal- & schelpdieren",
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "zakken-door-het-ijs-oester-vermouth-komkommerijs-zeekraal-oscietra": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "aardappellamellen-majoraan-venkeljus-kokkels-zilverui-spek-uliassi": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "groene-fluwelen-muntsoep-oesterjus-kokkels-gebrande-munt-uliassi": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "scheermesjes-selderijhart-perzikbloesem-siltimur-olie-uliassi": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "tongrolletje-zee-minestrone-mosseljus-lavasolie-zeekraal": {
+    "basis": "Vis"
+   },
+   "tongfilets-manzanilla-jus-sugar-snaps-doperwten-dragon": {
+    "basis": "Vis"
+   },
+   "tongfilets-manzanilla-melk-geroosterde-amandel-venkel": {
+    "basis": "Vis"
+   },
+   "heilbot-honing-boterconfit-venkel-appelsap-balsamico-steirereck": {
+    "basis": "Vis"
+   },
+   "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo": {
+    "basis": "Vis"
+   },
+   "langoustines-wasabi-creme-mango-passievrucht-riesling-zuurkool-tim-raue": {
+    "basis": "Schaal- & schelpdieren"
+   },
+   "mangorolletje-krabsalade-limoen-piment-espelette": {
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "zeebaars-champagne-beurre-blanc-prei-hazelnoot": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
+    "gang": [
+     "Voorgerecht"
+    ]
+   },
+   "langoustine-filodeeg-appel-gember-dragon": {
+    "gang": [
+     "Voorgerecht"
+    ]
+   },
+   "briochetoast-eendenlever-appel-gember-oude-balsamico": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "risotto-courgette-burrata-rauwe-garnaal": {
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "chinese-kippenvleugeltjes-vijfkruiden-honingglazuur": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Hoofdgerecht"
+    ]
+   },
+   "crepes-vonnassiennes-georges-blanc": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "langoustine-taco-chipotle-saus-zeekraal-kol": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "langoustineskewer-passievrucht": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "gegrilde-watermeloen-tomaat": {
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "krokante-viswonton-thaise-basilicum-chilidip": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "krokante-garnalenlava-garnalenbisque": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "ensalada-pulpo-glaasje": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "pulpo-glaasje-aardappelcreme": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "gestoomde-eiercustard-coquille-sinaasappel": {
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "arroz-negro-crujiente-zwarte-rijstkubusjes-pijlinktvis": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "pad-kaprao-entrecote-krokant-ei-jasmijnrijst-chili-limoenrelish-nusara": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "bouillabaisse-marseillaise-rouille": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "bourride-a-la-provencale-zeebaars-aioli-venkel": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "zeetong-witlof-sinaasappel-beurre-blanc": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": {
+    "gang": [
+     "Hoofdgerecht",
+     "Voorgerecht"
+    ]
+   },
+   "kobujime-zeebaars-gember-witte-soja": {
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "korean-beef-tartare-ossenhaas-peer-gochugaru-jungsik": {
+    "gang": [
+     "Voorgerecht",
+     "Amuse & kleine hap"
+    ]
+   },
+   "siu-mai-varkensvlees-garnaal-shiitake-kantonese-dim-sum": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "gelakt-buikspek-noordzeekrab": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "sushi-kokertje-tonijn-gember-wasabi": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "mini-krab-tartelet-schaaldiercreme-crispy-nori": {
+    "gang": [
+     "Amuse & kleine hap",
+     "Voorgerecht"
+    ]
+   },
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": {
+    "gang": [
+     "Voorgerecht",
+     "Hoofdgerecht"
+    ]
+   },
+   "bloemkoolsoep-geschroeide-coquille-kaviaar": {
+    "gang": [
+     "Voorgerecht"
+    ]
+   },
+   "ultieme-franse-madeleine-boterzacht": {
+    "dieet": {
+     "klasse": "vegetarisch",
+     "reden": "handmatig gecontroleerd: eieren en boter; \"schelpvorm\" in de stappen verwijst naar de vorm"
+    }
+   },
+   "tomaat-als-steak-tomatenjus-basilicumolie": {
+    "dieet": {
+     "klasse": "vegetarisch",
+     "reden": "handmatig gecontroleerd: groentebouillon en boter; \"vleesjus\" is een vergelijking"
+    }
+   },
+   "mango-kokoscreme-limoen-chili-geroosterde-kokos": {
+    "dieet": {
+     "klasse": "vegan",
+     "reden": "handmatig gecontroleerd: kokosroom, geen zuivel, ei of honing"
+    }
+   }
+  },
+  "tijd_label": {
+   "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": "40 min",
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": "± 50 min",
+   "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": "15 min",
+   "bloemkoolsoep-geschroeide-coquille-kaviaar": "50 min",
+   "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant": "± 1 u 45",
+   "langoustine-filodeeg-appel-gember-dragon": "35 min"
+  }
+ }
+}
