@@ -34,6 +34,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/beoordeling/beoordeling.css">
   <style>
     .portie-wrap{display:flex;align-items:center;gap:10px;padding:14px 44px 10px;font-family:'Lato',sans-serif;font-size:14px;color:#5a3e2b}
     .portie-wrap label{font-weight:600;color:#4A3728}
@@ -42,29 +43,6 @@
     .portie-val{font-weight:700;color:#B85C30;min-width:20px}
     .tip-item{display:block;padding:10px 0;border-bottom:.5px solid #E0CDB8;font-size:17px;line-height:1.7;color:#4A3728}
     .tip-item:last-child{border-bottom:none;padding-bottom:0}
-    .reviews-section{max-width:860px;margin:2rem auto 3rem;padding:0 44px}
-    .reviews-title{font-size:9px;letter-spacing:3px;color:#B85C30;text-transform:uppercase;margin-bottom:24px;padding-bottom:12px;border-bottom:.5px solid #D4C8B4}
-    .review-score-blok{display:flex;align-items:center;gap:16px;margin-bottom:20px}
-    .review-getal{font-family:'Playfair Display',serif;font-size:48px;color:#2B1A0D;line-height:1}
-    .review-sterren-groot{color:#E8A020;font-size:22px}
-    .review-aantal{font-size:13px;color:#7A6A5A}
-    .ster-keuze{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px;margin-bottom:12px}
-    .ster-keuze input{display:none}
-    .ster-keuze label{font-size:28px;color:#ddd;cursor:pointer}
-    .ster-keuze input:checked~label,.ster-keuze label:hover,.ster-keuze label:hover~label{color:#E8A020}
-    .review-form h3{font-family:'Playfair Display',serif;font-size:18px;margin-bottom:12px}
-    .review-form input,.review-form textarea{width:100%;box-sizing:border-box;border:.5px solid #D4C8B4;border-radius:8px;padding:10px 14px;font-family:'Lato',sans-serif;font-size:14px;margin-bottom:10px;outline:none}
-    .review-form button{background:#2B1A0D;color:#fff;border:none;padding:10px 24px;border-radius:20px;font-family:'Lato',sans-serif;font-size:13px;cursor:pointer;transition:background .15s}
-    .review-form button:hover{background:#B85C30}
-    .melding{font-size:13px;color:#7A6A5A;font-style:italic;margin-top:8px}
-    .review-item{padding:16px 0;border-bottom:.5px solid #D4C8B4}
-    .review-item:last-child{border-bottom:none}
-    .review-item-top{display:flex;justify-content:space-between;margin-bottom:6px}
-    .review-naam{font-size:13px;font-weight:600;color:#2B1A0D}
-    .review-sterren{color:#E8A020;font-size:15px}
-    .review-opmerking{font-size:14px;color:#7A6A5A;line-height:1.7;margin-bottom:4px}
-    .review-datum{font-size:11px;color:#aaa}
-    @media(max-width:640px){.reviews-section{padding:0 20px}}
     .gids-btn-hover:hover{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,0.25)!important;}
   </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -102,6 +80,7 @@
     <span class="recipe-loc-tag">Spanje</span>
   </div>
   <h1 class="recipe-title">Tosta met gegrilde aubergine, courgette en paprika met koriandersaus</h1>
+  <div class="hp-ster-hero" data-hp-hero><div class="hp-sterren" role="radiogroup" aria-label="Beoordeel dit recept"><button type="button" class="hp-ster" data-v="1" role="radio" aria-checked="false" aria-label="1 ster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="2" role="radio" aria-checked="false" aria-label="2 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="3" role="radio" aria-checked="false" aria-label="3 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="4" role="radio" aria-checked="false" aria-label="4 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="5" role="radio" aria-checked="false" aria-label="5 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button></div><div class="hp-ster-tekst" aria-live="polite">Beoordeel dit recept</div></div>
   <p class="recipe-desc">Gegrilde aubergine en courgette met geroosterde paprika uit blik op knapperig stokbrood — afgewerkt met een frisse koriandersaus met knoflook, komijn en sherry-azijn.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
@@ -201,22 +180,20 @@
   </div>
 </section>
 <!-- /related -->
-  <div class="reviews-section">
+  <div class="reviews-section" id="beoordelingen">
     <div class="reviews-title">Beoordelingen</div>
     <div id="review-score-wrap"></div>
     <div class="review-form">
       <h3>Laat een beoordeling achter</h3>
-      <div class="ster-keuze">
-        <input type="radio" id="ster5" name="rating" value="5"><label for="ster5">★</label>
-        <input type="radio" id="ster4" name="rating" value="4"><label for="ster4">★</label>
-        <input type="radio" id="ster3" name="rating" value="3"><label for="ster3">★</label>
-        <input type="radio" id="ster2" name="rating" value="2"><label for="ster2">★</label>
-        <input type="radio" id="ster1" name="rating" value="1"><label for="ster1">★</label>
+      <p class="review-uitnodiging">Heb je dit gerecht gemaakt? Ik ben benieuwd wat je ervan vond!</p>
+      <div class="hp-sterren" role="radiogroup" aria-label="Jouw beoordeling"><button type="button" class="hp-ster" data-v="1" role="radio" aria-checked="false" aria-label="1 ster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="2" role="radio" aria-checked="false" aria-label="2 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="3" role="radio" aria-checked="false" aria-label="3 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="4" role="radio" aria-checked="false" aria-label="4 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button><button type="button" class="hp-ster" data-v="5" role="radio" aria-checked="false" aria-label="5 sterren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></button></div>
+      <div class="hp-val" aria-hidden="true"><label>Website <input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="review-velden" id="review-velden">
+        <input type="text" id="review-naam" placeholder="Jouw naam (optioneel)" maxlength="60" autocomplete="name">
+        <textarea id="review-opmerking" placeholder="Jouw opmerking (optioneel)" rows="3" maxlength="500"></textarea>
+        <button type="button" class="review-knop" id="review-knop">Opmerking plaatsen</button>
       </div>
-      <input type="text" id="review-naam" placeholder="Jouw naam (optioneel)" maxlength="60">
-      <textarea id="review-opmerking" placeholder="Jouw opmerking (optioneel)" rows="3" maxlength="500"></textarea>
-      <button onclick="verstuurReview()">Beoordeling plaatsen</button>
-      <div class="melding" id="review-melding"></div>
+      <div class="melding" id="review-melding" aria-live="polite"></div>
     </div>
     <div id="reviews-lijst"></div>
   </div>
@@ -229,14 +206,6 @@
     (function(){var slug='tosta-gegrilde-groenten-koriander';var f=loadSet('hp_favorieten'),v=loadSet('hp_vandaag');var bf=document.getElementById('btn-fav-detail'),bv=document.getElementById('btn-vandaag-detail');if(bf&&f.has(slug))bf.classList.add('detail-btn-active');if(bv&&v.has(slug))bv.classList.add('detail-btn-active-vandaag');})();
     (function(){const btn=document.getElementById('kookstand-btn');if(!btn||!('wakeLock' in navigator)){if(btn){btn.style.opacity='.4';btn.style.cursor='not-allowed';}return;}let wl=null;async function aan(){try{wl=await navigator.wakeLock.request('screen');btn.classList.add('detail-btn-active-vandaag');btn.innerHTML='🍳 Kookstand aan';wl.addEventListener('release',()=>{btn.classList.remove('detail-btn-active-vandaag');btn.innerHTML='🍳 Kookstand';wl=null;});}catch(e){}}async function uit(){if(wl)await wl.release();}btn.addEventListener('click',()=>wl?uit():aan());document.addEventListener('visibilitychange',()=>{if(wl&&document.visibilityState==='visible')aan();});})();
   </script>
-  <script>
-    const SU='https://mgbqqbrsunwgspcizynp.supabase.co',SK='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYnFxYnJzdW53Z3NwY2l6eW5wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc4Mzk2NjksImV4cCI6MjA5MzQxNTY2OX0.05YYDh6m79H8VoVMyCRfd0V2NbvOUd6Nz4IXpo4o30g',SL='tosta-gegrilde-groenten-koriander';
-    function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-    function st(n){return'★'.repeat(Math.round(n))+'☆'.repeat(5-Math.round(n));}
-    function ds(iso){return new Date(iso).toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});}
-    async function laadReviews(){try{const res=await fetch(SU+'/rest/v1/reviews?slug=eq.'+SL+'&order=aangemaakt_op.desc',{headers:{'apikey':SK,'Authorization':'Bearer '+SK}});if(!res.ok)return;const rv=await res.json();if(rv.length>0){const gem=(rv.reduce((s,r)=>s+r.rating,0)/rv.length).toFixed(1);document.getElementById('review-score-wrap').innerHTML='<div class="review-score-blok"><div class="review-getal">'+gem+'</div><div><div class="review-sterren-groot">'+st(parseFloat(gem))+'</div><div class="review-aantal">'+rv.length+' '+(rv.length===1?'beoordeling':'beoordelingen')+'</div></div></div>';}document.getElementById('reviews-lijst').innerHTML=rv.length===0?'<p style="font-size:14px;color:#aaa;font-style:italic">Nog geen beoordelingen. Wees de eerste!</p>':rv.map(r=>'<div class="review-item"><div class="review-item-top"><span class="review-naam">'+esc(r.naam||'Anoniem')+'</span><span class="review-sterren">'+st(r.rating)+'</span></div>'+(r.opmerking?'<div class="review-opmerking">'+esc(r.opmerking)+'</div>':'')+'<div class="review-datum">'+ds(r.aangemaakt_op)+'</div></div>').join('');}catch(e){}}
-    window.verstuurReview=async function(){const rEl=document.querySelector('input[name="rating"]:checked');const mel=document.getElementById('review-melding');if(!rEl){mel.textContent='Kies eerst een aantal sterren.';return;}const rating=parseInt(rEl.value);const naam=document.getElementById('review-naam').value.trim();const opm=document.getElementById('review-opmerking').value.trim();mel.textContent='Bezig met opslaan…';try{const res=await fetch(SU+'/rest/v1/reviews',{method:'POST',headers:{'apikey':SK,'Authorization':'Bearer '+SK,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({slug:SL,rating,naam:naam||null,opmerking:opm||null})});if(res.ok||res.status===201){mel.textContent='✓ Bedankt!';rEl.checked=false;document.getElementById('review-naam').value='';document.getElementById('review-opmerking').value='';setTimeout(()=>{mel.textContent='';laadReviews();},1200);}else{mel.textContent='Er ging iets mis.';}}catch(e){mel.textContent='Er ging iets mis.';}};
-    laadReviews();
-  </script>
+  <script src="/beoordeling/beoordeling.js" data-slug="tosta-gegrilde-groenten-koriander" defer></script>
 </body>
 </html>

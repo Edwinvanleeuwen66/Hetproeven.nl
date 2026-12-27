@@ -1,0 +1,42 @@
+/* Het Proeven — beoordelingen (centraal voor alle recepten) */
+.hp-ster-hero{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:12px 44px 0;font-family:'Lato',sans-serif}
+.hp-sterren{display:inline-flex;align-items:center;gap:0}
+.hp-ster{appearance:none;-webkit-appearance:none;background:none;border:0;margin:0;padding:6px 5px;cursor:pointer;line-height:0;border-radius:8px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.hp-ster svg{width:30px;height:30px;display:block;fill:rgba(232,160,32,.14);stroke:#E8A020;stroke-width:1.6;stroke-linejoin:round;transition:fill .12s,transform .12s}
+.hp-ster.gem svg{fill:#F0CB7A}
+.hp-ster.aan svg,.hp-sterren.hover .hp-ster.voor svg{fill:#E8A020}
+.hp-ster:hover svg{transform:scale(1.08)}
+.hp-ster:focus-visible{outline:2px solid #B85C30;outline-offset:1px}
+.hp-ster-tekst{font-size:15px;color:#4A3728;letter-spacing:.2px}
+.hp-ster-tekst strong{font-family:'Playfair Display',serif;font-weight:500;font-size:19px;color:#2B1A0D;margin-right:2px}
+.hp-ster-tekst .hp-sub{display:block;font-size:12px;color:#7A6A5A;letter-spacing:.3px;margin-top:1px}
+.hp-ster-tekst a{color:#B85C30;text-decoration:none;border-bottom:.5px solid #B85C30}
+.hp-ster-tekst a:hover{color:#2B1A0D;border-bottom-color:#2B1A0D}
+
+.reviews-section{max-width:860px;margin:2rem auto 3rem;padding:0 44px;scroll-margin-top:24px}
+.reviews-title{font-size:9px;letter-spacing:3px;color:#B85C30;text-transform:uppercase;margin-bottom:24px;padding-bottom:12px;border-bottom:.5px solid #D4C8B4}
+.review-score-blok{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.review-getal{font-family:'Playfair Display',serif;font-size:48px;color:#2B1A0D;line-height:1}
+.review-sterren-groot{color:#E8A020;font-size:22px}
+.review-aantal{font-size:13px;color:#7A6A5A}
+.review-form h3{font-family:'Playfair Display',serif;font-size:18px;font-weight:400;margin-bottom:6px;color:#2B1A0D}
+.review-uitnodiging{font-size:14px;color:#7A6A5A;margin-bottom:8px;line-height:1.6}
+.review-form .hp-sterren{margin:0 0 6px -5px}
+.review-velden{display:none}
+.review-velden.zichtbaar{display:block}
+.review-form input[type=text],.review-form textarea{width:100%;box-sizing:border-box;border:.5px solid #D4C8B4;border-radius:8px;padding:10px 14px;font-family:'Lato',sans-serif;font-size:16px;margin-bottom:10px;outline:none;background:#fff;color:#2B1A0D}
+.review-form input[type=text]:focus,.review-form textarea:focus{border-color:#B85C30}
+.review-form button.review-knop{background:#2B1A0D;color:#fff;border:none;padding:11px 26px;border-radius:20px;font-family:'Lato',sans-serif;font-size:14px;cursor:pointer;transition:background .15s}
+.review-form button.review-knop:hover{background:#B85C30}
+.review-form button.review-knop:disabled{opacity:.6;cursor:default}
+.hp-val{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.melding{font-size:13px;color:#7A6A5A;font-style:italic;margin-top:8px;min-height:18px}
+.review-item{padding:16px 0;border-bottom:.5px solid #D4C8B4}
+.review-item:last-child{border-bottom:none}
+.review-item-top{display:flex;justify-content:space-between;margin-bottom:6px}
+.review-naam{font-size:13px;font-weight:600;color:#2B1A0D}
+.review-sterren{color:#E8A020;font-size:15px}
+.review-opmerking{font-size:14px;color:#7A6A5A;line-height:1.7;margin-bottom:4px}
+.review-datum{font-size:11px;color:#aaa}
+@media(max-width:640px){.hp-ster-hero{padding:10px 20px 0}.reviews-section{padding:0 20px}.hp-ster svg{width:34px;height:34px}.hp-ster{padding:5px 4px}}
+@media(prefers-reduced-motion:reduce){.hp-ster svg{transition:none}.hp-ster:hover svg{transform:none}}
