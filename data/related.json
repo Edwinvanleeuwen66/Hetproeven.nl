@@ -1,0 +1,4 @@
+{
+ "_uitleg": "Zet onder 'handmatig' per recept maximaal 3 slugs die altijd getoond moeten worden (in deze volgorde). Resterende plekken vult het systeem automatisch. Voorbeeld: \"handmatig\": {\"bouillabaisse-provencaalse-vissoep\": [\"soupe-de-poissons-rouille\"]}",
+ "handmatig": {}
+}
