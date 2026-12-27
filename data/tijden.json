@@ -1,0 +1,2878 @@
+{
+ "watermeloen-feta-shot": {
+  "status": "afgeleid",
+  "tekst": "10 min + 1 uur koelen",
+  "totaal_min": 70,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "boquerones-aardappelchip": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bilbainito-garnaal-ei": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "patatas-bravas-madrid": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 20 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 20,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "empanadas-de-pollo": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "venusschelpen-salsa-verde": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "soldaditos-de-pavia": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "manchego-frito-membrillo": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-manchego-vijgencompote": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-ansjovis-boter-ei": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-mosselen-knoflook": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-mosselen-chorizo-paprika": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "crema-puerros-chorizo": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ensalada-murciana": {
+  "status": "afgeleid",
+  "tekst": "20 min + 15 min rusten",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tortillitas-calabacin": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "judias-verdes-tomate-jamon": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-appel-chorizo-manchego": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chistorra-paprika-aioli-kappertjes": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chistorra-appelcompote-mosterd": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "avocado-mango-tartaartje": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-avocado-krabsalade": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tomatenwater": {
+  "status": "afgeleid",
+  "tekst": "10 min + 8 uur druppelen",
+  "totaal_min": 490,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-iberico-ham-peer": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-iberico-ham-meloen": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-gehaktrol-piquillo": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-biefstuk-champignons-wijnjus": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-kip-mango-koriander": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min marineren",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bacon-garnaalspies-brood": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "la-bomba-barceloneta": {
+  "status": "afgeleid",
+  "tekst": "40 min voorbereiding + 20 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": 40,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "gegrilde-watermeloen-tomaat": {
+  "status": "afgeleid",
+  "tekst": "1 uur",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "huevos-rotos-jamon": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "banderilla-madrid": {
+  "status": "afgeleid",
+  "tekst": "10 min",
+  "totaal_min": 10,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bladerdeeg-foie-gras-vijgen": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tosta-gegrilde-groenten-koriander": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tortilla-espanola": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 25 min garen + 10 min rusten + 10 min bakken",
+  "totaal_min": 60,
+  "voorbereiding_min": 15,
+  "bereiding_min": 35,
+  "rust_min": 10
+ },
+ "solomillo-al-whisky": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pisto-manchego-huevo": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mini-kip-kebab-padron": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min marineren",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gegrilde-sardine-pisto": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokodiltapa-varkenslende-chips": {
+  "status": "afgeleid",
+  "tekst": "40 min + 30 min marineren",
+  "totaal_min": 70,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "langoustineskewer-passievrucht": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "albondigas-tomatensaus": {
+  "status": "afgeleid",
+  "tekst": "Ca. 3 uur (waarvan 50 min koelen)",
+  "totaal_min": 180,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "paprika-knoflook-honing-amandelen": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mozaiek-meloen-chorizo-avocado-feta": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "huevos-rellenos-endiablados": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tijm-knoflooksoep-gepocheerd-ei": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "saffraangambas-citroenmayo": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pepito-valenciano-tonijn": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "alitas-muslitos-ajillo-sticky": {
+  "status": "afgeleid",
+  "tekst": "45 min + 2 uur marineren",
+  "totaal_min": 165,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ensaladilla-rusa-pintxo": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 1 uur koelen"
+ },
+ "pintxo-puerro-ham": {
+  "status": "afgeleid",
+  "tekst": "35 min + 1 uur koelen",
+  "totaal_min": 95,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ensalada-pulpo-glaasje": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pulpo-glaasje-aardappelcreme": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-huevo-relleno-zalm-garnaal": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "saucijzenbroodjes-definitief": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 10-15 min vriezer + 22-28 min bakken (in drie fasen)"
+ },
+ "indische-ossenhaas-sate-paprikasaus": {
+  "status": "afgeleid",
+  "tekst": "50 min + 1 uur marineren",
+  "totaal_min": 110,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "kip-fajita-gemarineerd": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min marineren",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sambal-goreng-udang-peteh-amuse": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tumis-buncis-kecap": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sambal-goreng-telor": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gado-gado-culinair": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sate-ossenhaas-kambing": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min + 1–3 uur marineren"
+ },
+ "sajoer-lodeh-culinair": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min voorbereiding + 20-25 min bereiding"
+ },
+ "daging-smoor-javaans": {
+  "status": "onbekend (fase 2)",
+  "tekst": "2½–3½ uur"
+ },
+ "pepesan-ikan-tong": {
+  "status": "afgeleid",
+  "tekst": "30 min + 15 min marineren",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ayam-rica-rica": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "babi-kecap": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 1½-2 uur stoven + 10-20 min reduceren"
+ },
+ "ikan-asam-padeh": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "rendang-sapi-slowoven": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min + 4 uur oven + 15–30 min afmaken op het fornuis"
+ },
+ "babi-pangang-speklapjes": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Actief ca. 1 uur 15 (plus 2–2½ uur garen en minimaal 3–4 uur koelen, bij voorkeur een nacht)"
+ },
+ "koe-loe-joek-varkenshaas": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min + 20–30 min marineren"
+ },
+ "mini-kipsate-pindasaus": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min marineren",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tjap-tjoy-deluxe": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "foe-yong-hai-royale": {
+  "status": "afgeleid",
+  "tekst": "40 min (15 min voorbereiding + ca. 25 min bereiding)",
+  "totaal_min": 40,
+  "voorbereiding_min": 15,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "tja-lak-kai": {
+  "status": "afgeleid",
+  "tekst": "35 min + 20 min marineren",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "beef-broccoli-oestersaus": {
+  "status": "afgeleid",
+  "tekst": "30 min + 25 min marineren",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chinese-bami-licht": {
+  "status": "afgeleid",
+  "tekst": "30 min (inclusief 10 min uitlekken)",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sesam-toast-varkensgehakt": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "lichte-chinese-tomatensoep": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "surinaams-broodje-kip-kerrie": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 1 dag rusten (voor het beste resultaat) + 25 min bereiding (plus broodbakken)"
+ },
+ "surinaams-broodje-stoofvlees": {
+  "status": "afgeleid",
+  "tekst": "30 min + 2½ uur stoven + 2 uur rijzen (puntje)",
+  "totaal_min": 300,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "nori-cannoli-tonijncreme": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "vichyssoise-bieslookolie-roomijs": {
+  "status": "afgeleid",
+  "tekst": "45 min + 3 uur koelen",
+  "totaal_min": 225,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krabsalade-mango-kaffir-crisp": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "langoustine-filodeeg-appel-dragon": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tonda-romana-pizza": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min + 6–7 uur fermentatie"
+ },
+ "lauwwarme-oester-schorseneer-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ravioli-tarbot-spinazie-champagne-beurre-blanc": {
+  "status": "afgeleid",
+  "tekst": "55 min",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "steak-tartaar-toast-eidooieremulsie": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gestoomde-eiercustard-coquille-sinaasappel": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sukiyaki-ossenhaas-warishita": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mini-onigiri-tonijn-garnaal": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chirashi-sushi-coquille-garnaal-tonijn": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "japanse-rundvleessalade-rosbief-daikon-wasabi": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "japanse-aardappelsalade-wasabi-kewpie": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "butadon-varkenshaas-teriyaki": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gyudon-entrecote-ui-paddenstoelen": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + rammenas dag ervoor"
+ },
+ "tamagoyaki-rolomelet-wasabi-soja": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokant-rijstblokje-spicy-tonijncreme": {
+  "status": "afgeleid",
+  "tekst": "45 min + 2 uur koelen",
+  "totaal_min": 165,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "japans-gevuld-ei-miso-kewpie-forelkuit": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "nori-chip-avocado-wasabicreme": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sashimi-coquille-shiso-olie-dashi-gelei": {
+  "status": "afgeleid",
+  "tekst": "30 min + 2 uur gelei",
+  "totaal_min": 150,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "daikonrol-rundertartaar-yuzu": {
+  "status": "afgeleid",
+  "tekst": "30 min + 10 min pekelen",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tomatendashi-perzik-burrata-nori-zout": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + nacht uitlekken"
+ },
+ "kobujime-zeebaars-gember-witte-soja": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min + 2–3 uur persen"
+ },
+ "mahor-ananas-varkensgehakt-pinda": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "panang-curry-varkenshaas": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 75 min (inclusief 20–30 min weken van de pepers)"
+ },
+ "yum-nuea-entrecote-mango-nam-jim": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "thaise-kipsate-pindasaus-ajad": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min + 4–12 uur marineren"
+ },
+ "kip-krapao-heilige-basilicum": {
+  "status": "afgeleid",
+  "tekst": "35 min + 20 min velveting",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pla-rad-prik-krokante-zeebaars": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "banketbakkersroom-custardpoeder-vanille": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min + minimaal 2 uur koelen"
+ },
+ "hong-kong-curry-fish-balls": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60 min + 45–60 min koelen"
+ },
+ "grote-loempia-kippendij-tauge": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + minimaal 1 uur (liefst 2 uur) beslag rusten + 20-25 min bakken/frituren"
+ },
+ "perfect-gekookte-rijst-6-variaties": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "indonesische-eiercurry-kokos-bumbu": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "kipshoarma-zelfgemaakte-pitabroodjes-pizzaoven": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + minimaal 4 uur marineren + 1,5 uur deeg rijzen"
+ },
+ "lahmacun-turkse-pizza-lamsgehakt-pizzaoven": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min actief + 4-6 uur rijzen (deeg) + 5-7 min bakken per stuk"
+ },
+ "chili-con-carne-zelfgemaakte-bloem-tortillas": {
+  "status": "afgeleid",
+  "tekst": "30 min actief + 45 min sudderen + 30 min tortilladeeg rusten",
+  "totaal_min": 105,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "teppanyaki-bijgerechtssalade-gember-ui-dressing": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "taco-al-pastor-de-beste-ter-wereld": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min actief + minimaal 8 uur marineren"
+ },
+ "witte-asperges-hollandaise-legere-sinaasappelsaus": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "coquilles-granny-smith-passievrucht-beurre-blanc": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "kai-look-keuy-thaise-gefrituurde-eieren-palmsuikersaus": {
+  "status": "afgeleid",
+  "tekst": "Circa 35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ha-kau-zelfgemaakt-doorschijnend-deeg-gember-sojadip": {
+  "status": "afgeleid",
+  "tekst": "60 min actief + 30 min koelen vulling",
+  "totaal_min": 90,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chinese-wontonsoep-varkensgehakt-koolreepjes-ijsbergsla": {
+  "status": "afgeleid",
+  "tekst": "Ca. 45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "jing-jiang-rou-si-beijing-varkensreepjes-bonensaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + 15–20 min marineren"
+ },
+ "shi-zi-tou-beijing-leeuwenkoppen-chinese-kool": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + 45–60 min braiseren"
+ },
+ "cuan-liu-yupian-fluweelzachte-witvisplakjes-zijdesaus": {
+  "status": "afgeleid",
+  "tekst": "30 min + 20 min marineren",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "suan-la-tang-pekinese-hot-sour-soup": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min + minimaal 30 min weken"
+ },
+ "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels": {
+  "status": "afgeleid",
+  "tekst": "30 min + 20 min weken glasnoedels",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "berenklauw-groningse-snack-pindasaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "ca. 60 min + minimaal 1 uur koelen"
+ },
+ "kake-udon-zelfgemaakte-dashi-wakame-tsukimi-eidooier": {
+  "status": "afgeleid",
+  "tekst": "45 min (waarvan 30 min dashi trekken)",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "watermeloen-currysaus-krokante-aardappelgarnalen": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "stokbroodje-ajam-rica-rica-kemangi-yoghurtsaus": {
+  "status": "afgeleid",
+  "tekst": "45 min + 30 min sudderen",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "langoustines-a-la-nage-bloemkoolcreme-schaaldierennage": {
+  "status": "afgeleid",
+  "tekst": "1 uur 15 min",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "raviolo-al-uovo-vloeibare-eidooier-ricotta-salieboter": {
+  "status": "afgeleid",
+  "tekst": "1 uur 15 min + 30 min pasta rusten + 2 uur dooiers invriezen",
+  "totaal_min": 225,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gillardeau-oester-witte-chocoladecreme-oscietra-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "15 min + 1 uur koelen crème",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mangorolletje-krabsalade-limoen-piment-espelette": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "crepes-suzette-sinaasappel-grand-marnier": {
+  "status": "afgeleid",
+  "tekst": "45 min + 30 min rust beslag",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ultimate-fish-and-chips-vodka-batter-triple-cooked": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min actief + 1+ uur invriezen chips"
+ },
+ "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min koelen (bouillon)",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "de-aardappel-dulse-beurre-blanc-forel-haringkuit-azijnchip": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur 30 min (liefst dag ervoor aardappel pocheren)"
+ },
+ "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "plastic-soep-coquille-komkommerwater-zeekraal-dilleolie": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min koelen komkommerwater",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "hollandse-garnalen-karnemelk-mierikswortel-dille": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mini-zuid-thaise-krabcurry-little-gem-sorn-bangkok": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "korean-beef-tartare-ossenhaas-peer-gochugaru-jungsik": {
+  "status": "afgeleid",
+  "tekst": "25 min + 20 min vriezer",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "hot-potato-cold-potato-aardappelcreme-spekcrumble": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tarbot-champagne-mosterdsaus-groene-druiven-spinazie": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "thai-egg-nest-eierdraadnestje-kip-garnaal": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "vitello-tonnato-moderno-briochechip": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60 min + minimaal 2 uur afkoelen"
+ },
+ "ragu-alla-bolognese-droog-diep-puur": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 3–4 uur in de oven + 15 min pasta afmaken"
+ },
+ "uovo-in-camicia-fonduta-piemontese": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + een nacht weken"
+ },
+ "cacio-e-pepe-puur-romig-geemulgeerd": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ravioli-di-sogliola-tong-citroenbottersaus": {
+  "status": "afgeleid",
+  "tekst": "75 min",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "scrippelle-mbusse-abruzzese-eierpannenkoekjes": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60 min + 30–40 min bouillon"
+ },
+ "biefstuk-witte-boterham-jachtsaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min + 30–45 min op kamertemperatuur"
+ },
+ "saltimbocca-alla-romana-prosciutto-witte-wijnsaus": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "passato-di-pomodoro-italiaanse-tomatensoep": {
+  "status": "afgeleid",
+  "tekst": "30 min actief + 40 min roosteren + 45 min sudderen",
+  "totaal_min": 115,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "minestrone-di-verdure-italiaanse-groentesoep": {
+  "status": "afgeleid",
+  "tekst": "20 min actief + 45 min sudderen",
+  "totaal_min": 65,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gamba-sambal-toatjo-komkommer-citrusolie": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "indonesisch-soepje-mosselen-kokos-sambal": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "schelpjes-escabeche-mosselen-kokkels-sushiazijn": {
+  "status": "afgeleid",
+  "tekst": "45 min + 20 min marineren",
+  "totaal_min": 65,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "thai-beef-rolletjes-groene-currycreme-cashew": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "romige-witlofsoep-gekaramelliseerde-strips-ham": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bouillabaisse-marseillaise-rouille": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min actief, circa 75 min trekken en garen (deels overlappend)"
+ },
+ "soupe-a-loignon-gratinee-perfecte-uiensoep": {
+  "status": "afgeleid",
+  "tekst": "30 min actief + 40 min karamelliseren + 25 min sudderen + 8 min gratineren",
+  "totaal_min": 103,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ijsbergsla-mango-komkommer-munt-limoen-sesamdressing": {
+  "status": "afgeleid",
+  "tekst": "20 min",
+  "totaal_min": 20,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "avocado-tomatensalade-gepicklede-sjalot-sherry-dragon": {
+  "status": "afgeleid",
+  "tekst": "25 min + 15 min picklen",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "garnalencocktail-marie-rose-avocado-grapefruit": {
+  "status": "afgeleid",
+  "tekst": "25 min actief + 30 min rusten saus (totaal circa 35 min)",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "koude-doperwten-muntsoep-glas-room-yoghurt": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min + minimaal 2 uur koelen"
+ },
+ "salade-nicoise-compose-tonijn-jammy-ei": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "twee-smeersels-stokbrood-kruidenboter-paprika-feta": {
+  "status": "afgeleid",
+  "tekst": "20 min + 2 uur kamertemperatuur boter",
+  "totaal_min": 140,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pizza-napoletana-margherita-perfect-deeg": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + 6/24/48 uur fermentatie"
+ },
+ "hollandse-nieuwe-japanse-wijze-haringrol-nori": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min + minimaal 2 uur koelen"
+ },
+ "fluweelzachte-spinaziesoep": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "fluweelzachte-broccolisoep": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "perfecte-eiersalade-op-toast": {
+  "status": "afgeleid",
+  "tekst": "25 min + 15 min koelen",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokante-nori-rijstblokjes-krabsalade-pruimenchutney": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + minimaal 3 uur koelen (liefst een nacht)"
+ },
+ "krokante-rijstblokjes-tonijntartaar-avocado-gochujang-nobu": {
+  "status": "afgeleid",
+  "tekst": "30 min actief + 2 uur koelen rijst",
+  "totaal_min": 150,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "lauwwarme-aspergesalade-artisjokdressing-parmaham": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "scheermesjes-houtskoolbbq-beukenrookboter-gerookt-zeezout": {
+  "status": "afgeleid",
+  "tekst": "20 min actief + 30 min zoutbad + 45 min kolen",
+  "totaal_min": 95,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min (mango-leche de tigre 30 min van tevoren)"
+ },
+ "dumpling-jamon-iberico-truffeldooier-sherrybouillon": {
+  "status": "afgeleid",
+  "tekst": "1 uur actief + 1 uur invriezen dooiercrème",
+  "totaal_min": 120,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "lick-it-up-geroosterde-bloemkool-broccoli-drie-indiase-smeren": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "hollandse-witte-asperges-dashi-vinaigrette-miso-creme-gepocheerd-ei": {
+  "status": "afgeleid",
+  "tekst": "40 min actief + 30 min kombu weken",
+  "totaal_min": 70,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "moo-krob-krokante-varkensbuik-thai-chinese-fermentglaze": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + minimaal 4 uur drogen (liefst overnight)"
+ },
+ "gepofte-aardappel-zoutkorst-beurre-noisette-parmigiano-essence": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min actief + 75–90 min oven"
+ },
+ "deconstructed-lasagne-krokante-hoekjes-bottura-michelin": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief + 2–3 uur ragù"
+ },
+ "tongfilets-manzanilla-jus-sugar-snaps-doperwten-dragon": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tongrolletje-zee-minestrone-mosseljus-lavasolie-zeekraal": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tongfilets-manzanilla-melk-geroosterde-amandel-venkel": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "eetbare-stenen-krieltjes-asmantel-knoflookaioli-mugaritz": {
+  "status": "afgeleid",
+  "tekst": "40 min + 20 min drogen in de oven",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bacalao-pil-pil-kabeljauw-baskische-emulsiesaus-arzak": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief (plus 30 min zouten — of 24-48 uur voor bacalao)"
+ },
+ "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min actief (plus 2 uur opstijven)"
+ },
+ "heilbot-honing-boterconfit-venkel-appelsap-balsamico-steirereck": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 90–120 min"
+ },
+ "buttermilk-fried-chicken-dennenzout-clove-club": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min actief (plus minimaal 4 uur marineren — overnight beter)"
+ },
+ "langoustines-wasabi-creme-mango-passievrucht-riesling-zuurkool-tim-raue": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "entrecote-sauce-espelette-rouge-sjalottenjus": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "beef-stroganoff-dubbel-gefrituurde-frites": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "scheermesjes-selderijhart-perzikbloesem-siltimur-olie-uliassi": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "aardappellamellen-majoraan-venkeljus-kokkels-zilverui-spek-uliassi": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "groene-fluwelen-muntsoep-oesterjus-kokkels-gebrande-munt-uliassi": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tajarin-bevroren-ansjovisboter-zwarte-olijfkruim-blauwe-bessen-uliassi": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min actief (plus minimaal 1 uur invriezen — liefst overnight)"
+ },
+ "san-bei-ji-drie-kop-kip-thaise-basilicum-gestoofd-knoflook-betty-liu": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "maximum-umami-tomatensoep-kombu-basilicumolie-parmigiano-farrimond": {
+  "status": "afgeleid",
+  "tekst": "1 uur 20 min",
+  "totaal_min": 80,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zeebaars-sashimi-tomaat-vijf-texturen-tomaten-dashi-singlethread": {
+  "status": "onbekend (fase 2)",
+  "tekst": "2½ uur (meeste tijd passief — actief 30 min)"
+ },
+ "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn": {
+  "status": "afgeleid",
+  "tekst": "55 min",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "daikon-helder-zeewater-water-hoofdingredient-myojaku": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur 15 min (grotendeels passief)"
+ },
+ "pad-kaprao-entrecote-krokant-ei-jasmijnrijst-chili-limoenrelish-nusara": {
+  "status": "afgeleid",
+  "tekst": "Circa 35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "mosselparfait-schelp-bokkom-boter-zeekraal-zuurdesem-wolfgat": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur actief (plus minimaal 4 uur koelen)"
+ },
+ "plin-brasato-rund-krenten-jus-hazelnoot-crumble-mammoliti": {
+  "status": "onbekend (fase 2)",
+  "tekst": "3½ uur (1 uur actief)"
+ },
+ "transparante-pesto-ravioli-parmigiano-saus-disfrutar": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min voorbereiding + vlak voor serveren samenstellen"
+ },
+ "flinterdunne-krokante-pizza-scrocchiarella-seu-tac": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Actief circa 45 min (exclusief bakken) · koude fermentatie 20–24 uur · op temperatuur komen 2–3 uur · bakken 3–5 min per pizza (circa 20 min voor 4 pizza's) · totaal circa 29 uur"
+ },
+ "langoustine-taco-chipotle-saus-zeekraal-kol": {
+  "status": "afgeleid",
+  "tekst": "50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sint-jakobsschelpen-geklaarde-boter-citrus-beurre-blanc-zeekruidenvinaigrette-aubergine": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sopa-de-tortilla-pasilla-guajillo-queso-fresco-maximo-bistrot": {
+  "status": "afgeleid",
+  "tekst": "1 uur",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "palmhart-fettuccine-beurre-noisette-salie-parmigiano-popcornpoeder-dom": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes": {
+  "status": "afgeleid",
+  "tekst": "55 min",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gambas-bbq-tomaten-sherryboter-dragon": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "croquetas-de-jamon-casa-marcial": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Dag 1: 1 uur 15 min + 12 uur koelen. Dag 2: 45 min + frituren."
+ },
+ "sint-jakobsschelp-zeewier-cascabel-beurre-blanc-zeekraal-nublo": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "kreeftstaart-singapore-chili-lacquer-ei-lintjes-mantou": {
+  "status": "afgeleid",
+  "tekst": "1 uur",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "inktvis-chorizo-saffraanboter-peterselieolie": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ultieme-focaccia-rozemarijn-zeezout-krokante-onderkant": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min actief (plus 18-24 uur koelkast, of 4-5 uur zelfde dag)"
+ },
+ "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq": {
+  "status": "afgeleid",
+  "tekst": "1 uur 15 min",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min (plus 1 uur marineren)"
+ },
+ "siu-mai-varkensvlees-garnaal-shiitake-kantonese-dim-sum": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur (plus 20 min koelen)"
+ },
+ "vanille-roomijs-warme-beurre-noisette-geroosterde-hazelnoot-zeezout": {
+  "status": "afgeleid",
+  "tekst": "15 min",
+  "totaal_min": 15,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "citroentartelette-glas-lemon-curd-zanddeegcrumble-creme-fraiche-basilicum": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min (plus 1 uur koelen voor de curd)"
+ },
+ "gegrilde-perzik-abrikoos-yoghurtcreme-honing-pistache": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chocolademousse-olijfolie-fleur-de-sel-krokante-amandel": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + min. 3 uur opstijven"
+ },
+ "mango-kokoscreme-limoen-chili-geroosterde-kokos": {
+  "status": "afgeleid",
+  "tekst": "25 min + 30 min koelen",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "appel-tatin-deconstructed-bladerdeegcrunch-vanilleroom": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ayam-betutu": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + 1–2 uur marineren + 20-30 min garen"
+ },
+ "daging-sei-stijl-gerookt-rund-sambal-luat": {
+  "status": "afgeleid",
+  "tekst": "35 min + 30 min marineren",
+  "totaal_min": 65,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "perkedel-jagung-luxe-krokante-maiskoekjes-limoenblad-chili": {
+  "status": "afgeleid",
+  "tekst": "30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "langoustine-filodeeg-appel-gember-dragon": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zwarte-truffel-warme-vanilleroom-aardappelcrunch": {
+  "status": "afgeleid",
+  "tekst": "30 min + 30 min trekken",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "risotto-courgette-burrata-rauwe-garnaal": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "moo-ping-thaise-varkensspiesjes-nam-jim-jaew-komkommer": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + min. 3 uur marineren"
+ },
+ "zacht-gegaard-ei-pompoencreme-paddenstoel-toscaanse-kaas-culatello": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tomaat-aardbei-burrata-oude-balsamico-basilicum": {
+  "status": "afgeleid",
+  "tekst": "25 min + 30 min burrata op kamertemperatuur",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "tagliata-entrecote-rucola-oude-parmezaan-balsamico": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min + 30-45 min temperen + 10 min rusten"
+ },
+ "aardappelcreme-paddenstoel-zacht-ei-krokante-aardappel-balsamico": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "briochetoast-eendenlever-appel-gember-oude-balsamico": {
+  "status": "afgeleid",
+  "tekst": "25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokante-aardappelrosti-zure-room-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gepocheerd-ei-fonduta-parmigiano-zwarte-truffel-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "40 min",
+  "totaal_min": 40,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min + 2-4 uur tomatenwater + 1-2 uur basilicumolie (kan dag vooraf)"
+ },
+ "langoustine-vanille-boter-citroen-aan-tafel-geopend": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min + 12-15 min garen"
+ },
+ "zakken-door-het-ijs-oester-vermouth-komkommerijs-zeekraal-oscietra": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min + 2–3 uur vriezen (tot 24 uur vooraf)"
+ },
+ "olie-gegaarde-ossenhaas-piemontese-salsa-verde-cantabrische-ansjovis": {
+  "status": "afgeleid",
+  "tekst": "30 min temperen + 45 min bereiding",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": 45,
+  "rust_min": 30
+ },
+ "mille-feuille-aardbei-zwarte-zomertruffel-citroencreme": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min + 2 uur koelen (kan dag vooraf)"
+ },
+ "perfecte-tompouce-hema-stijl-dikke-vanilleroom-roze-glazuur": {
+  "status": "afgeleid",
+  "tekst": "45 min + 2 uur koelen",
+  "totaal_min": 165,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sushi-kokertje-tonijn-gember-wasabi": {
+  "status": "afgeleid",
+  "tekst": "60 min + 30 min rijst afkoelen",
+  "totaal_min": 90,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zeebaars-champagne-beurre-blanc-prei-hazelnoot": {
+  "status": "afgeleid",
+  "tekst": "45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ossenhaas-reverse-sear-paddenstoelenjus-pommes-anna": {
+  "status": "onbekend (fase 2)",
+  "tekst": "90 min (incl. temperen en pommes Anna)"
+ },
+ "sate-boter-warm-platbrood-komkommerzuur-krokante-uitjes": {
+  "status": "afgeleid",
+  "tekst": "45 min + 20 min rust",
+  "totaal_min": 65,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokante-aardappeltegel-huzarensalade-geraspt-ei": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60 min hands-on"
+ },
+ "geflambeerde-peperaardbeien-vanille-ijs": {
+  "status": "afgeleid",
+  "tekst": "10 min mise en place + 6 min bereiding",
+  "totaal_min": 16,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "roggebrood-gerookte-zalm-appel-dille-warme-mosterdboter": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min hands-on"
+ },
+ "mosselen-chalaca-aji-amarillo-creme": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min hands-on + 30 min koeltijd"
+ },
+ "pan-de-cristal-tegel-geroosterde-tomaat-ansjovis-sabayon-eidooiermousse": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min hands-on + 60–75 min oventijd"
+ },
+ "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min hands-on + 30 min afkoeltijd"
+ },
+ "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min hands-on"
+ },
+ "navajas-plancha-warme-escabeche-peterselie-olie-marcona-amandelkruim": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min hands-on"
+ },
+ "torrija-pan-de-aceite-chocoladecreme-olijfolie-fleur-de-sel": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min hands-on + 1 uur weken"
+ },
+ "mossel-schelp-tomaat-oloroso-saus-gegrilde-eidooierroom": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min hands-on"
+ },
+ "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60 min hands-on + 25 min stooftijd"
+ },
+ "stokbroodje-tonijnsalade-komkommer-tomaat-ei": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min hands-on"
+ },
+ "broodje-warm-vlees-frikandeau-champignons-mosterdjus": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 25 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 15,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "ultimate-english-high-tea-zes-finger-sandwiches": {
+  "status": "afgeleid",
+  "tekst": "75 min voorbereiding (deels tegelijk) + 20 min samenstellen",
+  "totaal_min": 95,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "beste-club-sandwich-dun-strak-lekker": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min hands-on"
+ },
+ "beste-patatje-stoofvlees-brabant-limburg-vlaanderen-holland": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 1 uur actief + 3½–4½ uur oven (eventueel langer)"
+ },
+ "spaghetti-alla-nerano-amalfikust": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min hands-on + 1–2 uur rust + 15 min final"
+ },
+ "ijsbergsla-mandarijn-jonge-belegen-kaas-ei-cocktailsaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min hands-on"
+ },
+ "steak-hache-a-cheval-franse-bistroklassieker": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 30,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "boeuf-bourguignon-de-la-gloire-hemelse-versie": {
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding + 4 uur oven (puree apart 30 min)",
+  "totaal_min": 285,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "moules-thermidor-gegratineerde-mosselen-parijse-haute-cuisine": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 15 min bereiding + 3–4 min gratineren"
+ },
+ "singapore-chilli-mosselen-legende-cher-yam-tian": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 20 min bereiding",
+  "totaal_min": 35,
+  "voorbereiding_min": 15,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "geglaceerde-mosselen-met-prei-moules-glacees-aux-poireaux": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 20 min bereiding + 5–8 min glaceren"
+ },
+ "filipijnse-pork-adobo-nationaal-gerecht-filipijnen": {
+  "status": "afgeleid",
+  "tekst": "10 min voorbereiding + 90 min bereiding (grotendeels wachten)",
+  "totaal_min": 100,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bottura-psychedelic-veal-kalf-eetbaar-schilderij": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur sauzen (dag vooraf) + 15 min vlees + 1½–2 uur garing (Route B)"
+ },
+ "windbeutel-vanilleslagroom-mandarijn": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 30–35 min bakken + 30 min afkoelen"
+ },
+ "konigsberg-klopse-kalfsgehaktballetjes-saffraan-kappertjessaus": {
+  "status": "afgeleid",
+  "tekst": "40 min voorbereiding + 25 min bereiding",
+  "totaal_min": 65,
+  "voorbereiding_min": 40,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "gestoomde-gambas-geroosterde-trassi-a-wong": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 5 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 20,
+  "bereiding_min": 5,
+  "rust_min": null
+ },
+ "kalf-in-dashi-gefermenteerde-bosbes-manoir-tokio": {
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding (incl. weektijd kombu en marineertijd bosbes) + 10 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ragfijne-varkenshaas-sate-fluwelen-pindasaus-singapore": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 2 uur marineren + 10 min bereiding",
+  "totaal_min": 160,
+  "voorbereiding_min": 30,
+  "bereiding_min": 10,
+  "rust_min": 120
+ },
+ "rundvlees-wrap-ei-binding-krokante-sla-paprika-chiliroom": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 15 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 25,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "steak-wrap-gebakken-ei-gepekelde-ui-mosterd-mierikswortelsaus": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 25 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 25,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "rundvlees-tikka-roll-limoen-korianderchutney-drie-soorten-ui": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 30 min marineren + ca. 25 min bereiding"
+ },
+ "entrecote-wrap-jus-om-te-dopen-mierikswortel-mosterdsaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min voorbereiding + 60–75 min bereiding"
+ },
+ "bloemkoolsoep-geschroeide-coquille-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 30 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 20,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "tomaat-sashimi-vanille-rijstazijn": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 20 min uitlekken + 5 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 25,
+  "bereiding_min": 5,
+  "rust_min": 20
+ },
+ "tsukune-lollys-tare-eierdooier": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 10 min koud zetten + 15 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krab-tamagoyaki-nori": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 20 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 20,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "mossel-vol-au-vent-champignon-cognac-room": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 30 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 25,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "franse-beignets-vanilleroom": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + 2-2,5 uur rijzen + 20 min bereiding (frituren)"
+ },
+ "perfect-ei-rosti-comte-creme-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding + 1 uur bereiding (grotendeels wachttijd voor het ei)",
+  "totaal_min": 105,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "spareribs-oven-umami-lak": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 4-6 uur pekelen + 1 uur drogen + 3 uur bereiding"
+ },
+ "spaghetti-assassina-moordenaarsspaghetti": {
+  "status": "afgeleid",
+  "tekst": "10 min voorbereiding + 20 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 10,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "gebakken-gevulde-eieren-oeufs-jeannette": {
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 15 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 35,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "varkensschnitzel-viennoise-gebruinde-boter-mimosa-ei": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 25 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 30,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "krokante-garnalenlava-garnalenbisque": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur voorbereiding + 3-4 uur invriezen + 10 min bereiding"
+ },
+ "visterrine-heek-pastel-salsa-rosa": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + minimaal een nacht opstijven + 45-50 min bereiding"
+ },
+ "gemarineerde-champignons-a-la-grecque": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min voorbereiding + 20 min bereiding + minimaal 4 uur marineren"
+ },
+ "beef-wellington-flinterdunne-champignonlaag": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur voorbereiding + minimaal 7 uur koelen (in twee fases) + 20-30 min bereiding"
+ },
+ "lomo-saltado-peruaans-chinese-rundvlees-roerbak": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 10–15 min marineren + 20 min bereiding"
+ },
+ "crispy-orange-beef-sinaasappelrundvlees": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min marineren + 10 min rusten na paneren + 20 min bereiding",
+  "totaal_min": 80,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "bo-luc-lac-vietnamese-shaking-beef": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 30-45 min marineren + 10 min bereiding"
+ },
+ "salted-egg-yolk-pork-procureur-gezouten-eidooierboter": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min marineren + 15 min bereiding",
+  "totaal_min": 65,
+  "voorbereiding_min": 30,
+  "bereiding_min": 15,
+  "rust_min": 20
+ },
+ "moo-hong-buikspek-phuket": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 3 uur bereiding",
+  "totaal_min": 210,
+  "voorbereiding_min": 30,
+  "bereiding_min": 180,
+  "rust_min": null
+ },
+ "moo-kratiem-prik-thai-knoflook-pepervarken": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min marineren + 15 min bereiding",
+  "totaal_min": 65,
+  "voorbereiding_min": 30,
+  "bereiding_min": 15,
+  "rust_min": 20
+ },
+ "kua-kling-moo-droge-zuid-thaise-varkenscurry": {
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 20 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 35,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "bai-liang-pad-kai-roerbak-ei-bladgroente": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 5 min bereiding",
+  "totaal_min": 20,
+  "voorbereiding_min": 15,
+  "bereiding_min": 5,
+  "rust_min": null
+ },
+ "pla-tod-nam-pla-krokante-vis-vissauslak": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 20 min laten drogen + 20 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "iga-bakar-kecap-indonesische-runderribben": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 3½–5 uur bereiding + 15 min grillen"
+ },
+ "empal-gepuk-draadjesrund-krokante-rand": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 2,5 uur bereiding + 10 min bakken"
+ },
+ "ultieme-franse-madeleine-boterzacht": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 12 uur (liefst 16 uur) rusten + 10-12 min bereiding per baksel"
+ },
+ "schaschlik-spiesjes-wit-spek-schaschliksaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur voorbereiding + 8 uur (liefst een hele nacht) marineren + 45 min saus + 15-18 min grillen"
+ },
+ "heilbot-tandoorikorst-tuinbonencreme": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur voorbereiding + minimaal 4 uur koelen + 10 min bereiding"
+ },
+ "gai-yang-sate-tamarinde-korianderwortel": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 8 uur (liefst een nacht) marineren + 12-15 min bereiding"
+ },
+ "krokante-viswonton-thaise-basilicum-chilidip": {
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding + 10 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 45,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "kreeftkroket-vloeibare-bisquekern": {
+  "status": "onbekend (fase 2)",
+  "tekst": "1 uur voorbereiding + minimaal 4 uur (liefst een nacht) invriezen (in twee fases) + 4 min bereiding"
+ },
+ "de-rolex-pancetta-foie-gras-eidooier": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 20-25 min bereiding"
+ },
+ "tomaat-als-steak-tomatenjus-basilicumolie": {
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding + 1 uur marineren + 1 uur bereiding",
+  "totaal_min": 165,
+  "voorbereiding_min": 45,
+  "bereiding_min": 60,
+  "rust_min": 60
+ },
+ "hongaarse-goulashsoep-csipetke": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min voorbereiding + 3-3,5 uur bereiding"
+ },
+ "ultieme-broodje-tartaar-franse-bistrostijl": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 10 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 30,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "michelin-tafelbrood-restaurantboter": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief, verdeeld over 2 dagen + 40-45 min bereiding"
+ },
+ "michelin-briochebrood-restaurantboter": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min actief, verdeeld over 2 dagen + 30-35 min bereiding"
+ },
+ "salade-nicoise-verfijnd-voorgerecht": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 8 min bereiding",
+  "totaal_min": 33,
+  "voorbereiding_min": 25,
+  "bereiding_min": 8,
+  "rust_min": null
+ },
+ "dendeng-balado-krokant-flinterdun-rund": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + 1,5-2 uur bereiding (grotendeels garen en koelen)"
+ },
+ "zeebaars-kurkuma-citroengrassaus-ikan-woku": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 30,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "ayam-goreng-kalasan-kremes": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": 30,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "sate-padang-rundersate-gele-minang-saus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min voorbereiding + 2½-3½ uur garen + afmaken"
+ },
+ "otak-otak-bakar-kabeljauw-bananenblad": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min voorbereiding + 10 min koelen + ±15 min bereiding"
+ },
+ "ikan-asam-padeh-minang-zeebaars": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 25 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 25,
+  "bereiding_min": 25,
+  "rust_min": null
+ },
+ "sambal-goreng-boontjes-tahoe": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 30 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 20,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "urap-sayur-kencur-kokoskruim": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 15 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 25,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "plecing-kangkung-waterspinazie-tomatensambal": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 5 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 20,
+  "bereiding_min": 5,
+  "rust_min": null
+ },
+ "chaliapin-steak-don-entrecote-uienjus-ume-rijst": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + een nacht marineren + 25 min bereiding"
+ },
+ "beef-salpicao-filipijnse-knoflooksteak-botersaus": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min marineren + 20 min bereiding",
+  "totaal_min": 80,
+  "voorbereiding_min": 30,
+  "bereiding_min": 20,
+  "rust_min": 30
+ },
+ "cokertme-kebabi-entrecote-aardappelstro-knoflookyoghurt": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 20 min bereiding",
+  "totaal_min": 45,
+  "voorbereiding_min": 25,
+  "bereiding_min": 20,
+  "rust_min": null
+ },
+ "espetada-madeirense-entrecote-laurier-knoflook": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 2 uur rijzen (brood) + minimaal 4 uur (liefst een nacht) opstijven (maïspap) + 20 min bereiding"
+ },
+ "steak-diane-tafeltheater-cognacsaus": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 15 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 15,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "bo-nuong-la-lot-vietnamese-rundvleesrolletjes": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min marineren + 15 min bereiding",
+  "totaal_min": 75,
+  "voorbereiding_min": 30,
+  "bereiding_min": 15,
+  "rust_min": 30
+ },
+ "peposo-allimpruneta-chianti-peperstoof": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min voorbereiding + 3-3,5 uur bereiding (grotendeels wachttijd)"
+ },
+ "matambre-arrollado-rundvleesrol-ei-paprika-wortel": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding + 2-2,5 uur pocheren + minimaal 8 uur (liefst een nacht) persen en koelen"
+ },
+ "gnocchi-parisienne-croque-monsieur": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min voorbereiding + 15-20 min bereiding"
+ },
+ "uova-in-purgatorio-napolitaanse-eieren-tomatensaus": {
+  "status": "afgeleid",
+  "tekst": "10 min voorbereiding + 30 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 10,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "cilbir-turkse-eieren-knoflookyoghurt-peperboter": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min voorbereiding + 10-15 min bereiding"
+ },
+ "murgh-makhani-butter-chicken-michelin-niveau": {
+  "status": "onbekend (fase 2)",
+  "tekst": "60-75 min actief + 4-12 uur marineren + 45 min bereiding"
+ },
+ "gong-bao-ji-ding-kung-pao-chicken-sichuan": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 15-20 min marineren + 4 min wokken"
+ },
+ "pollo-alla-diavola-al-mattone-krokante-kip-baksteen": {
+  "status": "onbekend (fase 2)",
+  "tekst": "15 min voorbereiding + 4-12 uur droog zouten + 15 min bereiding"
+ },
+ "bourride-a-la-provencale-zeebaars-aioli-venkel": {
+  "status": "afgeleid",
+  "tekst": "40 min voorbereiding + 30 min bereiding",
+  "totaal_min": 70,
+  "voorbereiding_min": 40,
+  "bereiding_min": 30,
+  "rust_min": null
+ },
+ "cachopo-crujiente-kalfsschnitzel-jamon-serrano-queso": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min voorbereiding + 15-20 min opstijven + 8-10 min bereiding"
+ },
+ "yu-xiang-rou-si-varkenshaas-sichuansaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35 min voorbereiding + 15-20 min marineren + 6-8 min wokken"
+ },
+ "la-zi-ji-chongqing-chili-chicken": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 20 min marineren + 12 min bereiding",
+  "totaal_min": 57,
+  "voorbereiding_min": 25,
+  "bereiding_min": 12,
+  "rust_min": 20
+ },
+ "char-siu-kantonese-bbq-varkensnek": {
+  "status": "onbekend (fase 2)",
+  "tekst": "50 min actief + 12-24 uur marineren + 45-50 min bereiding"
+ },
+ "suan-ni-bai-rou-buikspek-knoflook-chiliolie": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 1-2 uur koelen + 35-45 min bereiding"
+ },
+ "gefrituurde-kip-met-citroenschijfjes": {
+  "status": "onbekend (fase 2)",
+  "tekst": "40 min (incl. 15-20 min marineren)"
+ },
+ "tomatenbouillon-geroosterde-witte-druif-basilicum": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 30–50 min uitlekken + 20 min bereiding"
+ },
+ "pintxo-knoflookchampignons-ibericoham-druif": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 10 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 15,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "pintxo-krabsalade-ei-gegrilde-garnaal": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 15 min koelen + 5 min bereiding",
+  "totaal_min": 45,
+  "voorbereiding_min": 25,
+  "bereiding_min": 5,
+  "rust_min": 15
+ },
+ "nasi-goreng-wadjan": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min voorbereiding (+ rijst van de dag ervoor) + 20 min bereiding (twee wokbeurten)"
+ },
+ "ajo-blanco-druif-komkommer-peterselie-olie": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + minimaal 2 uur koelen"
+ },
+ "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 20 min marineren + 5–8 min bereiding"
+ },
+ "mini-vistacos-zeebaars-mango-avocado-limoencreme": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 6–8 min bereiding"
+ },
+ "garnalen-plancha-knoflookchips-ingelegde-citroen": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 8 min bereiding",
+  "totaal_min": 28,
+  "voorbereiding_min": 20,
+  "bereiding_min": 8,
+  "rust_min": null
+ },
+ "little-gemsoep-erwt-dragon-citroenolie": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 15 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 15,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "tostada-salmorejo-emulsie-jamon-iberico-ei": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + 60–90 min uitlekken + minimaal 1 uur koelen + 8 min bereiding"
+ },
+ "kip-lolly-panko-mango-chililak": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding + minimaal 30 min opstijven + 4 min bereiding per portie"
+ },
+ "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 10 min bereiding",
+  "totaal_min": 35,
+  "voorbereiding_min": 25,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "mini-krab-tartelet-schaaldiercreme-crispy-nori": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "mari-juli-pintxo-warmgerookte-zalm-piparra-krokante-prei": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "tronko-de-cerdo-aardappelboomstam-pulled-pork": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min actief werk + ca. 2 uur bereiding (pulled pork kan een dag vooraf)"
+ },
+ "capricho-castellano-brioche-biefstuk-knoflook-chililak": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "pintxo-heek-adobo-piquillocreme": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding (waarvan 25 min marineren) + 15 min bereiding",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "garnalensate-sambal-tomatensaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "45 min voorbereiding (waarvan 30–45 min marineren) + 15 min bereiding"
+ },
+ "sate-maranggi-ossenhaas-lombok-kecapsaus": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min voorbereiding + 3–6 uur marineren + 15 min bereiding"
+ },
+ "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 15 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 25,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "udang-panggang-bermadu-kurkuma-chili-honing-limoenlak": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min voorbereiding (waarvan 15–20 min marineren) + 10 min bereiding"
+ },
+ "daging-goreng-rundvleeswok-paprika-gember-oestersaus": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 15 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 15,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "pulut-kuning-gulai-telur-gele-kleefrijst-eiercurry": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min voorbereiding (plus minimaal 2 uur weken van de rijst) + 1 uur bereiding"
+ },
+ "hunkee-kipreepjes-ui-paprika-zwarte-peper": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Ca. 45 minuten (inclusief marineren)"
+ },
+ "pizzicotto-aperto-burrata-vijg-prosciutto-arrosto": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min actief + 6–9 uur rijzen + 30 min bereiding"
+ },
+ "bumbu-kacang-madura-indonesische-satesaus": {
+  "status": "afgeleid",
+  "tekst": "60 min",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "sate-babi-rica-rica-varkenshaas": {
+  "status": "onbekend (fase 2)",
+  "tekst": "25 min + 2–4 uur marineren + 10–15 min bereiding"
+ },
+ "sate-babi-madu": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min + 4–12 uur marineren + 25 min bereiding"
+ },
+ "quesadilla-ossenhaas-paprika-ui-salsa-roja": {
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 40 min bereiding",
+  "totaal_min": 75,
+  "voorbereiding_min": 35,
+  "bereiding_min": 40,
+  "rust_min": null
+ },
+ "miang-kham-thaise-bladhapjes": {
+  "status": "afgeleid",
+  "tekst": "Circa 45 min (30 min voorbereiding + 15 min bereiding)",
+  "totaal_min": 45,
+  "voorbereiding_min": 30,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "gai-hor-bai-toey-thaise-pandan-kip": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 65 min (40 min voorbereiding + 25 min bereiding), plus 2–4 uur marineren"
+ },
+ "gyros-varkenshaas-dunne-pita-tzatziki": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Actief circa 50 min (plus 45–90 min marineren en 60–75 min rijzen, die overlappen)"
+ },
+ "bloemkoolpopcorn-zoetzure-ketjaplak-zwarte-sesam": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 35 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 15,
+  "bereiding_min": 35,
+  "rust_min": null
+ },
+ "niu-rou-juan-bing-taiwanese-rundvleesrol": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Actief 75–90 min (plus 2–3 uur stoven en minstens 2 uur afkoelen, bij voorkeur een nacht)"
+ },
+ "arroz-negro-crujiente-zwarte-rijstkubusjes-pijlinktvis": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Actief 45 min + 30 min bereiding (plus minimaal 4 uur, liefst een nacht koelen)"
+ },
+ "gehaktbal-in-jus-snackbar": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Ca. 2 uur 15 min (plus 12–24 uur rusten in de jus)"
+ },
+ "champignonpintxo-logrono-piquillo": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 minuten"
+ },
+ "corn-ribs-airfryer-bbq-boter-parmezaan": {
+  "status": "onbekend (fase 2)",
+  "tekst": "35–40 minuten"
+ },
+ "krokante-brie-stokbrood-tomaten-kaneeljam": {
+  "status": "afgeleid",
+  "tekst": "Ca. 1 uur 15 min (inclusief 20 min in de vriezer)",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gegrild-eekhoorntjesbrood-cafe-de-paris-geconfijte-eidooier": {
+  "status": "afgeleid",
+  "tekst": "Circa 90 min",
+  "totaal_min": 90,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "coquilles-kokos-limoenschuim-citroengras": {
+  "status": "afgeleid",
+  "tekst": "Circa 45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "wortel-gembermousse-sinaasappel-pistache": {
+  "status": "afgeleid",
+  "tekst": "Circa 2½ uur (inclusief 2 uur koelen)",
+  "totaal_min": 150,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chocoladeganache-earl-grey-bergamot": {
+  "status": "onbekend (fase 2)",
+  "tekst": "30 min + minimaal 4 uur koelen"
+ },
+ "gepocheerde-peer-saffraan-vanille-amandelcrunch": {
+  "status": "afgeleid",
+  "tekst": "Circa 90 min",
+  "totaal_min": 90,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "crepes-vonnassiennes-georges-blanc": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "witte-chocolademousse-passievrucht-wasabi": {
+  "status": "onbekend (fase 2)",
+  "tekst": "20 min + minimaal 4 uur koelen"
+ },
+ "pintxo-bacalao-paprika-tomaat": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ijskoude-chocoladewijn-maury": {
+  "status": "afgeleid",
+  "tekst": "Circa 4½ uur (inclusief koelen en invriezen)",
+  "totaal_min": 270,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "oesters-parels-tapioca-sabayon-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zalm-cornets-citroencreme-kaviaar": {
+  "status": "afgeleid",
+  "tekst": "Circa 30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-kip-wortelglazuur-krokante-kippenhuid": {
+  "status": "afgeleid",
+  "tekst": "Circa 60 min",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "la-roja-gazpacho-burrata-tomatentartaar": {
+  "status": "afgeleid",
+  "tekst": "Circa 2½ uur (inclusief 2 uur koelen)",
+  "totaal_min": 150,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "zeetong-witlof-sinaasappel-beurre-blanc": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gelakt-buikspek-noordzeekrab": {
+  "status": "afgeleid",
+  "tekst": "Circa 5½ uur (inclusief 2 uur persen)",
+  "totaal_min": 330,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "prei-hazelnoot-vinaigrette-zachtgekookt-ei": {
+  "status": "afgeleid",
+  "tekst": "Circa 45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "truffelei-paddenstoelensabayon": {
+  "status": "afgeleid",
+  "tekst": "Circa 60 min",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "cappuccino-inktvis-aardappelschuim": {
+  "status": "afgeleid",
+  "tekst": "Circa 60 min",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "geroosterde-broccoli-ansjovis-knoflook-chili": {
+  "status": "afgeleid",
+  "tekst": "Circa 30 min",
+  "totaal_min": 30,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "krokante-mini-aardappel-forelkuit-dille-nori": {
+  "status": "afgeleid",
+  "tekst": "Circa 75 min",
+  "totaal_min": 75,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "komkommersalade-wasabi-yoghurt-dille": {
+  "status": "afgeleid",
+  "tekst": "Circa 25 min",
+  "totaal_min": 25,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gekloonde-tomaat-tomatentartaar-watermeloen": {
+  "status": "afgeleid",
+  "tekst": "Circa 45 min",
+  "totaal_min": 45,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gewokte-garnalen-gezouten-eidooier": {
+  "status": "afgeleid",
+  "tekst": "Circa 35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "ananascarpaccio-kokosijs-korianderolie": {
+  "status": "afgeleid",
+  "tekst": "Circa 60 min (inclusief 30 min marineren)",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "pintxo-noordzeegarnalen-avocado-tomaat": {
+  "status": "afgeleid",
+  "tekst": "Circa 35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "gepocheerde-oesters-heldere-preibouillon": {
+  "status": "afgeleid",
+  "tekst": "Circa 60 min",
+  "totaal_min": 60,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "geroosterde-courgette-pindacreme-chiliolie": {
+  "status": "afgeleid",
+  "tekst": "Circa 50 min",
+  "totaal_min": 50,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "banaan-avocadomousse-limoen-passievrucht": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 2½ uur (inclusief minimaal 2 uur koelen)"
+ },
+ "pintxo-chorizo-del-mar-tonijntartaar": {
+  "status": "afgeleid",
+  "tekst": "Circa 35 min",
+  "totaal_min": 35,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "chinese-kippenvleugeltjes-vijfkruiden-honingglazuur": {
+  "status": "onbekend (fase 2)",
+  "tekst": "Circa 3 uur (inclusief minimaal 2 uur marineren)"
+ },
+ "aziatische-hotpot-twee-bouillons-vis-vlees-groenten": {
+  "status": "afgeleid",
+  "tekst": "60 min voorbereiding + circa 80 min bouillons (tegelijk te maken)",
+  "totaal_min": 140,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ }
+}
