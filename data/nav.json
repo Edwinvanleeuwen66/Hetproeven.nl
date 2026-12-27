@@ -1,0 +1,30 @@
+{
+  "_uitleg": "Enige bron voor het hoofdmenu van alle pagina's. Volgorde = volgorde in het menu.",
+  "items": [
+    {
+      "label": "Recepten",
+      "href": "/",
+      "color": "#F5D842"
+    },
+    {
+      "label": "Fine dining",
+      "href": "/fine-dining-recepten/",
+      "color": "#F3EDE1"
+    },
+    {
+      "label": "Wijnpairing",
+      "href": "/wijnspijs-gids",
+      "color": "#C4785A"
+    },
+    {
+      "label": "Van hobbykok naar sterrenkok",
+      "href": "/sterrenkok-gids",
+      "color": "#8FBCB0"
+    },
+    {
+      "label": "Over ons",
+      "href": "/over",
+      "color": "#C4A882"
+    }
+  ]
+}
