@@ -103,7 +103,7 @@
   <p class="recipe-desc">In Bangkok — niet Berlijn, niet München, maar Bangkok — staat een van de beste Duitse restaurants ter wereld. Sühring, van de Duitse tweelingbroers Thomas en Mathias Sühring, promoveerde in 2026 naar drie Michelin-sterren met een keuken die niemand zag aankomen: Oost-Duitse grootmoeder-gerechten, herboren op het allerhoogste niveau. Hun signature is Königsberger Klopse — een 200 jaar oude Oost-Pruisische klassieker: kalfsgehaktballetjes in een romige citroen-kappertjessaus. Het geheim in het gehakt: een enkel ansjovisfiletje, fijngehakt — een umami-bom die je niet als ansjovis proeft maar die het kalf een diepte geeft die 200 jaar oude recepten nooit hadden.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -237,39 +237,7 @@ Sühring&#x27;s restaurant bewijst iets belangrijks: er bestaat geen &#x27;tweed
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen als voorgerecht (2–3 balletjes per persoon)');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

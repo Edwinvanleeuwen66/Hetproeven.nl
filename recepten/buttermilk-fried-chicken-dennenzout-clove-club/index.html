@@ -103,9 +103,9 @@
   <p class="recipe-desc">The Clove Club** Shoreditch Londen — Chef Isaac McHale, twee Michelin-sterren — opende in 2013 en begint tot op de dag van vandaag elk menu met dezelfde amuse: een klein stukje karnemelkkip met dennenzout op een spar- of dennentakje. Gasten eten het met de handen. Het is in zeven seconden weg. Het is het lekkerste hapje van de avond. Karnemelk marineert de kip een nacht, maakt hem mals en laat de dubbele bloem-coating beter hechten. De &quot;craggy crust&quot; — die hobbelige, ruige, onregelmatige korst — is geen toeval maar techniek. Dennenzout met citroenrasp: fijngewreven jonge sparrennaaldjes, fleur de sel en een zweem citroen. Groen, aromatisch en fris. Eten met de handen. Dat is de pointe.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
-    <span class="portie-val" id="portie-val">4</span>
-    <span>personen</span>
+    <input class="portie-slider" type="range" id="portie-slider" min="3" max="36" step="1" value="12" data-basis="12" data-mode="stuks">
+    <span class="portie-val" id="portie-val">12</span>
+    <span>bites</span>
   </div>
   <div class="recipe-meta">
     <span class="tag">20 min actief (plus minimaal 4 uur marineren — overnight beter)</span><span class="tag">12 mini bites (4 personen, 3 pp)</span><span class="tag tag-acc">Makkelijk</span><span class="tag tag-wine">🍷 Champagne Extra Brut AOC of Crémant d&#x27;Alsace Brut AOC — Champagne/Alsace, Frankrijk</span>
@@ -219,39 +219,7 @@
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('12 mini bites (4 personen, 3 pp)');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

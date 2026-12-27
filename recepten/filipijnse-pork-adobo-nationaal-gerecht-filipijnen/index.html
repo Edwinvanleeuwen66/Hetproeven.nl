@@ -103,7 +103,7 @@
   <p class="recipe-desc">Vraag honderd Filipijnse oma&#x27;s naar het echte Adobo-recept en je krijgt honderd verschillende antwoorden — elk zweert dat hún versie de originele is. Wat ze allemaal delen: varkensschouder langzaam gestoofd in sojasaus, azijn, knoflook, laurier en zwarte peperkorrels. Meer niet. Op het einde wordt het vlees uit de saus geschept en apart gebakken tot het donker glanst met crispy karamel-randjes, dan terug in de ingekookte saus voor die karakteristieke plakkerige glazuur. Het woord &quot;Adobo&quot; komt van het Spaanse &quot;adobar&quot; — marineren — meegebracht door Spaanse missionarissen in de 16e eeuw. Maar de techniek was er al: pre-koloniale Filipino&#x27;s stoofden vlees in azijn en zout om het te conserveren in de tropische hitte. De Spanjaarden gaven het een naam; de Filipino&#x27;s hadden het al eeuwen. Serveer met hete witte Jasmijnrijst en een gebakken ei erop — precies zoals elke Filipijnse familie het op zondag op tafel zet. Vijf ingrediënten, één pan, en de universele reactie van iedereen die het voor het eerst proeft: &quot;hoe kan iets zo simpel zo godsgruwelijk lekker zijn?&quot;</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -245,39 +245,7 @@ De reden dat het internationaal onbekend is? De Filipijnen hebben geen sterke cu
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

@@ -103,7 +103,7 @@
   <p class="recipe-desc">De maïs gaat met een droge BBQ-rub de airfryer in. Zodra de korrels goudbruin zijn, krijgen de ribs een dun laagje boter met appelazijn en Worcestersaus, waar de Parmezaan mooi aan blijft hangen. De maïs houdt zo zijn eigen zoetheid, met sappige korrels en krokant geroosterde randjes, en de koude bieslookcrème frist elke hap op.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -219,39 +219,7 @@
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

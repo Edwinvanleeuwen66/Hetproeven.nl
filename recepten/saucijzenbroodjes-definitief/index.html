@@ -103,9 +103,9 @@
   <p class="recipe-desc">Het geheim van deze saucijzenbroodjes zit in een zachte, mild gekruide vulling en vooral in het bladerdeeg: luchtig, licht goudgeel en extreem krokant. Een goede slagersgehaktmix geeft eenvoudig de karakteristieke warme saucijssmaak. Door de gevormde broodjes voor het bakken kort in de vriezer te zetten en vervolgens in drie temperaturen te bakken, krijgt het bladerdeeg eerst maximale lift en kan het daarna krokant drogen zonder te donker te worden.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
-    <span class="portie-val" id="portie-val">4</span>
-    <span>personen</span>
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="24" step="1" value="8" data-basis="8" data-mode="stuks">
+    <span class="portie-val" id="portie-val">8</span>
+    <span>stuks</span>
   </div>
   <div class="recipe-meta">
     <span class="tag">25 min voorbereiding + 10-15 min vriezer + 22-28 min bakken (in drie fasen)</span><span class="tag">8-10 stuks</span><span class="tag tag-acc">Makkelijk</span><span class="tag tag-wine">🍷 Cava Brut</span>
@@ -219,39 +219,7 @@
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('8-10 stuks');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

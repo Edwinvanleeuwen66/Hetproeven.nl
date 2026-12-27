@@ -103,7 +103,7 @@
   <p class="recipe-desc">Als god in Frankrijk woont, eet hij dit op zondag. Niet de bruine pot van je oma — hoe lief ook — maar de versie zoals ze hem in een goede Côte d&#x27;Or-restaurant tussen Beaune en Dijon op de kaart hebben staan. Sukade en riblap, vier uur langzaam gegaard in goede Bourgogne, met een saus die zo lang is gereduceerd en gezeefd dat hij als zwart fluweel op de lepel hangt. Garniture bourguignonne apart bereid in geometrische precisie: knapperige spek-lardons, glanzende geglaceerde uitjes, kastanjechampignons gesauteerd in boter en sjalot. Eronder een wolk Pommes Purée à la Robuchon — die fameuze aardappelpuree waarvan een derde boter is, gestampt door een passe-vite, geklopt tot zijdezacht en spiegelglanzend, waarvan elke lepel je doet flauwvallen. Afgewerkt met persillade en de geheime druppel crème de cassis uit Dijon die de Bourgogne in Bourgogne maakt. De eerste hap doet je stil zijn. De tweede laat je je ogen sluiten. Bij de derde besef je: er is boeuf bourguignon, en er is dít. Dit is de hemelse versie. Hier raken Bocuse en Robuchon elkaar de hand en glimlachen ze.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -255,39 +255,7 @@ Niet als rommelige stoofberg, maar als bistrobord dat precies klopt. Elk element
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

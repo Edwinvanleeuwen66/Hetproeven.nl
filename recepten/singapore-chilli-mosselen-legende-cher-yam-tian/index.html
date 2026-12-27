@@ -103,8 +103,8 @@
   <p class="recipe-desc">In 1956 mengde een huisvrouw genaamd Cher Yam Tian in haar Singapore-keuken tomaten, chili, sambal, knoflook, gember, tamarinde en ei tot een dikke, kleverige, zoet-pittige saus om over verse krab te lepelen. Haar man Lim Choon Ngee opende een stalletje op Kallang en serveerde het gerecht aan voorbijgangers. Binnen tien jaar was Singapore Chilli Crab nationaal symbool, en CNN&#x27;s &quot;World&#x27;s 50 Best Foods&quot; zet het jaarlijks in de top tien. De krab is alleen de drager — de saus is de ster. Bij mosselen wordt het zelfs intenser: ze openen direct in de saus, geven hun zilte vocht af, en je hebt geen schaarbreker nodig. Tropische, zoet-pittige diepte tegen koud Tiger-bier, met gefrituurde mantou-broodjes om de saus mee op te dweilen. Geen Aziatisch restaurant in Nederland maakt dit — daarom maken wij het zelf.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
-    <span class="portie-val" id="portie-val">4</span>
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="2" data-basis="2" data-mode="personen">
+    <span class="portie-val" id="portie-val">2</span>
     <span>personen</span>
   </div>
   <div class="recipe-meta">
@@ -241,39 +241,7 @@ De ei-binding (stap 5) is wat dit gerecht legendarisch maakt. Die fijne ei-slier
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('2 personen als hoofdgerecht of 4 als voorgerecht');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

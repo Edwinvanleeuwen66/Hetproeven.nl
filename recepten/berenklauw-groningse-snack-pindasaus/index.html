@@ -103,9 +103,9 @@
   <p class="recipe-desc">De berenklauw is pure Nederlandse snackbarcultuur: een stevige gekruide gehaktbal, in plakken gesneden en afgewisseld met dikke uiringen, daarna goudbruin gefrituurd en royaal geserveerd met warme satésaus. Voor deze versie wordt het gehakt bewust stevig gekneed en eerst rustig in de oven gegaard. Zo blijven de ballen mooi rond, kun je ze strak snijden en krijgt de berenklauw pas tijdens het frituren zijn echte krokante korst. De satésaus is bewust geen verfijnde Indonesische pindasaus, maar die dikke, donkere, lichtzoete saus zoals je hem bij een goede Nederlandse snackbar wilt.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="stuks">
     <span class="portie-val" id="portie-val">4</span>
-    <span>personen</span>
+    <span>berenklauwen</span>
   </div>
   <div class="recipe-meta">
     <span class="tag">ca. 60 min + minimaal 1 uur koelen</span><span class="tag">4 berenklauwen</span><span class="tag tag-acc">Makkelijk</span><span class="tag tag-wine">🍷 Gamay</span>
@@ -219,39 +219,7 @@
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : (result < 1 ? result.toFixed(2) : result.toFixed(1)).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

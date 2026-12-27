@@ -103,7 +103,7 @@
   <p class="recipe-desc">KOL in Marylebone, Londen — Chef Santiago Lastra, één Michelinster en #49 in The World&#x27;s 50 Best Restaurants 2025. Lastra verliet Mexico op zijn 17e, trainde bij Noma en Mugaritz, en was projectmanager van Noma&#x27;s Mexico-pop-up in Tulum in 2017. In 2020 opende hij KOL met een idee: Mexicaanse keuken met 90% Britse ingrediënten. Schotse langoustines, Norfolk-mosselen, Welsh zeewier. De signatuur-taco: langoustine gegrild met gerookte chipotle, verse masa-tortilla, zeekraal als kustkruid. Mexicaans van ziel, Atlantisch van accent: maïs, vuur, schaaldier, rookchili en zee in een hap.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -219,39 +219,7 @@
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen (8 mini-taco&#x27;s)');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

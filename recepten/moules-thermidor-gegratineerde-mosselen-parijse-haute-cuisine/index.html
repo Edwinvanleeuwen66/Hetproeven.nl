@@ -103,7 +103,7 @@
   <p class="recipe-desc">De klassieke Lobster Thermidor uit Parijs van 1880 — bedacht in Restaurant Marie&#x27;s tegenover het Comédie-Française, vernoemd naar de gelijktijdige première van Victorien Sardou&#x27;s toneelstuk &quot;Thermidor&quot; — vraagt om kreeft. Maar dezelfde belichaming van Frans haute cuisine werkt verbluffend goed met Belgische mosselen: gepocheerd in witte wijn en sjalot, terug in hun eigen halve schelp gelegd, bedekt met een romige cognac-mosterd-dragon-saus en gegratineerd met Gruyère en panko tot diepgouden korst. Wat bij kreeft een gerecht van vijftig euro per persoon is, is bij mosselen een hemelse voorgerecht voor onder de tien. Klassiek, technisch verfijnd, visueel een knaller — Belgisch rauw materiaal, Franse haute-cuisine-techniek, hetproeven.nl-discipline.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" step="1" value="4" data-basis="4" data-mode="personen">
     <span class="portie-val" id="portie-val">4</span>
     <span>personen</span>
   </div>
@@ -255,39 +255,7 @@ Plus de visuele factor: een schaal met 24–32 gegratineerde mosselen, allemaal 
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('4 personen als voorgerecht (6–8 mosselen per persoon)');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}

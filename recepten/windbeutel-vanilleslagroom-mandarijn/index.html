@@ -103,9 +103,9 @@
   <p class="recipe-desc">In elke Duitse Konditorei van München tot Hamburg staat hij op de kaart onder een glazen stolp: Windbeutel. Letterlijk &#x27;wind-zak&#x27; — omdat het deeg zo licht is dat het bijna niets weegt, alleen lucht bevat. Een grote luchtige soes van soezendeeg, doormidden gesneden, gevuld met een royale wolk vanilleslagroom en verse mandarijnpartjes, gekroond met poedersuiker die als sneeuw over alles valt. Ouderwets, simpel en belachelijk lekker — alsof je in een Konditorei zit na een lange wandeling in de Beierse bergen, met een kop koffie ernaast en de warmte van de kachel tegen je rug.</p>
   <div class="portie-wrap">
     <label>Porties aanpassen:</label>
-    <input class="portie-slider" type="range" id="portie-slider" min="1" max="12" value="4">
-    <span class="portie-val" id="portie-val">4</span>
-    <span>personen</span>
+    <input class="portie-slider" type="range" id="portie-slider" min="1" max="18" step="1" value="6" data-basis="6" data-mode="stuks">
+    <span class="portie-val" id="portie-val">6</span>
+    <span>windbeutel</span>
   </div>
   <div class="recipe-meta">
     <span class="tag">25 min voorbereiding + 30–35 min bakken + 30 min afkoelen</span><span class="tag">6 grote Windbeutel (4–6 personen)</span><span class="tag tag-acc">Gemiddeld</span><span class="tag tag-wine">🍷 Moscato d&#x27;Asti</span>
@@ -247,39 +247,7 @@ Duitse Konditoreien begrijpen dit al 200 jaar. Windbeutel duiken op in receptenb
     <div id="reviews-lijst"></div>
   </div>
   <footer><p>© Het Proeven</p><a href="/over.html">Over ons</a></footer>
-  <script>
-    (function() {
-      const slider = document.getElementById('portie-slider');
-      const valEl  = document.getElementById('portie-val');
-      if (!slider) return;
-      function basisPortie(servStr) {
-        const m = (servStr || '').match(/(\d+)/);
-        return m ? parseInt(m[1]) : 4;
-      }
-      const amounts = [];
-      document.querySelectorAll('.ing-amount').forEach((el, i) => {
-        const orig = el.textContent.trim();
-        const numMatch = orig.match(/^(\d+[,.]?\d*)(.*)$/);
-        const num = numMatch ? parseFloat(numMatch[1].replace(',','.')) : NaN;
-        const unit = numMatch ? numMatch[2] : '';
-        amounts.push({ el, orig, num, unit, valid: !isNaN(num) && num > 0 });
-      });
-      const basis = basisPortie('6 grote Windbeutel (4–6 personen)');
-      slider.value = basis;
-      valEl.textContent = basis;
-      slider.addEventListener('input', () => {
-        const portie = parseInt(slider.value);
-        valEl.textContent = portie;
-        const factor = portie / (basis || 4);
-        amounts.forEach(a => {
-          if (!a.valid) return;
-          const result = Math.round(a.num * factor * 100) / 100;
-          const numStr = result % 1 === 0 ? result.toString() : result.toFixed(1).replace('.',',');
-          a.el.textContent = numStr + a.unit;
-        });
-      });
-    })();
-  </script>
+  <script src="/assets/js/calculator.js" defer></script>
   <script>
     function loadSet(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch{return new Set();}}
     function saveSet(k,s){try{localStorage.setItem(k,JSON.stringify([...s]));}catch{}}
