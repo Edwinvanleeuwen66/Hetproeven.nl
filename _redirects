@@ -16,3 +16,30 @@
 /recepten_overzicht_index  /  301
 /recepten  /  301
 /recepten/  /  301
+
+# --- Korte adressen (pakket 6): 301 naar bestaande pagina's
+/fine-dining  /fine-dining-recepten/  301
+/finedining  /fine-dining-recepten/  301
+/fine-dining-recepten.html  /fine-dining-recepten/  301
+/fine-dining-recept  /fine-dining-recepten/  301
+/chinees  /chinese-recepten/  301
+/chinese  /chinese-recepten/  301
+/chinees-recepten  /chinese-recepten/  301
+/indonesisch  /indonesische-recepten/  301
+/indonesische  /indonesische-recepten/  301
+/indonesisch-recepten  /indonesische-recepten/  301
+/tapas  /spaanse-tapas-recepten/  301
+/pintxos  /spaanse-tapas-recepten/  301
+/spaans  /spaanse-tapas-recepten/  301
+/spaanse-tapas  /spaanse-tapas-recepten/  301
+/spaanse-recepten  /spaanse-tapas-recepten/  301
+/biefstuk  /bijzondere-biefstuk-recepten/  301
+/steak  /bijzondere-biefstuk-recepten/  301
+/biefstuk-recepten  /bijzondere-biefstuk-recepten/  301
+/bijzondere-biefstuk  /bijzondere-biefstuk-recepten/  301
+/wijn  /wijnspijs-gids  301
+/wijnpairing  /wijnspijs-gids  301
+/wijnspijs  /wijnspijs-gids  301
+/sterrenkok  /sterrenkok-gids  301
+/gids  /sterrenkok-gids  301
+/over-ons  /over  301
