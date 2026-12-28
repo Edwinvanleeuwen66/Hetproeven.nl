@@ -225,10 +225,10 @@
  },
  "la-bomba-barceloneta": {
   "status": "afgeleid",
-  "tekst": "40 min voorbereiding + 20 min bereiding",
-  "totaal_min": 60,
-  "voorbereiding_min": 40,
-  "bereiding_min": 20,
+  "tekst": "45 min voorbereiding + 30 min bereiding",
+  "totaal_min": 75,
+  "voorbereiding_min": 45,
+  "bereiding_min": 30,
   "rust_min": null
  },
  "gegrilde-watermeloen-tomaat": {
@@ -665,10 +665,10 @@
  },
  "steak-tartaar-toast-eidooieremulsie": {
   "status": "afgeleid",
-  "tekst": "25 min",
-  "totaal_min": 25,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
   "rust_min": null
  },
  "gestoomde-eiercustard-coquille-sinaasappel": {
@@ -952,8 +952,12 @@
   "rust_min": null
  },
  "berenklauw-groningse-snack-pindasaus": {
-  "status": "onbekend (fase 2)",
-  "tekst": "ca. 60 min + minimaal 1 uur koelen"
+  "status": "afgeleid",
+  "tekst": "60 min voorbereiding + 1 uur koelen",
+  "totaal_min": 120,
+  "voorbereiding_min": 60,
+  "bereiding_min": null,
+  "rust_min": 60
  },
  "kake-udon-zelfgemaakte-dashi-wakame-tsukimi-eidooier": {
   "status": "afgeleid",
@@ -1025,8 +1029,8 @@
  },
  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
   "status": "afgeleid",
-  "tekst": "30 min voorbereiding + 30 min koelen (bouillon)",
-  "totaal_min": 60,
+  "tekst": "45 min voorbereiding + 45 min afkoelen (bouillon)",
+  "totaal_min": 90,
   "voorbereiding_min": null,
   "bereiding_min": null,
   "rust_min": null
@@ -1200,8 +1204,12 @@
   "rust_min": null
  },
  "bouillabaisse-marseillaise-rouille": {
-  "status": "onbekend (fase 2)",
-  "tekst": "50 min actief, circa 75 min trekken en garen (deels overlappend)"
+  "status": "afgeleid",
+  "tekst": "50 min voorbereiding + 75 min bereiding",
+  "totaal_min": 125,
+  "voorbereiding_min": 50,
+  "bereiding_min": 75,
+  "rust_min": null
  },
  "soupe-a-loignon-gratinee-perfecte-uiensoep": {
   "status": "afgeleid",
@@ -1697,10 +1705,10 @@
  },
  "langoustine-filodeeg-appel-gember-dragon": {
   "status": "afgeleid",
-  "tekst": "35 min",
-  "totaal_min": 35,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "30 min voorbereiding + 10 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 30,
+  "bereiding_min": 10,
   "rust_min": null
  },
  "zwarte-truffel-warme-vanilleroom-aardappelcrunch": {
@@ -2157,10 +2165,10 @@
  },
  "moo-kratiem-prik-thai-knoflook-pepervarken": {
   "status": "afgeleid",
-  "tekst": "30 min voorbereiding + 20 min marineren + 15 min bereiding",
-  "totaal_min": 65,
+  "tekst": "30 min voorbereiding + 20 min marineren + 20 min bereiding",
+  "totaal_min": 70,
   "voorbereiding_min": 30,
-  "bereiding_min": 15,
+  "bereiding_min": 20,
   "rust_min": 20
  },
  "kua-kling-moo-droge-zuid-thaise-varkenscurry": {

@@ -130,9 +130,9 @@
   "regel": "Mals rund in flinterdun, krokant deeg"
  },
  "berenklauw-groningse-snack-pindasaus": {
-  "kicker": "Nederlands · Hapje",
-  "naam": "Berenklauw met echte snackbar-satésaus",
-  "regel": "Gehaktbal met snackbar-satésaus"
+  "kicker": "Nederlands · Snack",
+  "naam": "Berenklauw met satésaus",
+  "regel": "Snackbarklassieker met gehakt, ui en pindasaus"
  },
  "beste-club-sandwich-dun-strak-lekker": {
   "kicker": "Nederlands · Hapje",
@@ -200,9 +200,9 @@
   "regel": "Kalf als eetbaar schilderij"
  },
  "bouillabaisse-marseillaise-rouille": {
-  "kicker": "Frans · Vis",
+  "kicker": "Frans · Vissoep",
   "naam": "Bouillabaisse à la Marseillaise",
-  "regel": "De koningin van de Provençaalse keuken"
+  "regel": "Met saffraanrouille en krokant stokbrood"
  },
  "bourride-a-la-provencale-zeebaars-aioli-venkel": {
   "kicker": "Frans · Vis",
@@ -385,9 +385,9 @@
   "regel": "Glasachtig krokant, vloeiend van binnen"
  },
  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
-  "kicker": "Frans · Vis",
+  "kicker": "Frans · Voorgerecht",
   "naam": "Crudo van zeebaars",
-  "regel": "Rauw, met peer en jalapeño"
+  "regel": "Met venkel-jalapeñobouillon, peer en kaviaar"
  },
  "cuan-liu-yupian-fluweelzachte-witvisplakjes-zijdesaus": {
   "kicker": "Chinees · Vis",
@@ -990,9 +990,9 @@
   "regel": "Krabsalade en pruimenchutney"
  },
  "krokante-rijstblokjes-tonijntartaar-avocado-gochujang-nobu": {
-  "kicker": "Japans · Vis",
-  "naam": "Krokante rijstblokjes met tonijn",
-  "regel": "Pittige tartaar en avocado"
+  "kicker": "Japans · Amuse",
+  "naam": "Crispy rice met spicy tuna",
+  "regel": "Krokante rijstblokjes met pittige tonijntartaar, Nobu-stijl"
  },
  "krokante-viswonton-thaise-basilicum-chilidip": {
   "kicker": "Thais · Hapje",
@@ -1012,7 +1012,7 @@
  "la-bomba-barceloneta": {
   "kicker": "Spaans · Hapje",
   "naam": "La Bomba de la Barceloneta",
-  "regel": "Krokante aardappelbal met pittig gehakt"
+  "regel": "Gevulde aardappelkroket met aioli en pittige saus"
  },
  "la-roja-gazpacho-burrata-tomatentartaar": {
   "kicker": "Spaans · Soep",
@@ -1035,9 +1035,9 @@
   "regel": "Krokant, met appel en gember"
  },
  "langoustine-filodeeg-appel-gember-dragon": {
-  "kicker": "Frans · Vis",
+  "kicker": "Frans · Voorgerecht",
   "naam": "Langoustine in filodeeg",
-  "regel": "Krokant, met appel en gember"
+  "regel": "Met appel, gember en dragon"
  },
  "langoustine-taco-chipotle-saus-zeekraal-kol": {
   "kicker": "Mexicaans · Hapje",
@@ -1110,9 +1110,9 @@
   "regel": "Tropisch, met limoen en chili"
  },
  "mangorolletje-krabsalade-limoen-piment-espelette": {
-  "kicker": "Frans · Vis",
-  "naam": "Mangorolletje",
-  "regel": "Een van de vrolijkste amuses"
+  "kicker": "Frans · Amuse",
+  "naam": "Mangorolletje met krabsalade",
+  "regel": "Zonder koken, in 15 minuten klaar"
  },
  "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander": {
   "kicker": "Spaans · Hapje",
@@ -1202,7 +1202,7 @@
  "moo-kratiem-prik-thai-knoflook-pepervarken": {
   "kicker": "Thais · Vlees",
   "naam": "Moo Kratiem Prik Thai",
-  "regel": "Varken met knoflook en witte peper"
+  "regel": "Thais knoflook-pepervarken met krokante knoflookchips"
  },
  "moo-krob-krokante-varkensbuik-thai-chinese-fermentglaze": {
   "kicker": "Thais · Vlees",
@@ -1750,9 +1750,9 @@
   "regel": "Franse gehaktsteak met spiegelei en sjalottenjus"
  },
  "steak-tartaar-toast-eidooieremulsie": {
-  "kicker": "Frans · Hapje",
+  "kicker": "Frans · Amuse",
   "naam": "Steak tartaar op toast",
-  "regel": "Eidooieremulsie en krokante kappertjes"
+  "regel": "Met eidooieremulsie en krokante kappertjes"
  },
  "steak-wrap-gebakken-ei-gepekelde-ui-mosterd-mierikswortelsaus": {
   "kicker": "Nederlands · Hapje",
@@ -1822,7 +1822,7 @@
  "tarbot-champagne-mosterdsaus-groene-druiven-spinazie": {
   "kicker": "Frans · Vis",
   "naam": "Tarbot met champagne-mosterdsaus",
-  "regel": "Groene druiven en spinazie"
+  "regel": "Met groene druiven en baby spinazie"
  },
  "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq": {
   "kicker": "Frans · Vis",
