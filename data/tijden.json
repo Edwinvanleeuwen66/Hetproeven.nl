@@ -605,11 +605,11 @@
  },
  "surinaams-broodje-stoofvlees": {
   "status": "afgeleid",
-  "tekst": "30 min + 2½ uur stoven + 2 uur rijzen (puntje)",
+  "tekst": "30 min voorbereiding + 2½ uur stoven + 2 uur rijzen",
   "totaal_min": 300,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "voorbereiding_min": 30,
+  "bereiding_min": 150,
+  "rust_min": 120
  },
  "nori-cannoli-tonijncreme": {
   "status": "afgeleid",
@@ -836,8 +836,12 @@
   "tekst": "60 min + 45–60 min koelen"
  },
  "grote-loempia-kippendij-tauge": {
-  "status": "onbekend (fase 2)",
-  "tekst": "45 min voorbereiding + minimaal 1 uur (liefst 2 uur) beslag rusten + 20-25 min bakken/frituren"
+  "status": "afgeleid",
+  "tekst": "45 min voorbereiding + 25 min bereiding + 1 uur rusten",
+  "totaal_min": 130,
+  "voorbereiding_min": 45,
+  "bereiding_min": 25,
+  "rust_min": 60
  },
  "perfect-gekookte-rijst-6-variaties": {
   "status": "afgeleid",
@@ -873,11 +877,11 @@
  },
  "teppanyaki-bijgerechtssalade-gember-ui-dressing": {
   "status": "afgeleid",
-  "tekst": "15 min",
-  "totaal_min": 15,
-  "voorbereiding_min": null,
+  "tekst": "15 min voorbereiding + 15 min koelen",
+  "totaal_min": 30,
+  "voorbereiding_min": 15,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 15
  },
  "taco-al-pastor-de-beste-ter-wereld": {
   "status": "onbekend (fase 2)",
@@ -940,8 +944,12 @@
   "rust_min": null
  },
  "suan-la-tang-pekinese-hot-sour-soup": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min + minimaal 30 min weken"
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 15 min bereiding + 30 min weken",
+  "totaal_min": 60,
+  "voorbereiding_min": 15,
+  "bereiding_min": 15,
+  "rust_min": 30
  },
  "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels": {
   "status": "afgeleid",
@@ -1761,11 +1769,11 @@
  },
  "briochetoast-eendenlever-appel-gember-oude-balsamico": {
   "status": "afgeleid",
-  "tekst": "25 min",
-  "totaal_min": 25,
-  "voorbereiding_min": null,
+  "tekst": "25 min voorbereiding + 20 min afkoelen",
+  "totaal_min": 45,
+  "voorbereiding_min": 25,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 20
  },
  "krokante-aardappelrosti-zure-room-kaviaar": {
   "status": "afgeleid",
@@ -2561,10 +2569,10 @@
  },
  "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": {
   "status": "afgeleid",
-  "tekst": "25 min voorbereiding + 15 min bereiding",
-  "totaal_min": 40,
+  "tekst": "25 min voorbereiding + 20 min bereiding",
+  "totaal_min": 45,
   "voorbereiding_min": 25,
-  "bereiding_min": 15,
+  "bereiding_min": 20,
   "rust_min": null
  },
  "udang-panggang-bermadu-kurkuma-chili-honing-limoenlak": {
