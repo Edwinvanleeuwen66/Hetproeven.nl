@@ -171,7 +171,8 @@
    "michelin-briochebrood-restaurantboter",
    "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel",
    "sushi-kokertje-tonijn-gember-wasabi",
-   "pulpo-glaasje-aardappelcreme"
+   "pulpo-glaasje-aardappelcreme",
+   "steak-hache-a-cheval-franse-bistroklassieker"
   ],
   "laag": [
    "transparante-pesto-ravioli-parmigiano-saus-disfrutar",
@@ -832,6 +833,9 @@
    },
    "cappuccino-inktvis-aardappelschuim": {
     "type": "eigen"
+   },
+   "steak-hache-a-cheval-franse-bistroklassieker": {
+    "type": "klassieker"
    }
   },
   "overrides": {

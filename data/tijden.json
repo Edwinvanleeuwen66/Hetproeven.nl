@@ -137,10 +137,10 @@
  },
  "chistorra-paprika-aioli-kappertjes": {
   "status": "afgeleid",
-  "tekst": "20 min",
+  "tekst": "10 min voorbereiding + 10 min bereiding",
   "totaal_min": 20,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "voorbereiding_min": 10,
+  "bereiding_min": 10,
   "rust_min": null
  },
  "chistorra-appelcompote-mosterd": {
@@ -557,11 +557,11 @@
  },
  "tja-lak-kai": {
   "status": "afgeleid",
-  "tekst": "35 min + 20 min marineren",
-  "totaal_min": 55,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "20 min marineren + 20 min voorbereiding + 25 min bereiding",
+  "totaal_min": 65,
+  "voorbereiding_min": 20,
+  "bereiding_min": 25,
+  "rust_min": 20
  },
  "beef-broccoli-oestersaus": {
   "status": "afgeleid",
@@ -596,8 +596,12 @@
   "rust_min": null
  },
  "surinaams-broodje-kip-kerrie": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min voorbereiding + minimaal 1 dag rusten (voor het beste resultaat) + 25 min bereiding (plus broodbakken)"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 25 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 30,
+  "bereiding_min": 25,
+  "rust_min": null
  },
  "surinaams-broodje-stoofvlees": {
   "status": "afgeleid",
@@ -969,10 +973,10 @@
  },
  "stokbroodje-ajam-rica-rica-kemangi-yoghurtsaus": {
   "status": "afgeleid",
-  "tekst": "45 min + 30 min sudderen",
+  "tekst": "25 min voorbereiding + 50 min bereiding",
   "totaal_min": 75,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "voorbereiding_min": 25,
+  "bereiding_min": 50,
   "rust_min": null
  },
  "langoustines-a-la-nage-bloemkoolcreme-schaaldierennage": {
@@ -1620,8 +1624,12 @@
   "rust_min": null
  },
  "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant": {
-  "status": "onbekend (fase 2)",
-  "tekst": "45 min (plus 1 uur marineren)"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 1 uur marineren",
+  "totaal_min": 90,
+  "voorbereiding_min": 30,
+  "bereiding_min": null,
+  "rust_min": 60
  },
  "siu-mai-varkensvlees-garnaal-shiitake-kantonese-dim-sum": {
   "status": "onbekend (fase 2)",
@@ -1900,8 +1908,12 @@
   "tekst": "30 min hands-on"
  },
  "beste-patatje-stoofvlees-brabant-limburg-vlaanderen-holland": {
-  "status": "onbekend (fase 2)",
-  "tekst": "Circa 1 uur actief + 3½–4½ uur oven (eventueel langer)"
+  "status": "afgeleid",
+  "tekst": "1 uur voorbereiding + 4 uur bereiding",
+  "totaal_min": 300,
+  "voorbereiding_min": 60,
+  "bereiding_min": 240,
+  "rust_min": null
  },
  "spaghetti-alla-nerano-amalfikust": {
   "status": "onbekend (fase 2)",
@@ -1913,10 +1925,10 @@
  },
  "steak-hache-a-cheval-franse-bistroklassieker": {
   "status": "afgeleid",
-  "tekst": "30 min voorbereiding + 20 min bereiding",
-  "totaal_min": 50,
-  "voorbereiding_min": 30,
-  "bereiding_min": 20,
+  "tekst": "25 min voorbereiding + 35 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": 25,
+  "bereiding_min": 35,
   "rust_min": null
  },
  "boeuf-bourguignon-de-la-gloire-hemelse-versie": {
@@ -2229,9 +2241,9 @@
  },
  "ultieme-broodje-tartaar-franse-bistrostijl": {
   "status": "afgeleid",
-  "tekst": "30 min voorbereiding + 10 min bereiding",
-  "totaal_min": 40,
-  "voorbereiding_min": 30,
+  "tekst": "15 min voorbereiding + 10 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 15,
   "bereiding_min": 10,
   "rust_min": null
  },
@@ -2380,8 +2392,12 @@
   "tekst": "60-75 min actief + 4-12 uur marineren + 45 min bereiding"
  },
  "gong-bao-ji-ding-kung-pao-chicken-sichuan": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min voorbereiding + 15-20 min marineren + 4 min wokken"
+  "status": "afgeleid",
+  "tekst": "20 min marineren + 25 min voorbereiding + 10 min bereiding",
+  "totaal_min": 55,
+  "voorbereiding_min": 25,
+  "bereiding_min": 10,
+  "rust_min": 20
  },
  "pollo-alla-diavola-al-mattone-krokante-kip-baksteen": {
   "status": "onbekend (fase 2)",
