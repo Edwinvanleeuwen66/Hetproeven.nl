@@ -169,11 +169,11 @@
  },
  "tomatenwater": {
   "status": "afgeleid",
-  "tekst": "10 min + 8 uur druppelen",
+  "tekst": "10 min voorbereiding + 8 uur koelen",
   "totaal_min": 490,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 10,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 480
  },
  "pintxo-iberico-ham-peer": {
   "status": "afgeleid",
@@ -449,10 +449,10 @@
  },
  "sambal-goreng-udang-peteh-amuse": {
   "status": "afgeleid",
-  "tekst": "25 min",
-  "totaal_min": 25,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "25 min voorbereiding + 15 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 25,
+  "bereiding_min": 15,
   "rust_min": null
  },
  "tumis-buncis-kecap": {
@@ -953,11 +953,11 @@
  },
  "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels": {
   "status": "afgeleid",
-  "tekst": "30 min + 20 min weken glasnoedels",
-  "totaal_min": 50,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "25 min voorbereiding + 10 min bereiding + 20 min weken",
+  "totaal_min": 55,
+  "voorbereiding_min": 25,
+  "bereiding_min": 10,
+  "rust_min": 20
  },
  "berenklauw-groningse-snack-pindasaus": {
   "status": "afgeleid",
@@ -1001,11 +1001,11 @@
  },
  "raviolo-al-uovo-vloeibare-eidooier-ricotta-salieboter": {
   "status": "afgeleid",
-  "tekst": "1 uur 15 min + 30 min pasta rusten + 2 uur dooiers invriezen",
-  "totaal_min": 225,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "50 min voorbereiding + 15 min bereiding + 30 min rusten",
+  "totaal_min": 95,
+  "voorbereiding_min": 50,
+  "bereiding_min": 15,
+  "rust_min": 30
  },
  "gillardeau-oester-witte-chocoladecreme-oscietra-kaviaar": {
   "status": "afgeleid",
@@ -1332,8 +1332,12 @@
   "rust_min": null
  },
  "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo": {
-  "status": "onbekend (fase 2)",
-  "tekst": "40 min (mango-leche de tigre 30 min van tevoren)"
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 20 min bereiding + 30 min koelen",
+  "totaal_min": 85,
+  "voorbereiding_min": 35,
+  "bereiding_min": 20,
+  "rust_min": 30
  },
  "dumpling-jamon-iberico-truffeldooier-sherrybouillon": {
   "status": "afgeleid",
@@ -1672,8 +1676,12 @@
   "rust_min": null
  },
  "chocolademousse-olijfolie-fleur-de-sel-krokante-amandel": {
-  "status": "onbekend (fase 2)",
-  "tekst": "35 min + min. 3 uur opstijven"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 3 uur koelen",
+  "totaal_min": 210,
+  "voorbereiding_min": 30,
+  "bereiding_min": null,
+  "rust_min": 180
  },
  "mango-kokoscreme-limoen-chili-geroosterde-kokos": {
   "status": "afgeleid",
@@ -1777,10 +1785,10 @@
  },
  "krokante-aardappelrosti-zure-room-kaviaar": {
   "status": "afgeleid",
-  "tekst": "35 min",
-  "totaal_min": 35,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "15 min voorbereiding + 15 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 15,
+  "bereiding_min": 15,
   "rust_min": null
  },
  "gepocheerd-ei-fonduta-parmigiano-zwarte-truffel-kaviaar": {
@@ -1840,8 +1848,12 @@
   "rust_min": null
  },
  "ossenhaas-reverse-sear-paddenstoelenjus-pommes-anna": {
-  "status": "onbekend (fase 2)",
-  "tekst": "90 min (incl. temperen en pommes Anna)"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 1 uur 40 min bereiding + 15 min rusten",
+  "totaal_min": 145,
+  "voorbereiding_min": 30,
+  "bereiding_min": 100,
+  "rust_min": 15
  },
  "sate-boter-warm-platbrood-komkommerzuur-krokante-uitjes": {
   "status": "afgeleid",
@@ -2136,8 +2148,12 @@
   "tekst": "20 min voorbereiding + 20 min bereiding + minimaal 4 uur marineren"
  },
  "beef-wellington-flinterdunne-champignonlaag": {
-  "status": "onbekend (fase 2)",
-  "tekst": "1 uur voorbereiding + minimaal 7 uur koelen (in twee fases) + 20-30 min bereiding"
+  "status": "afgeleid",
+  "tekst": "1 uur voorbereiding + 35 min bereiding + 10 min rusten + 7 uur koelen",
+  "totaal_min": 525,
+  "voorbereiding_min": 60,
+  "bereiding_min": 35,
+  "rust_min": 430
  },
  "lomo-saltado-peruaans-chinese-rundvlees-roerbak": {
   "status": "onbekend (fase 2)",
@@ -2365,10 +2381,10 @@
  },
  "steak-diane-tafeltheater-cognacsaus": {
   "status": "afgeleid",
-  "tekst": "15 min voorbereiding + 15 min bereiding",
-  "totaal_min": 30,
+  "tekst": "15 min voorbereiding + 20 min bereiding",
+  "totaal_min": 35,
   "voorbereiding_min": 15,
-  "bereiding_min": 15,
+  "bereiding_min": 20,
   "rust_min": null
  },
  "bo-nuong-la-lot-vietnamese-rundvleesrolletjes": {
