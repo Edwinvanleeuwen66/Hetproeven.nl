@@ -1,4 +1,38 @@
 {
  "_uitleg": "Zet onder 'handmatig' per recept maximaal 3 slugs die altijd getoond moeten worden (in deze volgorde). Resterende plekken vult het systeem automatisch. Voorbeeld: \"handmatig\": {\"bouillabaisse-provencaalse-vissoep\": [\"soupe-de-poissons-rouille\"]}",
- "handmatig": {}
+ "handmatig": {
+  "chistorra-appelcompote-mosterd": [
+   "chistorra-paprika-aioli-kappertjes"
+  ],
+  "coquilles-granny-smith-passievrucht-beurre-blanc": [
+   "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels"
+  ],
+  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": [
+   "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo"
+  ],
+  "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus": [
+   "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo"
+  ],
+  "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels": [
+   "coquilles-granny-smith-passievrucht-beurre-blanc"
+  ],
+  "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": [
+   "mini-krab-tartelet-schaaldiercreme-crispy-nori"
+  ],
+  "krokante-rijstblokjes-tonijntartaar-avocado-gochujang-nobu": [
+   "krokant-rijstblokje-spicy-tonijncreme"
+  ],
+  "langoustine-filodeeg-appel-gember-dragon": [
+   "langoustine-filodeeg-appel-dragon"
+  ],
+  "mini-krab-tartelet-schaaldiercreme-crispy-nori": [
+   "krab-tarteletje-wasabi-limoen-granny-smith-tobiko"
+  ],
+  "steak-diane-tafeltheater-cognacsaus": [
+   "steak-hache-a-cheval-franse-bistroklassieker"
+  ],
+  "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo": [
+   "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus"
+  ]
+ }
 }
