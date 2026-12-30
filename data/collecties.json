@@ -202,7 +202,7 @@
    "steak-diane-tafeltheater-cognacsaus": "Cognac, Dijon, glanzende panjus",
    "zeebaars-champagne-beurre-blanc-prei-hazelnoot": "Krokante huid, champagne-beurre blanc",
    "mangorolletje-krabsalade-limoen-piment-espelette": "Mango, krabsalade, limoen",
-   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": "Rauw, peer, venkel-jalapeñobouillon",
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": "Hamachi, peer, venkel-jalapeñobouillon",
    "tarbot-champagne-mosterdsaus-groene-druiven-spinazie": "Champagne-mosterdsaus, groene druiven",
    "briochetoast-eendenlever-appel-gember-oude-balsamico": "Eendenlever, appel-gember, balsamico"
   },
@@ -226,7 +226,8 @@
     "type": "eigen"
    },
    "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
-    "type": "eigen"
+    "type": "inspiratie",
+    "bron": "Guido Braeken, Julemont"
    },
    "krab-tarteletje-wasabi-limoen-granny-smith-tobiko": {
     "type": "eigen"

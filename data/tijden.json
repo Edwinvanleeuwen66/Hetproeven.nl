@@ -25,10 +25,10 @@
  },
  "patatas-bravas-madrid": {
   "status": "afgeleid",
-  "tekst": "20 min voorbereiding + 20 min bereiding",
-  "totaal_min": 40,
+  "tekst": "20 min voorbereiding + 30 min bereiding",
+  "totaal_min": 50,
   "voorbereiding_min": 20,
-  "bereiding_min": 20,
+  "bereiding_min": 30,
   "rust_min": null
  },
  "empanadas-de-pollo": {
@@ -469,10 +469,10 @@
  },
  "sambal-goreng-telor": {
   "status": "afgeleid",
-  "tekst": "35 min",
-  "totaal_min": 35,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "15 min voorbereiding + 30 min bereiding",
+  "totaal_min": 45,
+  "voorbereiding_min": 15,
+  "bereiding_min": 30,
   "rust_min": null
  },
  "gado-gado-culinair": {
@@ -577,11 +577,11 @@
  },
  "chinese-bami-licht": {
   "status": "afgeleid",
-  "tekst": "30 min (inclusief 10 min uitlekken)",
-  "totaal_min": 30,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "20 min voorbereiding + 10 min uitlekken + 15 min bereiding",
+  "totaal_min": 45,
+  "voorbereiding_min": 20,
+  "bereiding_min": 15,
+  "rust_min": 10
  },
  "sesam-toast-varkensgehakt": {
   "status": "afgeleid",
@@ -1041,11 +1041,11 @@
  },
  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
   "status": "afgeleid",
-  "tekst": "45 min voorbereiding + 45 min afkoelen (bouillon)",
+  "tekst": "45 min voorbereiding + 45 min afkoelen",
   "totaal_min": 90,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 45,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 45
  },
  "de-aardappel-dulse-beurre-blanc-forel-haringkuit-azijnchip": {
   "status": "onbekend (fase 2)",
@@ -1161,10 +1161,10 @@
  },
  "passato-di-pomodoro-italiaanse-tomatensoep": {
   "status": "afgeleid",
-  "tekst": "30 min actief + 40 min roosteren + 45 min sudderen",
-  "totaal_min": 115,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "20 min voorbereiding + 100 min bereiding",
+  "totaal_min": 120,
+  "voorbereiding_min": 20,
+  "bereiding_min": 100,
   "rust_min": null
  },
  "minestrone-di-verdure-italiaanse-groentesoep": {
@@ -1249,11 +1249,11 @@
  },
  "garnalencocktail-marie-rose-avocado-grapefruit": {
   "status": "afgeleid",
-  "tekst": "25 min actief + 30 min rusten saus (totaal circa 35 min)",
+  "tekst": "25 min voorbereiding + 30 min rusten",
   "totaal_min": 55,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 25,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 30
  },
  "koude-doperwten-muntsoep-glas-room-yoghurt": {
   "status": "onbekend (fase 2)",
@@ -1717,10 +1717,10 @@
  },
  "perkedel-jagung-luxe-krokante-maiskoekjes-limoenblad-chili": {
   "status": "afgeleid",
-  "tekst": "30 min",
-  "totaal_min": 30,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "20 min voorbereiding + 15 min bereiding",
+  "totaal_min": 35,
+  "voorbereiding_min": 20,
+  "bereiding_min": 15,
   "rust_min": null
  },
  "langoustine-filodeeg-appel-gember-dragon": {
@@ -1880,8 +1880,12 @@
   "rust_min": null
  },
  "roggebrood-gerookte-zalm-appel-dille-warme-mosterdboter": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min hands-on"
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
+  "rust_min": null
  },
  "mosselen-chalaca-aji-amarillo-creme": {
   "status": "onbekend (fase 2)",
@@ -1892,8 +1896,12 @@
   "tekst": "40 min hands-on + 60–75 min oventijd"
  },
  "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min hands-on + 30 min afkoeltijd"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min koelen",
+  "totaal_min": 60,
+  "voorbereiding_min": 30,
+  "bereiding_min": null,
+  "rust_min": 30
  },
  "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": {
   "status": "onbekend (fase 2)",
@@ -1929,10 +1937,10 @@
  },
  "ultimate-english-high-tea-zes-finger-sandwiches": {
   "status": "afgeleid",
-  "tekst": "75 min voorbereiding (deels tegelijk) + 20 min samenstellen",
-  "totaal_min": 95,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "1 uur voorbereiding + 30 min bereiding",
+  "totaal_min": 90,
+  "voorbereiding_min": 60,
+  "bereiding_min": 30,
   "rust_min": null
  },
  "beste-club-sandwich-dun-strak-lekker": {

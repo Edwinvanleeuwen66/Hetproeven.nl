@@ -102,35 +102,23 @@
  "patatas-bravas-madrid": [
   {
    "slug": "croquetas-de-jamon-casa-marcial",
-   "score": 10.9,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:frituren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "kreeftkroket-vloeibare-bisquekern",
-   "score": 10.7,
+   "slug": "chistorra-paprika-aioli-kappertjes",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:emulsie-saus",
-    "tech:frituren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "pulpo-glaasje-aardappelcreme",
-   "score": 7.3,
+   "slug": "tortilla-espanola",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:emulsie-saus",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -1967,31 +1955,24 @@
  ],
  "sambal-goreng-telor": [
   {
-   "slug": "sambal-goreng-udang-peteh-amuse",
-   "score": 8.6,
+   "slug": "indonesische-eiercurry-kokos-bumbu",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "ayam-goreng-kalasan-kremes",
-   "score": 7.7,
+   "slug": "sambal-goreng-boontjes-tahoe",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tumis-buncis-kecap",
-   "score": 6.0,
+   "slug": "nasi-goreng-wadjan",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:wokken"
+    "handmatig"
    ]
   }
  ],
@@ -2546,33 +2527,24 @@
  ],
  "chinese-bami-licht": [
   {
-   "slug": "yu-xiang-rou-si-varkenshaas-sichuansaus",
-   "score": 8.2,
+   "slug": "foe-yong-hai-royale",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:wokken",
-    "tech:emulsie-saus",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "spaghetti-alla-nerano-amalfikust",
-   "score": 7.2,
+   "slug": "babi-pangang-speklapjes",
+   "score": 99.0,
    "redenen": [
-    "hoofd:pasta",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels",
-   "score": 6.4,
+   "slug": "grote-loempia-kippendij-tauge",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:pasta",
-    "tech:emulsie-saus"
+    "handmatig"
    ]
   }
  ],
@@ -4681,30 +4653,21 @@
  ],
  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": [
   {
-   "slug": "bouillabaisse-marseillaise-rouille",
-   "score": 9.6,
-   "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:pocheren",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "bourride-a-la-provencale-zeebaars-aioli-venkel",
-   "score": 9.6,
-   "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "hoofd:groente",
-    "tech:pocheren",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
    "slug": "zeebaars-tiradito-mango-leche-de-tigre-aji-amarillo",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "kobujime-zeebaars-gember-witte-soja",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel",
    "score": 99.0,
    "redenen": [
     "handmatig"
@@ -5270,36 +5233,24 @@
  ],
  "passato-di-pomodoro-italiaanse-tomatensoep": [
   {
-   "slug": "groene-fluwelen-muntsoep-oesterjus-kokkels-gebrande-munt-uliassi",
-   "score": 8.8,
-   "redenen": [
-    "keuken",
-    "hoofd:soep-bouillon",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
    "slug": "maximum-umami-tomatensoep-kombu-basilicumolie-parmigiano-farrimond",
-   "score": 8.2,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "minestrone-di-verdure-italiaanse-groentesoep",
-   "score": 7.9,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "hoofd:soep-bouillon",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "tomaat-aardbei-burrata-oude-balsamico-basilicum",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   }
  ],
@@ -5626,37 +5577,23 @@
  "garnalencocktail-marie-rose-avocado-grapefruit": [
   {
    "slug": "hollandse-garnalen-karnemelk-mierikswortel-dille",
-   "score": 9.4,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "hoofd:schaaldier",
-    "tech:emulsie-saus",
-    "tech:koud-opgemaakt",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "perfecte-eiersalade-op-toast",
-   "score": 6.1,
+   "slug": "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "tech:koud-opgemaakt",
-    "plaats"
+    "handmatig"
    ]
   },
   {
-   "slug": "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes",
-   "score": 5.8,
+   "slug": "saffraangambas-citroenmayo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   }
  ],
@@ -7965,34 +7902,24 @@
  ],
  "perkedel-jagung-luxe-krokante-maiskoekjes-limoenblad-chili": [
   {
-   "slug": "surinaams-broodje-kip-kerrie",
-   "score": 8.6,
-   "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "sate-boter-warm-platbrood-komkommerzuur-krokante-uitjes",
-   "score": 8.0,
-   "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
    "slug": "sambal-goreng-telor",
-   "score": 6.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "grote-loempia-kippendij-tauge",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "sambal-goreng-udang-peteh-amuse",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   }
  ],
@@ -8757,36 +8684,24 @@
  ],
  "roggebrood-gerookte-zalm-appel-dille-warme-mosterdboter": [
   {
-   "slug": "stokbroodje-tonijnsalade-komkommer-tomaat-ei",
-   "score": 10.0,
+   "slug": "zalm-cornets-citroencreme-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "ultieme-broodje-tartaar-franse-bistrostijl",
-   "score": 8.6,
+   "slug": "hollandse-garnalen-karnemelk-mierikswortel-dille",
+   "score": 99.0,
    "redenen": [
-    "hoofd:brood",
-    "tech:deeg-bakken",
-    "tech:rauw",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "saucijzenbroodjes-definitief",
-   "score": 9.6,
+   "slug": "mari-juli-pintxo-warmgerookte-zalm-piparra-krokante-prei",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:brood",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -8860,33 +8775,24 @@
  ],
  "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile": [
   {
-   "slug": "bladerdeeg-foie-gras-vijgen",
-   "score": 10.0,
+   "slug": "manchego-frito-membrillo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tosta-biefstuk-champignons-wijnjus",
-   "score": 8.0,
+   "slug": "pintxo-iberico-ham-peer",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:stoven"
+    "handmatig"
    ]
   },
   {
-   "slug": "tronko-de-cerdo-aardappelboomstam-pulled-pork",
-   "score": 8.6,
+   "slug": "tosta-manchego-vijgencompote",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -9127,36 +9033,24 @@
  ],
  "ultimate-english-high-tea-zes-finger-sandwiches": [
   {
-   "slug": "saucijzenbroodjes-definitief",
-   "score": 9.7,
-   "redenen": [
-    "keuken",
-    "hoofd:brood",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
    "slug": "beste-club-sandwich-dun-strak-lekker",
-   "score": 9.7,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:brood",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "roggebrood-gerookte-zalm-appel-dille-warme-mosterdboter",
-   "score": 9.0,
+   "slug": "perfecte-eiersalade-op-toast",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:brood",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "broodje-warm-vlees-frikandeau-champignons-mosterdjus",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   }
  ],
@@ -11343,34 +11237,24 @@
  ],
  "sambal-goreng-boontjes-tahoe": [
   {
-   "slug": "tumis-buncis-kecap",
-   "score": 13.1,
+   "slug": "sambal-goreng-telor",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:peulvrucht",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "lick-it-up-geroosterde-bloemkool-broccoli-drie-indiase-smeren",
-   "score": 5.4,
+   "slug": "perkedel-jagung-luxe-krokante-maiskoekjes-limoenblad-chili",
+   "score": 99.0,
    "redenen": [
-    "hoofd:groente",
-    "tech:oven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "plecing-kangkung-waterspinazie-tomatensambal",
-   "score": 6.6,
+   "slug": "sajoer-lodeh-culinair",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
