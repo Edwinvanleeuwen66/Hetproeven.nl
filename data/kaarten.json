@@ -340,9 +340,9 @@
   "regel": "Scampi-tartaar in Martini-gel"
  },
  "cokertme-kebabi-entrecote-aardappelstro-knoflookyoghurt": {
-  "kicker": "Vlees",
-  "naam": "Çökertme kebab",
-  "regel": "Entrecôte, aardappelstro en knoflookyoghurt"
+  "kicker": "Turks · Vlees",
+  "naam": "Çökertme kebabı",
+  "regel": "Entrecôte op krokante aardappelstro met knoflookyoghurt"
  },
  "coquilles-granny-smith-passievrucht-beurre-blanc": {
   "kicker": "Frans · Vis",
@@ -367,7 +367,7 @@
  "crepes-suzette-sinaasappel-grand-marnier": {
   "kicker": "Frans · Dessert",
   "naam": "Crêpes Suzette",
-  "regel": "Geflambeerd, met sinaasappel en boter"
+  "regel": "Flinterdunne crêpes in sinaasappelbotersaus met Grand Marnier"
  },
  "crepes-vonnassiennes-georges-blanc": {
   "kicker": "Frans · Hapje",
@@ -425,9 +425,9 @@
   "regel": "Aardappel in boter, dulse en kombu"
  },
  "de-rolex-pancetta-foie-gras-eidooier": {
-  "kicker": "Spaans · Hapje",
+  "kicker": "Spaans · Amuse",
   "naam": "De Rolex",
-  "regel": "Pancetta, foie gras en bubbels"
+  "regel": "Pancetta, foie gras en eidooier in één hap"
  },
  "deconstructed-lasagne-krokante-hoekjes-bottura-michelin": {
   "kicker": "Italiaans · Pasta & rijst",
@@ -490,7 +490,7 @@
   "regel": "Rund, gesmolten Gruyère en mierikswortel"
  },
  "espetada-madeirense-entrecote-laurier-knoflook": {
-  "kicker": "Vlees",
+  "kicker": "Portugees · Vlees",
   "naam": "Espetada Madeirense",
   "regel": "Entrecôte-spies met knoflook en laurier"
  },
@@ -975,9 +975,9 @@
   "regel": "Met tomaten-kaneeljam"
  },
  "krokante-garnalenlava-garnalenbisque": {
-  "kicker": "Spaans · Hapje",
+  "kicker": "Spaans · Amuse",
   "naam": "Krokante garnalenlava",
-  "regel": "Gefrituurde garnalenmousse met warme vulling"
+  "regel": "Gefrituurde garnalenmousse met zachte, warme kern"
  },
  "krokante-mini-aardappel-forelkuit-dille-nori": {
   "kicker": "Hapje",
@@ -1220,9 +1220,9 @@
   "regel": "Tomaat en gegrilde eidooierroom"
  },
  "mossel-vol-au-vent-champignon-cognac-room": {
-  "kicker": "Frans · Hapje",
-  "naam": "Mossel-vol-au-vent (koninginnenhapje)",
-  "regel": "Bladerdeegbakje, goed gedaan"
+  "kicker": "Frans · Voorgerecht",
+  "naam": "Mossel-vol-au-vent",
+  "regel": "Bladerdeegbakje met mosselen, champignons en cognac-roomsaus"
  },
  "mosselen-chalaca-aji-amarillo-creme": {
   "kicker": "Hapje",
@@ -1367,7 +1367,7 @@
  "perfecte-tompouce-hema-stijl-dikke-vanilleroom-roze-glazuur": {
   "kicker": "Nederlands · Dessert",
   "naam": "De perfecte tompouce",
-  "regel": "HEMA-stijl, met dikke vanillecrème"
+  "regel": "Krokant bladerdeeg, dikke vanilleroom en roze glazuur"
  },
  "perkedel-jagung-luxe-krokante-maiskoekjes-limoenblad-chili": {
   "kicker": "Indonesisch · Hapje",
@@ -1621,8 +1621,8 @@
  },
  "sate-babi-rica-rica-varkenshaas": {
   "kicker": "Indonesisch · Vlees",
-  "naam": "Saté babi rica-rica",
-  "regel": "Vurig gelakte varkenshaas"
+  "naam": "Saté babi rica rica",
+  "regel": "Pittige varkenshaassaté met rode bumbu en limoen"
  },
  "sate-boter-warm-platbrood-komkommerzuur-krokante-uitjes": {
   "kicker": "Indonesisch · Hapje",
@@ -1647,7 +1647,7 @@
  "saucijzenbroodjes-definitief": {
   "kicker": "Nederlands · Hapje",
   "naam": "Saucijzenbroodjes",
-  "regel": "Luchtig bladerdeeg, milde vulling"
+  "regel": "Krokant bladerdeeg met mild gekruide vulling"
  },
  "schaschlik-spiesjes-wit-spek-schaschliksaus": {
   "kicker": "Vlees",
@@ -2122,7 +2122,7 @@
  "yu-xiang-rou-si-varkenshaas-sichuansaus": {
   "kicker": "Chinees · Vlees",
   "naam": "Yu Xiang Rou Si",
-  "regel": "Zoet-zuur, zijdezacht varken"
+  "regel": "Zijdezachte varkenshaas in pittige knoflooksaus"
  },
  "yum-nuea-entrecote-mango-nam-jim": {
   "kicker": "Thais · Groente",

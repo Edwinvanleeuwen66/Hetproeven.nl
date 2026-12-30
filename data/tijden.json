@@ -428,8 +428,12 @@
   "rust_min": null
  },
  "saucijzenbroodjes-definitief": {
-  "status": "onbekend (fase 2)",
-  "tekst": "25 min voorbereiding + 10-15 min vriezer + 22-28 min bakken (in drie fasen)"
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 15 min vriezer + 25 min bakken",
+  "totaal_min": 65,
+  "voorbereiding_min": 25,
+  "bereiding_min": 25,
+  "rust_min": 15
  },
  "indische-ossenhaas-sate-paprikasaus": {
   "status": "afgeleid",
@@ -1025,11 +1029,11 @@
  },
  "crepes-suzette-sinaasappel-grand-marnier": {
   "status": "afgeleid",
-  "tekst": "45 min + 30 min rust beslag",
+  "tekst": "15 min voorbereiding + 30 min rusten + 30 min bereiding",
   "totaal_min": 75,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "voorbereiding_min": 15,
+  "bereiding_min": 30,
+  "rust_min": 30
  },
  "ultimate-fish-and-chips-vodka-batter-triple-cooked": {
   "status": "onbekend (fase 2)",
@@ -1825,11 +1829,11 @@
  },
  "perfecte-tompouce-hema-stijl-dikke-vanilleroom-roze-glazuur": {
   "status": "afgeleid",
-  "tekst": "45 min + 2 uur koelen",
-  "totaal_min": 165,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "45 min voorbereiding + 20 min bakken + 2 uur koelen",
+  "totaal_min": 185,
+  "voorbereiding_min": 45,
+  "bereiding_min": 20,
+  "rust_min": 120
  },
  "sushi-kokertje-tonijn-gember-wasabi": {
   "status": "afgeleid",
@@ -2136,8 +2140,12 @@
   "rust_min": null
  },
  "krokante-garnalenlava-garnalenbisque": {
-  "status": "onbekend (fase 2)",
-  "tekst": "1 uur voorbereiding + 3-4 uur invriezen + 10 min bereiding"
+  "status": "afgeleid",
+  "tekst": "1 uur voorbereiding + 4 uur invriezen + 25 min bereiding",
+  "totaal_min": 325,
+  "voorbereiding_min": 60,
+  "bereiding_min": 25,
+  "rust_min": 240
  },
  "visterrine-heek-pastel-salsa-rosa": {
   "status": "onbekend (fase 2)",
@@ -2256,8 +2264,12 @@
   "tekst": "1 uur voorbereiding + minimaal 4 uur (liefst een nacht) invriezen (in twee fases) + 4 min bereiding"
  },
  "de-rolex-pancetta-foie-gras-eidooier": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min voorbereiding + 20-25 min bereiding"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 30,
+  "bereiding_min": 20,
+  "rust_min": null
  },
  "tomaat-als-steak-tomatenjus-basilicumolie": {
   "status": "afgeleid",
@@ -2369,15 +2381,19 @@
  },
  "cokertme-kebabi-entrecote-aardappelstro-knoflookyoghurt": {
   "status": "afgeleid",
-  "tekst": "25 min voorbereiding + 20 min bereiding",
-  "totaal_min": 45,
-  "voorbereiding_min": 25,
-  "bereiding_min": 20,
+  "tekst": "35 min voorbereiding + 25 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": 35,
+  "bereiding_min": 25,
   "rust_min": null
  },
  "espetada-madeirense-entrecote-laurier-knoflook": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min voorbereiding + 2 uur rijzen (brood) + minimaal 4 uur (liefst een nacht) opstijven (maïspap) + 20 min bereiding"
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 2 uur rijzen + 4 uur opstijven + 25 min bereiding",
+  "totaal_min": 420,
+  "voorbereiding_min": 35,
+  "bereiding_min": 25,
+  "rust_min": 360
  },
  "steak-diane-tafeltheater-cognacsaus": {
   "status": "afgeleid",
@@ -2448,8 +2464,12 @@
   "tekst": "35 min voorbereiding + 15-20 min opstijven + 8-10 min bereiding"
  },
  "yu-xiang-rou-si-varkenshaas-sichuansaus": {
-  "status": "onbekend (fase 2)",
-  "tekst": "35 min voorbereiding + 15-20 min marineren + 6-8 min wokken"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 20 min marineren + 8 min wokken",
+  "totaal_min": 58,
+  "voorbereiding_min": 30,
+  "bereiding_min": 8,
+  "rust_min": 20
  },
  "la-zi-ji-chongqing-chili-chicken": {
   "status": "afgeleid",
@@ -2624,8 +2644,12 @@
   "rust_min": null
  },
  "sate-babi-rica-rica-varkenshaas": {
-  "status": "onbekend (fase 2)",
-  "tekst": "25 min + 2–4 uur marineren + 10–15 min bereiding"
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 3 uur marineren + 10 min bereiding",
+  "totaal_min": 215,
+  "voorbereiding_min": 25,
+  "bereiding_min": 10,
+  "rust_min": 180
  },
  "sate-babi-madu": {
   "status": "onbekend (fase 2)",
