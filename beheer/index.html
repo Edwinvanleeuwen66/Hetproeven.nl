@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Beheer – Het Proeven</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F3EDE1;color:#2B1A0D;font-family:'Lato',sans-serif;font-size:15px;line-height:1.5}
+header{background:#271A0F;color:#fff;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header .logo{font-family:'Playfair Display',serif;font-size:21px;letter-spacing:1.5px}
+header .logo small{font-family:'Lato',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#D8B48A;margin-left:12px}
+main{max-width:980px;margin:0 auto;padding:28px 24px 80px}
+h1{font-family:'Playfair Display',serif;font-weight:400;font-size:26px;margin:0 0 6px}
+.sub{color:#7A6A5A;font-size:14px;margin:0 0 22px}
+button,select,input,textarea{font-family:'Lato',sans-serif;font-size:14px}
+.knop{background:#2B1A0D;color:#fff;border:0;border-radius:20px;padding:9px 20px;cursor:pointer}
+.knop:hover{background:#B85C30}.knop:disabled{opacity:.55;cursor:default}
+.knop.licht{background:transparent;color:#2B1A0D;border:.5px solid #B7A98F;padding:7px 14px;font-size:13px}
+.knop.licht:hover{border-color:#B85C30;color:#B85C30;background:transparent}
+.knop.gevaar{background:transparent;color:#9C2F1F;border:.5px solid #D9A79E;padding:7px 14px;font-size:13px}
+.knop.gevaar:hover{background:#9C2F1F;color:#fff;border-color:#9C2F1F}
+.tekstknop{background:none;border:0;color:#fff;cursor:pointer;font-size:13px;text-decoration:underline}
+.kaart{background:#fff;border:.5px solid #D4C8B4;border-radius:12px;padding:18px 20px}
+#login{max-width:380px;margin:60px auto}
+#login label{display:block;font-size:12px;letter-spacing:.5px;color:#7A6A5A;margin:12px 0 4px}
+#login input{width:100%;border:.5px solid #D4C8B4;border-radius:8px;padding:10px 12px;font-size:16px}
+#login input:focus,textarea:focus,select:focus{outline:none;border-color:#B85C30}
+.fout{color:#9C2F1F;font-size:13px;margin-top:10px;min-height:18px}
+.tellers{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.teller{background:#fff;border:.5px solid #D4C8B4;border-radius:10px;padding:8px 14px;font-size:13px;color:#7A6A5A}
+.teller b{display:block;font-family:'Playfair Display',serif;font-weight:500;font-size:22px;color:#2B1A0D;line-height:1.1}
+.teller.let b{color:#B85C30}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:8px}
+.filters label{font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#7A6A5A;display:block;margin-bottom:3px}
+.filters select{border:.5px solid #D4C8B4;border-radius:8px;padding:8px 10px;background:#fff;color:#2B1A0D;max-width:300px}
+.uitleg{font-size:12.5px;color:#7A6A5A;margin:0 0 18px}
+.rij{background:#fff;border:.5px solid #D4C8B4;border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.rij.verwijderd{background:#F8F0EE;border-color:#E3C5BF}
+.rij.verborgen{background:#FBF7EE}
+.rij-top{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.recept a{font-family:'Playfair Display',serif;font-size:17px;color:#2B1A0D;text-decoration:none;border-bottom:.5px solid #B85C30}
+.recept a:hover{color:#B85C30}
+.sterren{color:#E8A020;font-size:16px;white-space:nowrap}
+.wie{font-size:13px;color:#7A6A5A;margin:4px 0 0}
+.wie b{color:#2B1A0D}
+.tekst{margin:8px 0 6px;white-space:pre-wrap;word-wrap:break-word}
+.tekst.weg{color:#8D7F6E;font-style:italic}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.badge{font-size:11px;padding:2px 9px;border-radius:12px;border:.5px solid #D4C8B4;color:#7A6A5A;background:#FAF6EE}
+.badge.let{background:#B85C30;border-color:#B85C30;color:#fff}
+.badge.rood{background:#F4DCD7;border-color:#E3B1A8;color:#9C2F1F}
+.badge.groen{background:#E4EDDC;border-color:#BBCFA9;color:#4D6B35}
+.antwoord{margin:10px 0 4px 12px;padding:10px 14px;border-left:2px solid #B85C30;background:rgba(184,92,48,.06);border-radius:0 8px 8px 0}
+.antwoord .kop{font-size:12px;font-weight:700;color:#B85C30;margin-bottom:3px}
+.antwoord .kop span{font-weight:400;color:#8D7F6E;margin-left:8px}
+.acties{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+textarea{width:100%;border:.5px solid #D4C8B4;border-radius:8px;padding:10px 12px;font-size:15px;min-height:90px;resize:vertical;margin-top:8px}
+.editor{margin-top:10px}
+.editor .reg{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.teltekens{font-size:12px;color:#8D7F6E;margin-left:auto}
+.leeg{text-align:center;color:#7A6A5A;padding:40px 0;font-style:italic}
+.melding{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2B1A0D;color:#fff;padding:10px 20px;border-radius:20px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.melding.aan{opacity:1}.melding.slecht{background:#9C2F1F}
+@media(max-width:640px){main{padding:20px 14px 70px}header{padding:14px 16px}.rij{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Het Proeven<small>Beheer</small></div>
+  <div id="kop-rechts" hidden><span id="wie-ingelogd" style="font-size:13px;color:#D8B48A;margin-right:12px"></span><button class="tekstknop" id="uit">Uitloggen</button></div>
+</header>
+
+<main>
+  <section id="login" class="kaart" hidden>
+    <h1>Inloggen</h1>
+    <p class="sub">Alleen voor de beheerder van Het Proeven.</p>
+    <form id="login-form" autocomplete="on">
+      <label for="email">E-mailadres</label>
+      <input id="email" type="email" autocomplete="username" required>
+      <label for="wachtwoord">Wachtwoord</label>
+      <input id="wachtwoord" type="password" autocomplete="current-password" required>
+      <div style="margin-top:16px"><button class="knop" id="login-knop" type="submit">Inloggen</button></div>
+      <div class="fout" id="login-fout" role="alert"></div>
+    </form>
+  </section>
+
+  <section id="beheer" hidden>
+    <h1>Beoordelingen en reacties</h1>
+    <p class="sub">Nieuwste bovenaan. Antwoorden verschijnen op de receptpagina onder de naam <b>Edwin | Het Proeven</b>.</p>
+    <div class="tellers" id="tellers"></div>
+    <div class="filters">
+      <div><label for="f-recept">Recept</label><select id="f-recept"></select></div>
+      <div><label for="f-sterren">Sterren</label><select id="f-sterren">
+        <option value="">Alle</option><option value="5">5 sterren</option><option value="4">4 sterren</option><option value="3">3 sterren</option><option value="2">2 sterren</option><option value="1">1 ster</option></select></div>
+      <div><label for="f-status">Toon</label><select id="f-status">
+        <option value="actief">Alle actieve beoordelingen</option>
+        <option value="onbeantwoord">Onbeantwoord (met opmerking)</option>
+        <option value="beantwoord">Beantwoord</option>
+        <option value="metopmerking">Alleen met opmerking</option>
+        <option value="alleensterren">Alleen sterren</option>
+        <option value="verborgen">Tekst verborgen</option>
+        <option value="verwijderd">Verwijderd (spam)</option>
+        <option value="alles">Alles, ook verwijderd</option></select></div>
+      <div><button class="knop licht" id="ververs" type="button">Ververs</button></div>
+    </div>
+    <p class="uitleg"><b>Tekst verbergen</b> haalt alleen de opmerking van de site; de sterren blijven meetellen. <b>Beoordeling verwijderen</b> is voor spam: de beoordeling verdwijnt van de site en telt niet meer mee. Beide zijn altijd te herstellen.</p>
+    <div id="lijst"></div>
+  </section>
+</main>
+<div class="melding" id="melding" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+var SU='https://mgbqqbrsunwgspcizynp.supabase.co';
+var SK='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYnFxYnJzdW53Z3NwY2l6eW5wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc4Mzk2NjksImV4cCI6MjA5MzQxNTY2OX0.05YYDh6m79H8VoVMyCRfd0V2NbvOUd6Nz4IXpo4o30g';
+var SESKEY='hp_beheer_sessie';
+var sess=null,DATA=[],NAMEN={},open={}; /* open: welke editor staat open per review-id */
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function ds(i){return new Date(i).toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});}
+function st(n){n=Math.round(n);return '★'.repeat(n)+'☆'.repeat(5-n);}
+function bewaar(){try{if(sess)localStorage.setItem(SESKEY,JSON.stringify(sess));else localStorage.removeItem(SESKEY);}catch(e){}}
+function laadSessie(){try{var s=JSON.parse(localStorage.getItem(SESKEY));if(s&&s.refresh_token)return s;}catch(e){}return null;}
+var mt;function melding(t,slecht){var m=$('melding');m.textContent=t;m.className='melding aan'+(slecht?' slecht':'');clearTimeout(mt);mt=setTimeout(function(){m.className='melding';},slecht?5000:2500);}
+
+/* ---------- Supabase Auth (zonder bibliotheek) ---------- */
+function tokenAanvraag(grant,body){
+  return fetch(SU+'/auth/v1/token?grant_type='+grant,{method:'POST',headers:{'apikey':SK,'Content-Type':'application/json'},body:JSON.stringify(body)})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});});
+}
+function zetSessie(j){sess={access_token:j.access_token,refresh_token:j.refresh_token,expires_at:Math.floor(Date.now()/1000)+(j.expires_in||3600),email:(j.user&&j.user.email)||(sess&&sess.email)||''};bewaar();}
+function vers(){
+  if(!sess)return Promise.reject(new Error('niet ingelogd'));
+  if(sess.expires_at-Math.floor(Date.now()/1000)>60)return Promise.resolve();
+  return tokenAanvraag('refresh_token',{refresh_token:sess.refresh_token}).then(function(x){
+    if(!x.ok){uitloggen(true);throw new Error('sessie verlopen');}
+    zetSessie(x.j);
+  });
+}
+function rpc(naam,args){
+  return vers().then(function(){
+    return fetch(SU+'/rest/v1/rpc/'+naam,{method:'POST',headers:{'apikey':SK,'Authorization':'Bearer '+sess.access_token,'Content-Type':'application/json'},body:JSON.stringify(args||{})});
+  }).then(function(r){
+    return r.text().then(function(t){var j=null;try{j=t?JSON.parse(t):null;}catch(e){}
+      if(!r.ok)throw new Error((j&&(j.message||j.hint))||('Fout '+r.status));
+      return j;});
+  });
+}
+function uitloggen(verlopen){
+  sess=null;bewaar();DATA=[];
+  $('beheer').hidden=true;$('kop-rechts').hidden=true;$('login').hidden=false;
+  if(verlopen)$('login-fout').textContent='Je sessie is verlopen. Log opnieuw in.';
+}
+$('uit').addEventListener('click',function(){uitloggen(false);});
+$('login-form').addEventListener('submit',function(e){
+  e.preventDefault();var k=$('login-knop'),f=$('login-fout');f.textContent='';k.disabled=true;
+  tokenAanvraag('password',{email:$('email').value.trim(),password:$('wachtwoord').value}).then(function(x){
+    k.disabled=false;
+    if(!x.ok){f.textContent='Inloggen mislukt. Controleer je e-mailadres en wachtwoord.';return;}
+    zetSessie(x.j);$('wachtwoord').value='';start();
+  }).catch(function(){k.disabled=false;f.textContent='Geen verbinding. Probeer het opnieuw.';});
+});
+
+/* ---------- gegevens ---------- */
+function start(){
+  $('login').hidden=true;
+  rpc('is_beheerder').then(function(ja){
+    if(ja!==true){uitloggen(false);$('login-fout').textContent='Dit account heeft geen beheerrechten.';return;}
+    $('kop-rechts').hidden=false;$('wie-ingelogd').textContent=sess.email||'';$('beheer').hidden=false;
+    return laadNamen().then(laad);
+  }).catch(function(err){uitloggen(false);$('login-fout').textContent='Er ging iets mis: '+err.message;});
+}
+function laadNamen(){
+  if(Object.keys(NAMEN).length)return Promise.resolve();
+  return fetch('/data/recipes.json').then(function(r){return r.json();}).then(function(j){
+    (j.recipes||[]).forEach(function(r){NAMEN[r.slug]=r.title;});
+  }).catch(function(){});
+}
+function laad(){
+  return rpc('beheer_overzicht').then(function(rows){DATA=(rows||[]).slice().sort(function(a,b){return a.aangemaakt_op<b.aangemaakt_op?1:-1;});vulReceptFilter();render();})
+    .catch(function(err){melding('Laden mislukt: '+err.message,true);});
+}
+function naam(slug){return NAMEN[slug]||slug;}
+function vulReceptFilter(){
+  var sel=$('f-recept'),huidig=sel.value,s={};
+  DATA.forEach(function(r){s[r.slug]=1;});
+  var l=Object.keys(s).sort(function(a,b){return naam(a).localeCompare(naam(b),'nl');});
+  sel.innerHTML='<option value="">Alle recepten</option>'+l.map(function(x){return '<option value="'+esc(x)+'">'+esc(naam(x))+'</option>';}).join('');
+  sel.value=s[huidig]?huidig:'';
+}
+
+/* ---------- weergave ---------- */
+function onbeantwoord(r){return !!r.opmerking&&!r.antwoord_tekst&&!r.tekst_verborgen&&!r.verwijderd_op;}
+function filter(){
+  var rec=$('f-recept').value,ster=$('f-sterren').value,stat=$('f-status').value;
+  return DATA.filter(function(r){
+    if(rec&&r.slug!==rec)return false;
+    if(ster&&String(r.rating)!==ster)return false;
+    switch(stat){
+      case 'actief':return !r.verwijderd_op;
+      case 'onbeantwoord':return onbeantwoord(r);
+      case 'beantwoord':return !r.verwijderd_op&&!!r.antwoord_tekst;
+      case 'metopmerking':return !r.verwijderd_op&&!!r.opmerking;
+      case 'alleensterren':return !r.verwijderd_op&&!r.opmerking;
+      case 'verborgen':return !r.verwijderd_op&&r.tekst_verborgen;
+      case 'verwijderd':return !!r.verwijderd_op;
+      default:return true;
+    }
+  });
+}
+function tellers(){
+  var actief=DATA.filter(function(r){return !r.verwijderd_op;});
+  var items=[['Beoordelingen',actief.length,false],['Met opmerking',actief.filter(function(r){return r.opmerking;}).length,false],
+    ['Onbeantwoord',DATA.filter(onbeantwoord).length,true],['Tekst verborgen',actief.filter(function(r){return r.tekst_verborgen;}).length,false],
+    ['Verwijderd (spam)',DATA.length-actief.length,false]];
+  $('tellers').innerHTML=items.map(function(i){return '<div class="teller'+(i[2]&&i[1]>0?' let':'')+'"><b>'+i[1]+'</b>'+i[0]+'</div>';}).join('');
+}
+function rijHtml(r){
+  var b=[];
+  if(r.verwijderd_op)b.push('<span class="badge rood">Verwijderd als spam · telt niet mee</span>');
+  else if(r.bezoekersstem)b.push('<span class="badge groen">Telt mee in gemiddelde</span>');
+  else b.push('<span class="badge">Bestaande beoordeling · telt niet mee in gemiddelde</span>');
+  if(r.tekst_verborgen)b.push('<span class="badge rood">Tekst verborgen voor bezoekers</span>');
+  if(onbeantwoord(r))b.push('<span class="badge let">Nog niet beantwoord</span>');
+  if(!r.opmerking)b.push('<span class="badge">Alleen sterren</span>');
+  var tekst=r.opmerking?'<div class="tekst'+(r.tekst_verborgen?' weg':'')+'">'+esc(r.opmerking)+'</div>':'';
+  var antw='';
+  if(r.antwoord_tekst)antw='<div class="antwoord"><div class="kop">Edwin | Het Proeven<span>'+ds(r.antwoord_op)+(r.antwoord_bijgewerkt&&r.antwoord_bijgewerkt!==r.antwoord_op?' · bewerkt':'')+'</span></div><div class="tekst" style="margin:0">'+esc(r.antwoord_tekst)+'</div></div>';
+  var a=[];
+  if(!r.verwijderd_op&&r.opmerking&&!r.tekst_verborgen)a.push('<button class="knop licht" data-a="antw" data-id="'+r.id+'">'+(r.antwoord_tekst?'Antwoord bewerken':'Antwoorden')+'</button>');
+  if(r.antwoord_tekst&&!r.verwijderd_op)a.push('<button class="knop gevaar" data-a="antw-del" data-id="'+r.id+'">Antwoord verwijderen</button>');
+  if(!r.verwijderd_op&&r.opmerking)a.push('<button class="knop licht" data-a="verberg" data-id="'+r.id+'" data-v="'+(r.tekst_verborgen?'0':'1')+'">'+(r.tekst_verborgen?'Tekst weer tonen':'Tekst verbergen')+'</button>');
+  a.push(r.verwijderd_op?'<button class="knop licht" data-a="herstel" data-id="'+r.id+'">Beoordeling herstellen</button>':'<button class="knop gevaar" data-a="verwijder" data-id="'+r.id+'">Beoordeling verwijderen (spam)</button>');
+  var ed='';
+  if(open[r.id]){ed='<div class="editor"><textarea id="ed-'+r.id+'" maxlength="1000" placeholder="Je antwoord, zichtbaar onder de naam Edwin | Het Proeven">'+esc(r.antwoord_tekst||'')+'</textarea><div class="reg"><button class="knop" data-a="antw-save" data-id="'+r.id+'">Opslaan</button><button class="knop licht" data-a="antw-annuleer" data-id="'+r.id+'">Annuleren</button><span class="teltekens" id="tt-'+r.id+'"></span></div></div>';}
+  return '<div class="rij'+(r.verwijderd_op?' verwijderd':(r.tekst_verborgen?' verborgen':''))+'" id="r-'+r.id+'">'+
+    '<div class="rij-top"><div class="recept"><a href="/recepten/'+encodeURIComponent(r.slug)+'/#beoordelingen" target="_blank" rel="noopener">'+esc(naam(r.slug))+'</a></div><div class="sterren" aria-label="'+r.rating+' sterren">'+st(r.rating)+'</div></div>'+
+    '<p class="wie"><b>'+esc(r.naam||'Anoniem')+'</b> · '+ds(r.aangemaakt_op)+'</p>'+tekst+'<div class="badges">'+b.join('')+'</div>'+antw+ed+'<div class="acties">'+a.join('')+'</div></div>';
+}
+function render(){
+  tellers();
+  var l=filter();
+  $('lijst').innerHTML=l.length?l.map(rijHtml).join(''):'<div class="leeg">Geen beoordelingen voor deze selectie.</div>';
+  l.forEach(function(r){if(open[r.id]){var t=$('ed-'+r.id);if(t)teller(t,r.id);}});
+}
+function teller(t,id){var x=$('tt-'+id);if(x)x.textContent=t.value.length+' / 1000';}
+['f-recept','f-sterren','f-status'].forEach(function(i){$(i).addEventListener('change',render);});
+$('ververs').addEventListener('click',function(){laad().then(function(){melding('Bijgewerkt');});});
+$('lijst').addEventListener('input',function(e){var t=e.target;if(t.tagName==='TEXTAREA'&&t.id.indexOf('ed-')===0)teller(t,t.id.slice(3));});
+
+function vind(id){for(var i=0;i<DATA.length;i++)if(DATA[i].id===id)return DATA[i];return null;}
+function actie(fn,ok){return fn().then(function(){melding(ok);return laad();}).catch(function(err){melding('Mislukt: '+err.message,true);});}
+$('lijst').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-a]');if(!b)return;
+  var id=b.getAttribute('data-id'),a=b.getAttribute('data-a'),r=vind(id);if(!r)return;
+  if(a==='antw'){open[id]=true;render();var t=$('ed-'+id);if(t){t.focus();t.setSelectionRange(t.value.length,t.value.length);}}
+  else if(a==='antw-annuleer'){delete open[id];render();}
+  else if(a==='antw-save'){
+    var t=$('ed-'+id),v=(t.value||'').trim();
+    if(!v){melding('Schrijf eerst een antwoord.',true);return;}
+    b.disabled=true;
+    actie(function(){return rpc('beheer_antwoord_opslaan',{p_review_id:id,p_tekst:v});},'Antwoord opgeslagen').then(function(){delete open[id];render();});
+  }
+  else if(a==='antw-del'){if(!confirm('Je antwoord verwijderen? De beoordeling zelf blijft staan.'))return;actie(function(){return rpc('beheer_antwoord_verwijderen',{p_review_id:id});},'Antwoord verwijderd');}
+  else if(a==='verberg'){
+    var verberg=b.getAttribute('data-v')==='1';
+    if(verberg&&!confirm('Alleen de opmerking verbergen? De sterren blijven meetellen en de beoordeling blijft zichtbaar als "Anoniem".'))return;
+    actie(function(){return rpc('beheer_tekst_verbergen',{p_review_id:id,p_verborgen:verberg});},verberg?'Tekst verborgen':'Tekst weer zichtbaar');
+  }
+  else if(a==='verwijder'){if(!confirm('Deze hele beoordeling verwijderen als spam? Ze verdwijnt van de site en telt niet meer mee in het gemiddelde. Je kunt haar later herstellen.'))return;actie(function(){return rpc('beheer_review_verwijderen',{p_review_id:id,p_verwijderd:true});},'Beoordeling verwijderd');}
+  else if(a==='herstel'){actie(function(){return rpc('beheer_review_verwijderen',{p_review_id:id,p_verwijderd:false});},'Beoordeling hersteld');}
+});
+
+/* ---------- start ---------- */
+sess=laadSessie();
+if(sess){start();}else{$('login').hidden=false;}
+})();
+</script>
+</body>
+</html>

@@ -125,14 +125,24 @@
     }catch(e){}
   }
 
-  /* ---------- lijst van beoordelingen ---------- */
+  /* ---------- lijst van beoordelingen ----------
+     Nieuwe route: view reviews_openbaar (zonder verborgen tekst en zonder verwijderde spam, mét antwoord van Edwin).
+     Bestaat die view nog niet, dan de oude lijst, zodat de site nooit stukgaat. */
+  function haalLijst(openbaar){
+    var url=openbaar?SU+'/rest/v1/reviews_openbaar?slug=eq.'+encodeURIComponent(SL)+'&select=rating,naam,opmerking,aangemaakt_op,antwoord_tekst,antwoord_op&order=aangemaakt_op.desc'
+                    :SU+'/rest/v1/reviews?slug=eq.'+encodeURIComponent(SL)+'&select=rating,naam,opmerking,aangemaakt_op&order=aangemaakt_op.desc';
+    return fetch(url,{headers:H}).then(function(r){if(!r.ok)return null;return r.json();});
+  }
+  function antwoordHtml(r){
+    if(!r.antwoord_tekst)return '';
+    return '<div class="review-antwoord"><div class="review-antwoord-top"><span class="review-antwoord-naam">Edwin | Het Proeven</span><span class="review-datum">'+ds(r.antwoord_op||r.aangemaakt_op)+'</span></div><div class="review-antwoord-tekst">'+esc(r.antwoord_tekst).replace(/\n/g,'<br>')+'</div></div>';
+  }
   function laadLijst(){
     var box=$('reviews-lijst');if(!box)return Promise.resolve();
-    return fetch(SU+'/rest/v1/reviews?slug=eq.'+encodeURIComponent(SL)+'&select=rating,naam,opmerking,aangemaakt_op&order=aangemaakt_op.desc',{headers:H}).then(function(r){
-      if(!r.ok)return null;return r.json();}).then(function(rv){
+    return haalLijst(true).then(function(rv){return rv||haalLijst(false);}).catch(function(){return haalLijst(false);}).then(function(rv){
       if(!rv)return;
       box.innerHTML=rv.length===0?'<p style="font-size:14px;color:#aaa;font-style:italic">Nog geen beoordelingen. Wees de eerste!</p>':
-        rv.map(function(r){return '<div class="review-item"><div class="review-item-top"><span class="review-naam">'+esc(r.naam||'Anoniem')+'</span><span class="review-sterren">'+st(r.rating)+'</span></div>'+(r.opmerking?'<div class="review-opmerking">'+esc(r.opmerking)+'</div>':'')+'<div class="review-datum">'+ds(r.aangemaakt_op)+'</div></div>';}).join('');
+        rv.map(function(r){return '<div class="review-item"><div class="review-item-top"><span class="review-naam">'+esc(r.naam||'Anoniem')+'</span><span class="review-sterren">'+st(r.rating)+'</span></div>'+(r.opmerking?'<div class="review-opmerking">'+esc(r.opmerking)+'</div>':'')+'<div class="review-datum">'+ds(r.aangemaakt_op)+'</div>'+antwoordHtml(r)+'</div>';}).join('');
     }).catch(function(){});
   }
 

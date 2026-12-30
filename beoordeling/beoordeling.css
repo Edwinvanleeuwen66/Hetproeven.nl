@@ -38,5 +38,10 @@
 .review-sterren{color:#E8A020;font-size:15px}
 .review-opmerking{font-size:14px;color:#7A6A5A;line-height:1.7;margin-bottom:4px}
 .review-datum{font-size:11px;color:#aaa}
+/* antwoord van Edwin onder een beoordeling */
+.review-antwoord{margin:12px 0 2px 14px;padding:10px 14px;border-left:2px solid #B85C30;background:rgba(184,92,48,.06);border-radius:0 8px 8px 0}
+.review-antwoord-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:4px}
+.review-antwoord-naam{font-size:12px;font-weight:600;color:#B85C30;letter-spacing:.3px}
+.review-antwoord-tekst{font-size:14px;color:#4A3728;line-height:1.7}
 @media(max-width:640px){.hp-ster-hero{padding:10px 20px 0}.reviews-section{padding:0 20px}.hp-ster svg{width:34px;height:34px}.hp-ster{padding:5px 4px}}
 @media(prefers-reduced-motion:reduce){.hp-ster svg{transition:none}.hp-ster:hover svg{transform:none}}
