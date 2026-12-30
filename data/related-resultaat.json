@@ -718,41 +718,24 @@
  ],
  "pintxo-iberico-ham-peer": [
   {
-   "slug": "pintxo-iberico-ham-meloen",
-   "score": 10.2,
+   "slug": "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "hoofd:varken",
-    "tech:koud-opgemaakt",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   },
   {
    "slug": "pintxo-puerro-ham",
-   "score": 9.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:koud-opgemaakt",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "gamba-appel-meloensalsa-kokos-kerriecreme-serrano",
-   "score": 9.8,
+   "slug": "pintxo-iberico-ham-meloen",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "hoofd:varken",
-    "tech:grillen",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   }
  ],
@@ -1030,65 +1013,46 @@
  "banderilla-madrid": [
   {
    "slug": "la-bomba-barceloneta",
-   "score": 5.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "watermeloen-feta-shot",
-   "score": 6.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "bilbainito-garnaal-ei",
-   "score": 6.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
  "bladerdeeg-foie-gras-vijgen": [
   {
-   "slug": "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel",
-   "score": 11.5,
+   "slug": "briochetoast-eendenlever-appel-gember-oude-balsamico",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "hoofd:room-zoet",
-    "tech:stoven",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile",
-   "score": 10.0,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "banderilla-madrid",
-   "score": 6.6,
+   "slug": "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   }
  ],
@@ -3351,32 +3315,24 @@
  ],
  "sashimi-coquille-shiso-olie-dashi-gelei": [
   {
-   "slug": "kobujime-zeebaars-gember-witte-soja",
-   "score": 9.9,
+   "slug": "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:rauw",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "lauwwarme-oester-schorseneer-kaviaar",
-   "score": 8.2,
+   "slug": "kobujime-zeebaars-gember-witte-soja",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schelpdier",
-    "hoofd:vis"
+    "handmatig"
    ]
   },
   {
    "slug": "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel",
-   "score": 7.1,
+   "score": 99.0,
    "redenen": [
-    "hoofd:schelpdier",
-    "tech:rauw",
-    "categorie"
+    "handmatig"
    ]
   }
  ],
@@ -5478,34 +5434,23 @@
  "soupe-a-loignon-gratinee-perfecte-uiensoep": [
   {
    "slug": "romige-witlofsoep-gekaramelliseerde-strips-ham",
-   "score": 10.3,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:soep-bouillon",
-    "tech:oven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn",
-   "score": 8.3,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:soep-bouillon",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "moules-thermidor-gegratineerde-mosselen-parijse-haute-cuisine",
-   "score": 7.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "tech:oven",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -5666,37 +5611,24 @@
  ],
  "twee-smeersels-stokbrood-kruidenboter-paprika-feta": [
   {
-   "slug": "transparante-pesto-ravioli-parmigiano-saus-disfrutar",
-   "score": 10.1,
+   "slug": "michelin-tafelbrood-restaurantboter",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "tech:emulsie-saus",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "pizzicotto-aperto-burrata-vijg-prosciutto-arrosto",
-   "score": 9.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "uovo-in-camicia-fonduta-piemontese",
-   "score": 8.9,
+   "slug": "krokante-brie-stokbrood-tomaten-kaneeljam",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -9377,34 +9309,24 @@
  ],
  "filipijnse-pork-adobo-nationaal-gerecht-filipijnen": [
   {
+   "slug": "beef-salpicao-filipijnse-knoflooksteak-botersaus",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "babi-kecap",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
    "slug": "spareribs-oven-umami-lak",
-   "score": 8.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:oven",
-    "categorie"
-   ]
-  },
-  {
-   "slug": "indonesische-eiercurry-kokos-bumbu",
-   "score": 5.7,
-   "redenen": [
-    "hoofd:ei",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "koe-loe-joek-varkenshaas",
-   "score": 7.9,
-   "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -10771,38 +10693,23 @@
  "kreeftkroket-vloeibare-bisquekern": [
   {
    "slug": "krokante-garnalenlava-garnalenbisque",
-   "score": 12.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schaaldier",
-    "tech:frituren",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   },
   {
-   "slug": "patatas-bravas-madrid",
-   "score": 10.7,
+   "slug": "croquetas-de-jamon-casa-marcial",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:frituren",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "mini-krab-tartelet-schaaldiercreme-crispy-nori",
-   "score": 11.4,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schaaldier",
-    "tech:frituren",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -11600,35 +11507,24 @@
  ],
  "uova-in-purgatorio-napolitaanse-eieren-tomatensaus": [
   {
+   "slug": "uovo-in-camicia-fonduta-piemontese",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "cilbir-turkse-eieren-knoflookyoghurt-peperboter",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
    "slug": "tomaat-aardbei-burrata-oude-balsamico-basilicum",
-   "score": 7.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "prei-hazelnoot-vinaigrette-zachtgekookt-ei",
-   "score": 5.8,
-   "redenen": [
-    "hoofd:groente",
-    "hoofd:ei",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "avocado-tomatensalade-gepicklede-sjalot-sherry-dragon",
-   "score": 5.8,
-   "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie"
+    "handmatig"
    ]
   }
  ],
@@ -13677,37 +13573,24 @@
  ],
  "zalm-cornets-citroencreme-kaviaar": [
   {
-   "slug": "oesters-parels-tapioca-sabayon-kaviaar",
-   "score": 8.7,
+   "slug": "roggebrood-gerookte-zalm-appel-dille-warme-mosterdboter",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   },
   {
    "slug": "perfect-ei-rosti-comte-creme-kaviaar",
-   "score": 8.7,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "zeetong-witlof-sinaasappel-beurre-blanc",
-   "score": 7.2,
+   "slug": "oesters-parels-tapioca-sabayon-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "hoofd:fruit",
-    "tech:emulsie-saus",
-    "plaats"
+    "handmatig"
    ]
   }
  ],

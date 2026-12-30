@@ -257,11 +257,11 @@
  },
  "bladerdeeg-foie-gras-vijgen": {
   "status": "afgeleid",
-  "tekst": "30 min",
-  "totaal_min": 30,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
+  "tekst": "15 min voorbereiding + 20 min bakken + 15 min afkoelen",
+  "totaal_min": 50,
+  "voorbereiding_min": 15,
+  "bereiding_min": 20,
+  "rust_min": 15
  },
  "tosta-gegrilde-groenten-koriander": {
   "status": "afgeleid",
@@ -769,11 +769,11 @@
  },
  "sashimi-coquille-shiso-olie-dashi-gelei": {
   "status": "afgeleid",
-  "tekst": "30 min + 2 uur gelei",
+  "tekst": "30 min voorbereiding + 2 uur koelen",
   "totaal_min": 150,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 30,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 120
  },
  "daikonrol-rundertartaar-yuzu": {
   "status": "afgeleid",
@@ -1225,8 +1225,8 @@
  },
  "soupe-a-loignon-gratinee-perfecte-uiensoep": {
   "status": "afgeleid",
-  "tekst": "30 min actief + 40 min karamelliseren + 25 min sudderen + 8 min gratineren",
-  "totaal_min": 103,
+  "tekst": "20 min voorbereiding + 50 min karamelliseren + 30 min sudderen + 10 min gratineren",
+  "totaal_min": 110,
   "voorbereiding_min": null,
   "bereiding_min": null,
   "rust_min": null
@@ -1269,11 +1269,11 @@
  },
  "twee-smeersels-stokbrood-kruidenboter-paprika-feta": {
   "status": "afgeleid",
-  "tekst": "20 min + 2 uur kamertemperatuur boter",
+  "tekst": "20 min voorbereiding + 2 uur temperen",
   "totaal_min": 140,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 20,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 120
  },
  "pizza-napoletana-margherita-perfect-deeg": {
   "status": "onbekend (fase 2)",
@@ -1997,8 +1997,8 @@
  },
  "filipijnse-pork-adobo-nationaal-gerecht-filipijnen": {
   "status": "afgeleid",
-  "tekst": "10 min voorbereiding + 90 min bereiding (grotendeels wachten)",
-  "totaal_min": 100,
+  "tekst": "10 min voorbereiding + 90 min stoven + 15 min inkoken + 10 min afbakken",
+  "totaal_min": 125,
   "voorbereiding_min": null,
   "bereiding_min": null,
   "rust_min": null
@@ -2268,8 +2268,12 @@
   "rust_min": null
  },
  "kreeftkroket-vloeibare-bisquekern": {
-  "status": "onbekend (fase 2)",
-  "tekst": "1 uur voorbereiding + minimaal 4 uur (liefst een nacht) invriezen (in twee fases) + 4 min bereiding"
+  "status": "afgeleid",
+  "tekst": "1 uur voorbereiding + 6 uur koelen en invriezen + 4 min frituren",
+  "totaal_min": 424,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
  },
  "de-rolex-pancetta-foie-gras-eidooier": {
   "status": "afgeleid",
@@ -2797,7 +2801,7 @@
  },
  "zalm-cornets-citroencreme-kaviaar": {
   "status": "afgeleid",
-  "tekst": "Circa 30 min",
+  "tekst": "30 min",
   "totaal_min": 30,
   "voorbereiding_min": null,
   "bereiding_min": null,
