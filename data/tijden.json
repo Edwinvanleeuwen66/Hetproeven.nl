@@ -435,14 +435,6 @@
   "bereiding_min": 25,
   "rust_min": 15
  },
- "indische-ossenhaas-sate-paprikasaus": {
-  "status": "afgeleid",
-  "tekst": "50 min + 1 uur marineren",
-  "totaal_min": 110,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
-  "rust_min": null
- },
  "kip-fajita-gemarineerd": {
   "status": "afgeleid",
   "tekst": "30 min + 30 min marineren",
@@ -492,8 +484,12 @@
   "tekst": "15 min voorbereiding + 20-25 min bereiding"
  },
  "daging-smoor-javaans": {
-  "status": "onbekend (fase 2)",
-  "tekst": "2½–3½ uur"
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 150 min stoven + 10 min inkoken",
+  "totaal_min": 180,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
  },
  "pepesan-ikan-tong": {
   "status": "afgeleid",
@@ -1509,10 +1505,10 @@
  },
  "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn": {
   "status": "afgeleid",
-  "tekst": "55 min",
+  "tekst": "15 min voorbereiding + 40 min bereiding",
   "totaal_min": 55,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "voorbereiding_min": 15,
+  "bereiding_min": 40,
   "rust_min": null
  },
  "daikon-helder-zeewater-water-hoofdingredient-myojaku": {
@@ -1593,11 +1589,11 @@
  },
  "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast": {
   "status": "afgeleid",
-  "tekst": "40 min",
+  "tekst": "25 min voorbereiding + 15 min uitlekken",
   "totaal_min": 40,
-  "voorbereiding_min": null,
+  "voorbereiding_min": 25,
   "bereiding_min": null,
-  "rust_min": null
+  "rust_min": 15
  },
  "gambas-bbq-tomaten-sherryboter-dragon": {
   "status": "afgeleid",
@@ -1904,8 +1900,12 @@
   "rust_min": 30
  },
  "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": {
-  "status": "onbekend (fase 2)",
-  "tekst": "50 min hands-on"
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 25 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 25,
+  "bereiding_min": 25,
+  "rust_min": null
  },
  "navajas-plancha-warme-escabeche-peterselie-olie-marcona-amandelkruim": {
   "status": "onbekend (fase 2)",
@@ -1920,8 +1920,12 @@
   "tekst": "50 min hands-on"
  },
  "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel": {
-  "status": "onbekend (fase 2)",
-  "tekst": "60 min hands-on + 25 min stooftijd"
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 30 min koelen + 20 min bakken + 25 min vulling",
+  "totaal_min": 95,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
  },
  "stokbroodje-tonijnsalade-komkommer-tomaat-ei": {
   "status": "onbekend (fase 2)",
@@ -2008,8 +2012,12 @@
   "tekst": "1 uur sauzen (dag vooraf) + 15 min vlees + 1½–2 uur garing (Route B)"
  },
  "windbeutel-vanilleslagroom-mandarijn": {
-  "status": "onbekend (fase 2)",
-  "tekst": "25 min voorbereiding + 30–35 min bakken + 30 min afkoelen"
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 35 min bakken + 10 min nadrogen + 30 min afkoelen",
+  "totaal_min": 100,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
  },
  "konigsberg-klopse-kalfsgehaktballetjes-saffraan-kappertjessaus": {
   "status": "afgeleid",
@@ -2244,8 +2252,12 @@
   "tekst": "30 min voorbereiding + 2,5 uur bereiding + 10 min bakken"
  },
  "ultieme-franse-madeleine-boterzacht": {
-  "status": "onbekend (fase 2)",
-  "tekst": "30 min voorbereiding + minimaal 12 uur (liefst 16 uur) rusten + 10-12 min bereiding per baksel"
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 16 uur rusten + 12 min bakken per baksel",
+  "totaal_min": 1002,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
  },
  "schaschlik-spiesjes-wit-spek-schaschliksaus": {
   "status": "onbekend (fase 2)",
@@ -2472,8 +2484,12 @@
   "rust_min": null
  },
  "cachopo-crujiente-kalfsschnitzel-jamon-serrano-queso": {
-  "status": "onbekend (fase 2)",
-  "tekst": "35 min voorbereiding + 15-20 min opstijven + 8-10 min bereiding"
+  "status": "afgeleid",
+  "tekst": "35 min voorbereiding + 20 min koelen + 10 min bakken",
+  "totaal_min": 65,
+  "voorbereiding_min": 35,
+  "bereiding_min": 10,
+  "rust_min": 20
  },
  "yu-xiang-rou-si-varkenshaas-sichuansaus": {
   "status": "afgeleid",
@@ -2612,8 +2628,12 @@
   "tekst": "45 min voorbereiding (waarvan 30–45 min marineren) + 15 min bereiding"
  },
  "sate-maranggi-ossenhaas-lombok-kecapsaus": {
-  "status": "onbekend (fase 2)",
-  "tekst": "25 min voorbereiding + 3–6 uur marineren + 15 min bereiding"
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 3 uur marineren + 15 min bereiding",
+  "totaal_min": 220,
+  "voorbereiding_min": 25,
+  "bereiding_min": 15,
+  "rust_min": 180
  },
  "gamba-appel-meloensalsa-kokos-kerriecreme-serrano": {
   "status": "afgeleid",
@@ -2649,10 +2669,10 @@
  },
  "bumbu-kacang-madura-indonesische-satesaus": {
   "status": "afgeleid",
-  "tekst": "60 min",
+  "tekst": "15 min voorbereiding + 45 min bereiding",
   "totaal_min": 60,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "voorbereiding_min": 15,
+  "bereiding_min": 45,
   "rust_min": null
  },
  "sate-babi-rica-rica-varkenshaas": {

@@ -1782,45 +1782,6 @@
    ]
   }
  ],
- "indische-ossenhaas-sate-paprikasaus": [
-  {
-   "slug": "sate-ossenhaas-kambing",
-   "score": 11.4,
-   "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "hoofd:varken",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "iga-bakar-kecap-indonesische-runderribben",
-   "score": 11.0,
-   "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:grillen",
-    "categorie",
-    "eetmoment",
-    "plaats"
-   ]
-  },
-  {
-   "slug": "sate-babi-madu",
-   "score": 10.2,
-   "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment",
-    "plaats"
-   ]
-  }
- ],
  "kip-fajita-gemarineerd": [
   {
    "slug": "chinese-kippenvleugeltjes-vijfkruiden-honingglazuur",
@@ -1975,7 +1936,7 @@
  ],
  "sate-ossenhaas-kambing": [
   {
-   "slug": "indische-ossenhaas-sate-paprikasaus",
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "score": 11.4,
    "redenen": [
     "keuken",
@@ -2046,35 +2007,23 @@
  "daging-smoor-javaans": [
   {
    "slug": "rendang-sapi-slowoven",
-   "score": 11.7,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "empal-gepuk-draadjesrund-krokante-rand",
-   "score": 11.7,
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "surinaams-broodje-stoofvlees",
-   "score": 10.8,
+   "slug": "beste-patatje-stoofvlees-brabant-limburg-vlaanderen-holland",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -5129,7 +5078,7 @@
    ]
   },
   {
-   "slug": "indische-ossenhaas-sate-paprikasaus",
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "score": 8.2,
    "redenen": [
     "hoofd:rund",
@@ -5856,13 +5805,6 @@
     "hoofd:vis",
     "tech:rauw",
     "categorie"
-   ]
-  },
-  {
-   "slug": "krokant-rijstblokje-spicy-tonijncreme",
-   "score": 99.0,
-   "redenen": [
-    "handmatig"
    ]
   }
  ],
@@ -6794,34 +6736,24 @@
  ],
  "paddenstoel-veloute-madeira-dragon-peterselieolie-kervel-atelier-crenn": [
   {
-   "slug": "tarbot-juste-braise-truffel-rattes-geklaarde-boter-bieslook-le-cinq",
-   "score": 9.4,
+   "slug": "bloemkoolsoep-geschroeide-coquille-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:paddenstoel",
-    "tech:grillen",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "soupe-a-loignon-gratinee-perfecte-uiensoep",
-   "score": 8.3,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:soep-bouillon",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "suan-la-tang-pekinese-hot-sour-soup",
-   "score": 7.7,
+   "slug": "aardappelcreme-paddenstoel-zacht-ei-krokante-aardappel-balsamico",
+   "score": 99.0,
    "redenen": [
-    "hoofd:paddenstoel",
-    "hoofd:soep-bouillon",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -7216,32 +7148,24 @@
  ],
  "tomaat-steak-tartare-gerookte-eidooiercreme-kappertjesblad-toast": [
   {
-   "slug": "witte-asperges-hollandaise-legere-sinaasappelsaus",
-   "score": 7.1,
+   "slug": "tomaat-als-steak-tomatenjus-basilicumolie",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "michelin-tafelbrood-restaurantboter",
-   "score": 5.5,
+   "slug": "avocado-mango-tartaartje",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:brood"
+    "handmatig"
    ]
   },
   {
-   "slug": "gegrild-eekhoorntjesbrood-cafe-de-paris-geconfijte-eidooier",
-   "score": 5.7,
+   "slug": "tomaat-sashimi-vanille-rijstazijn",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:brood",
-    "tech:emulsie-saus",
-    "categorie"
+    "handmatig"
    ]
   }
  ],
@@ -7876,13 +7800,6 @@
     "hoofd:fruit",
     "categorie",
     "eetmoment"
-   ]
-  },
-  {
-   "slug": "langoustine-filodeeg-appel-dragon",
-   "score": 99.0,
-   "redenen": [
-    "handmatig"
    ]
   }
  ],
@@ -8730,34 +8647,24 @@
  ],
  "dorade-huid-txakoli-manzanilla-beurre-blanc-zeewiercrisp": [
   {
-   "slug": "bacalao-pil-pil-kabeljauw-baskische-emulsiesaus-arzak",
-   "score": 8.6,
+   "slug": "zeebaars-champagne-beurre-blanc-prei-hazelnoot",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "boquerones-aardappelchip",
-   "score": 7.7,
+   "slug": "tarbot-champagne-mosterdsaus-groene-druiven-spinazie",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tosta-ansjovis-boter-ei",
-   "score": 8.5,
+   "slug": "gegrilde-sojazeebaars-wakame-crispy-nori-citrussaus",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -8862,37 +8769,24 @@
  ],
  "mini-tartelette-amontillado-kipstoof-kersen-sherrylak-granaatappel": [
   {
+   "slug": "mini-krab-tartelet-schaaldiercreme-crispy-nori",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "krab-tarteletje-wasabi-limoen-granny-smith-tobiko",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
    "slug": "bladerdeeg-foie-gras-vijgen",
-   "score": 11.5,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "hoofd:room-zoet",
-    "tech:deeg-bakken",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander",
-   "score": 7.8,
-   "redenen": [
-    "keuken",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile",
-   "score": 8.8,
-   "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -9366,36 +9260,24 @@
  ],
  "windbeutel-vanilleslagroom-mandarijn": [
   {
-   "slug": "perfecte-tompouce-hema-stijl-dikke-vanilleroom-roze-glazuur",
-   "score": 9.1,
+   "slug": "ultieme-franse-madeleine-boterzacht",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:room-zoet",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "crepes-suzette-sinaasappel-grand-marnier",
-   "score": 7.5,
+   "score": 99.0,
    "redenen": [
-    "hoofd:room-zoet",
-    "tech:emulsie-saus",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "banketbakkersroom-custardpoeder-vanille",
-   "score": 8.8,
+   "slug": "citroentartelette-glas-lemon-curd-zanddeegcrumble-creme-fraiche-basilicum",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:room-zoet",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -10454,7 +10336,7 @@
  ],
  "iga-bakar-kecap-indonesische-runderribben": [
   {
-   "slug": "indische-ossenhaas-sate-paprikasaus",
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "score": 11.0,
    "redenen": [
     "keuken",
@@ -10526,32 +10408,24 @@
  ],
  "ultieme-franse-madeleine-boterzacht": [
   {
-   "slug": "mille-feuille-aardbei-zwarte-zomertruffel-citroencreme",
-   "score": 7.9,
+   "slug": "windbeutel-vanilleslagroom-mandarijn",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:oven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "michelin-tafelbrood-restaurantboter",
-   "score": 7.1,
+   "slug": "crepes-suzette-sinaasappel-grand-marnier",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:deeg-bakken",
-    "tech:oven"
+    "handmatig"
    ]
   },
   {
    "slug": "citroentartelette-glas-lemon-curd-zanddeegcrumble-creme-fraiche-basilicum",
-   "score": 7.8,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -11368,13 +11242,6 @@
     "categorie",
     "eetmoment"
    ]
-  },
-  {
-   "slug": "steak-hache-a-cheval-franse-bistroklassieker",
-   "score": 99.0,
-   "redenen": [
-    "handmatig"
-   ]
   }
  ],
  "bo-nuong-la-lot-vietnamese-rundvleesrolletjes": [
@@ -11696,32 +11563,23 @@
  "cachopo-crujiente-kalfsschnitzel-jamon-serrano-queso": [
   {
    "slug": "croquetas-de-jamon-casa-marcial",
-   "score": 8.7,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "capricho-castellano-brioche-biefstuk-knoflook-chililak",
-   "score": 8.1,
+   "slug": "chistorra-paprika-aioli-kappertjes",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "de-rolex-pancetta-foie-gras-eidooier",
-   "score": 8.7,
+   "slug": "pintxo-iberico-ham-peer",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -12504,38 +12362,24 @@
  ],
  "sate-maranggi-ossenhaas-lombok-kecapsaus": [
   {
-   "slug": "sate-padang-rundersate-gele-minang-saus",
-   "score": 10.4,
+   "slug": "sate-ossenhaas-kambing",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "ragfijne-varkenshaas-sate-fluwelen-pindasaus-singapore",
-   "score": 9.1,
+   "slug": "sate-babi-madu",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "dendeng-balado-krokant-flinterdun-rund",
-   "score": 10.2,
+   "slug": "daging-smoor-javaans",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -12614,7 +12458,7 @@
  ],
  "daging-goreng-rundvleeswok-paprika-gember-oestersaus": [
   {
-   "slug": "indische-ossenhaas-sate-paprikasaus",
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "score": 9.9,
    "redenen": [
     "keuken",
@@ -12751,36 +12595,24 @@
  ],
  "bumbu-kacang-madura-indonesische-satesaus": [
   {
-   "slug": "sate-padang-rundersate-gele-minang-saus",
-   "score": 7.5,
+   "slug": "mini-kipsate-pindasaus",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "garnalensate-sambal-tomatensaus",
-   "score": 7.5,
+   "slug": "sate-babi-madu",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "ragfijne-varkenshaas-sate-fluwelen-pindasaus-singapore",
-   "score": 7.2,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -12822,7 +12654,7 @@
    ]
   },
   {
-   "slug": "indische-ossenhaas-sate-paprikasaus",
+   "slug": "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "score": 10.2,
    "redenen": [
     "keuken",
