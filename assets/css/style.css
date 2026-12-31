@@ -900,7 +900,7 @@ footer a:hover { color: #8A3A10; }
 .col-ingredients .ing-row { cursor: pointer; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
 .col-ingredients .ing-row::before {
   content: ""; flex: 0 0 18px; width: 18px; height: 18px; align-self: center;
-  border: 1px solid var(--border); border-radius: 4px; background: transparent;
+  border: 1.5px solid #A8957C; border-radius: 4px; background: #FFFDF8;
   transition: background-color .15s, border-color .15s;
 }
 .col-ingredients .ing-row:hover::before { border-color: var(--accent); }
@@ -917,3 +917,9 @@ footer a:hover { color: #8A3A10; }
   .col-ingredients .ing-row::before { flex-basis: 22px; width: 22px; height: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .col-ingredients .ing-row::before { transition: none; } }
+
+/* Tips: tweede regel uitlijnen onder het label, niet onder het lampje */
+.chef-tip .tip-item {
+  padding-left: 1.35em;
+  text-indent: -1.35em;
+}
