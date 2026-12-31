@@ -355,3 +355,43 @@
     else init();
   }
 })(typeof window !== 'undefined' ? window : this);
+
+/* ===== Ingrediënten afvinken (los van de rekenlogica hierboven) =====
+ * Tijdens het koken: ingrediëntregel aanklikken = doorstrepen en grijs; nogmaals = terug.
+ * De stand leeft alleen in de pagina (geen opslag): pagina verlaten of verversen = alles leeg.
+ * De calculator wijzigt alleen de tekst in .ing-naam/.ing-amount; de regel zelf (.ing-row) blijft staan,
+ * dus afgevinkte regels blijven afgevinkt als het aantal personen verandert. */
+(function () {
+  if (typeof document === 'undefined') return;
+  function setup() {
+    var rows = document.querySelectorAll('.col-ingredients .ing-row');
+    if (!rows.length) return;
+    function toggle(row) {
+      var on = !row.classList.contains('is-checked');
+      row.classList.toggle('is-checked', on);
+      row.setAttribute('aria-checked', on ? 'true' : 'false');
+    }
+    rows.forEach(function (row) {
+      row.setAttribute('role', 'checkbox');
+      row.setAttribute('aria-checked', 'false');
+      row.setAttribute('tabindex', '0');
+    });
+    var box = document.querySelector('.col-ingredients');
+    box.addEventListener('click', function (e) {
+      var row = e.target.closest && e.target.closest('.ing-row');
+      if (!row || !box.contains(row) || e.target.closest('a')) return;
+      var sel = window.getSelection && window.getSelection();
+      if (sel && !sel.isCollapsed && String(sel).length > 0) return; // tekst selecteren is geen klik
+      toggle(row);
+    });
+    box.addEventListener('keydown', function (e) {
+      if (e.key !== ' ' && e.key !== 'Enter') return;
+      var row = e.target.closest && e.target.closest('.ing-row');
+      if (!row || e.target !== row) return;
+      e.preventDefault();
+      toggle(row);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);
+  else setup();
+})();
