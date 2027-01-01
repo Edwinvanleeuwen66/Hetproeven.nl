@@ -235,6 +235,56 @@
    "rendang-sapi-slowoven",
    "sate-maranggi-ossenhaas-lombok-kecapsaus",
    "beste-patatje-stoofvlees-brabant-limburg-vlaanderen-holland"
+  ],
+  "ayam-rica-rica": [
+   "stokbroodje-ajam-rica-rica-kemangi-yoghurtsaus",
+   "ayam-betutu",
+   "ayam-goreng-kalasan-kremes"
+  ],
+  "ayam-goreng-kalasan-kremes": [
+   "ayam-rica-rica",
+   "ayam-betutu",
+   "grote-loempia-kippendij-tauge"
+  ],
+  "lichte-chinese-tomatensoep": [
+   "foe-yong-hai-royale",
+   "grote-loempia-kippendij-tauge",
+   "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels"
+  ],
+  "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes": [
+   "prei-hazelnoot-vinaigrette-zachtgekookt-ei",
+   "geglaceerde-mosselen-met-prei-moules-glacees-aux-poireaux",
+   "zeebaars-champagne-beurre-blanc-prei-hazelnoot"
+  ],
+  "prei-hazelnoot-vinaigrette-zachtgekookt-ei": [
+   "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes",
+   "pintxo-puerro-ham",
+   "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona"
+  ],
+  "coquilles-kokos-limoenschuim-citroengras": [
+   "coquilles-granny-smith-passievrucht-beurre-blanc",
+   "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels",
+   "bloemkoolsoep-geschroeide-coquille-kaviaar"
+  ],
+  "foe-yong-hai-royale": [
+   "lichte-chinese-tomatensoep",
+   "grote-loempia-kippendij-tauge",
+   "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels"
+  ],
+  "empanadas-de-pollo": [
+   "pintxo-gehaktrol-piquillo",
+   "champignonpintxo-logrono-piquillo",
+   "pintxo-krabsalade-ei-gegrilde-garnaal"
+  ],
+  "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": [
+   "sashimi-coquille-shiso-olie-dashi-gelei",
+   "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel",
+   "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar"
+  ],
+  "pintxo-krabsalade-ei-gegrilde-garnaal": [
+   "pintxo-noordzeegarnalen-avocado-tomaat",
+   "ensaladilla-rusa-pintxo",
+   "pintxo-puerro-ham"
   ]
  }
 }

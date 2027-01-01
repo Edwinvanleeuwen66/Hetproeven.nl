@@ -124,31 +124,24 @@
  ],
  "empanadas-de-pollo": [
   {
-   "slug": "mini-kip-kebab-padron",
-   "score": 9.5,
+   "slug": "pintxo-gehaktrol-piquillo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kip",
-    "hoofd:brood",
-    "categorie"
+    "handmatig"
    ]
   },
   {
-   "slug": "cecina-leon-geconfijte-pedro-ximenez-peer-manchego-tuile",
-   "score": 7.3,
+   "slug": "champignonpintxo-logrono-piquillo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:stoven",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "pintxo-kip-wortelglazuur-krokante-kippenhuid",
-   "score": 8.6,
+   "slug": "pintxo-krabsalade-ei-gegrilde-garnaal",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kip",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -2061,35 +2054,23 @@
  "ayam-rica-rica": [
   {
    "slug": "stokbroodje-ajam-rica-rica-kemangi-yoghurtsaus",
-   "score": 10.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kip",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tja-lak-kai",
-   "score": 7.7,
+   "slug": "ayam-betutu",
+   "score": 99.0,
    "redenen": [
-    "hoofd:kip",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "daging-goreng-rundvleeswok-paprika-gember-oestersaus",
-   "score": 6.6,
+   "slug": "ayam-goreng-kalasan-kremes",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -2337,37 +2318,24 @@
  ],
  "foe-yong-hai-royale": [
   {
-   "slug": "char-siu-kantonese-bbq-varkensnek",
-   "score": 8.8,
+   "slug": "lichte-chinese-tomatensoep",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "babi-pangang-speklapjes",
-   "score": 8.7,
+   "slug": "grote-loempia-kippendij-tauge",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "hoofd:varken",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "salted-egg-yolk-pork-procureur-gezouten-eidooierboter",
-   "score": 8.2,
+   "slug": "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -2496,32 +2464,24 @@
  ],
  "lichte-chinese-tomatensoep": [
   {
-   "slug": "sopa-de-tortilla-pasilla-guajillo-queso-fresco-maximo-bistrot",
-   "score": 5.9,
+   "slug": "foe-yong-hai-royale",
+   "score": 99.0,
    "redenen": [
-    "hoofd:ei",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "chinese-wontonsoep-varkensgehakt-koolreepjes-ijsbergsla",
-   "score": 6.6,
+   "slug": "grote-loempia-kippendij-tauge",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "bloemkoolpopcorn-zoetzure-ketjaplak-zwarte-sesam",
-   "score": 5.4,
+   "slug": "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:grillen"
+    "handmatig"
    ]
   }
  ],
@@ -7084,32 +7044,24 @@
  ],
  "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes": [
   {
-   "slug": "schelpjes-escabeche-mosselen-kokkels-sushiazijn",
-   "score": 8.3,
+   "slug": "prei-hazelnoot-vinaigrette-zachtgekookt-ei",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schelpdier",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "berenklauw-groningse-snack-pindasaus",
-   "score": 4.7,
+   "slug": "geglaceerde-mosselen-met-prei-moules-glacees-aux-poireaux",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:grillen",
-    "tech:emulsie-saus"
+    "handmatig"
    ]
   },
   {
-   "slug": "sint-jakobsschelp-zeewier-cascabel-beurre-blanc-zeekraal-nublo",
-   "score": 6.8,
+   "slug": "zeebaars-champagne-beurre-blanc-prei-hazelnoot",
+   "score": 99.0,
    "redenen": [
-    "hoofd:schelpdier",
-    "hoofd:groente",
-    "tech:grillen",
-    "tech:emulsie-saus",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -8139,34 +8091,24 @@
  ],
  "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": [
   {
+   "slug": "sashimi-coquille-shiso-olie-dashi-gelei",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
    "slug": "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel",
-   "score": 10.4,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "hoofd:schelpdier",
-    "tech:rauw",
-    "categorie"
+    "handmatig"
    ]
   },
   {
-   "slug": "risotto-courgette-burrata-rauwe-garnaal",
-   "score": 7.9,
+   "slug": "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:rauw",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "cocktail-di-scampi-martini-gelei-cocktailsaus-echo-uliassi",
-   "score": 8.0,
-   "redenen": [
-    "keuken",
-    "tech:rauw",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -10885,34 +10827,24 @@
  ],
  "ayam-goreng-kalasan-kremes": [
   {
-   "slug": "surinaams-broodje-kip-kerrie",
-   "score": 10.9,
+   "slug": "ayam-rica-rica",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kip",
-    "tech:deeg-bakken",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "thai-egg-nest-eierdraadnestje-kip-garnaal",
-   "score": 9.0,
-   "redenen": [
-    "hoofd:kip",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "ayam-betutu",
-   "score": 10.1,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kip",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "grote-loempia-kippendij-tauge",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   }
  ],
@@ -11817,36 +11749,24 @@
  ],
  "pintxo-krabsalade-ei-gegrilde-garnaal": [
   {
-   "slug": "bilbainito-garnaal-ei",
-   "score": 10.4,
+   "slug": "pintxo-noordzeegarnalen-avocado-tomaat",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schaaldier",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "krokante-garnalenlava-garnalenbisque",
-   "score": 10.0,
+   "slug": "ensaladilla-rusa-pintxo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schaaldier",
-    "tech:koud-opgemaakt",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "pintxo-huevo-relleno-zalm-garnaal",
-   "score": 10.3,
+   "slug": "pintxo-puerro-ham",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schaaldier",
-    "tech:koud-opgemaakt",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -13087,36 +13007,24 @@
  ],
  "coquilles-kokos-limoenschuim-citroengras": [
   {
-   "slug": "sint-jakobsschelpen-geklaarde-boter-citrus-beurre-blanc-zeekruidenvinaigrette-aubergine",
-   "score": 7.6,
+   "slug": "coquilles-granny-smith-passievrucht-beurre-blanc",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:schelpdier",
-    "tech:emulsie-saus",
-    "categorie"
+    "handmatig"
    ]
   },
   {
-   "slug": "zeetong-witlof-sinaasappel-beurre-blanc",
-   "score": 7.6,
+   "slug": "kantonese-gestoomde-coquilles-gouden-knoflook-glasnoedels",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   },
   {
-   "slug": "tosta-mosselen-knoflook",
-   "score": 6.9,
+   "slug": "bloemkoolsoep-geschroeide-coquille-kaviaar",
+   "score": 99.0,
    "redenen": [
-    "hoofd:schelpdier",
-    "tech:emulsie-saus",
-    "tech:braden",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -13558,37 +13466,24 @@
  ],
  "prei-hazelnoot-vinaigrette-zachtgekookt-ei": [
   {
-   "slug": "salade-nicoise-verfijnd-voorgerecht",
-   "score": 8.0,
+   "slug": "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:pocheren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "gebakken-gevulde-eieren-oeufs-jeannette",
-   "score": 7.1,
+   "slug": "pintxo-puerro-ham",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "plaats"
+    "handmatig"
    ]
   },
   {
-   "slug": "wortel-gembermousse-sinaasappel-pistache",
-   "score": 7.4,
+   "slug": "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment",
-    "plaats"
+    "handmatig"
    ]
   }
  ],

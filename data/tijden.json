@@ -33,10 +33,10 @@
  },
  "empanadas-de-pollo": {
   "status": "afgeleid",
-  "tekst": "45 min",
-  "totaal_min": 45,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "35 min voorbereiding + 20 min bakken",
+  "totaal_min": 55,
+  "voorbereiding_min": 35,
+  "bereiding_min": 20,
   "rust_min": null
  },
  "venusschelpen-salsa-verde": {
@@ -501,10 +501,10 @@
  },
  "ayam-rica-rica": {
   "status": "afgeleid",
-  "tekst": "45 min",
-  "totaal_min": 45,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "25 min voorbereiding + 35 min bereiding",
+  "totaal_min": 60,
+  "voorbereiding_min": 25,
+  "bereiding_min": 35,
   "rust_min": null
  },
  "babi-kecap": {
@@ -549,7 +549,7 @@
  },
  "foe-yong-hai-royale": {
   "status": "afgeleid",
-  "tekst": "40 min (15 min voorbereiding + ca. 25 min bereiding)",
+  "tekst": "15 min voorbereiding + 25 min bereiding",
   "totaal_min": 40,
   "voorbereiding_min": 15,
   "bereiding_min": 25,
@@ -589,8 +589,8 @@
  },
  "lichte-chinese-tomatensoep": {
   "status": "afgeleid",
-  "tekst": "25 min",
-  "totaal_min": 25,
+  "tekst": "35 min",
+  "totaal_min": 35,
   "voorbereiding_min": null,
   "bereiding_min": null,
   "rust_min": null
@@ -1573,10 +1573,10 @@
  },
  "geroosterde-prei-mosselvinaigrette-lavasolie-krokante-aardappelkaantjes": {
   "status": "afgeleid",
-  "tekst": "55 min",
-  "totaal_min": 55,
-  "voorbereiding_min": null,
-  "bereiding_min": null,
+  "tekst": "35 min voorbereiding + 45 min bereiding",
+  "totaal_min": 80,
+  "voorbereiding_min": 35,
+  "bereiding_min": 45,
   "rust_min": null
  },
  "rauwe-coquille-mandarijn-venkel-groene-chili-gezouten-amandel": {
@@ -1800,8 +1800,12 @@
   "rust_min": null
  },
  "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": {
-  "status": "onbekend (fase 2)",
-  "tekst": "40 min + 2-4 uur tomatenwater + 1-2 uur basilicumolie (kan dag vooraf)"
+  "status": "afgeleid",
+  "tekst": "40 min voorbereiding + 6 uur rusten",
+  "totaal_min": 400,
+  "voorbereiding_min": 40,
+  "bereiding_min": null,
+  "rust_min": 360
  },
  "langoustine-vanille-boter-citroen-aan-tafel-geopend": {
   "status": "onbekend (fase 2)",
@@ -2345,10 +2349,10 @@
  },
  "ayam-goreng-kalasan-kremes": {
   "status": "afgeleid",
-  "tekst": "30 min voorbereiding + 30 min bereiding",
-  "totaal_min": 60,
+  "tekst": "30 min voorbereiding + 35 min bereiding",
+  "totaal_min": 65,
   "voorbereiding_min": 30,
-  "bereiding_min": 30,
+  "bereiding_min": 35,
   "rust_min": null
  },
  "sate-padang-rundersate-gele-minang-saus": {
@@ -2757,7 +2761,7 @@
  },
  "coquilles-kokos-limoenschuim-citroengras": {
   "status": "afgeleid",
-  "tekst": "Circa 45 min",
+  "tekst": "45 min",
   "totaal_min": 45,
   "voorbereiding_min": null,
   "bereiding_min": null,
@@ -2861,7 +2865,7 @@
  },
  "prei-hazelnoot-vinaigrette-zachtgekookt-ei": {
   "status": "afgeleid",
-  "tekst": "Circa 45 min",
+  "tekst": "45 min",
   "totaal_min": 45,
   "voorbereiding_min": null,
   "bereiding_min": null,
