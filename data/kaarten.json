@@ -254,6 +254,11 @@
   "naam": "Capricho Castellano",
   "regel": "Brioche, biefstuk en zongedroogde tomaat"
  },
+ "carpaccio-champignons-wasabicreme-parmezaan": {
+  "kicker": "Spaans · Groente",
+  "naam": "Champignoncarpaccio",
+  "regel": "Wasabicrème, aardbei en Parmezaan"
+ },
  "carpaccio-coquille-groen-tomatenwater-gebrande-basilicumolie": {
   "kicker": "Italiaans · Vis",
   "naam": "Carpaccio van coquille",
@@ -323,6 +328,11 @@
   "kicker": "Frans · Dessert",
   "naam": "Chocolademousse",
   "regel": "Donker, met olijfolie en zeezout"
+ },
+ "chorrera-krokant-ei-ham-kaas": {
+  "kicker": "Spaans · Hapje",
+  "naam": "Chorrera",
+  "regel": "Krokant ei met ham en gesmolten kaas"
  },
  "cilbir-turkse-eieren-knoflookyoghurt-peperboter": {
   "kicker": "Hapje",
@@ -1189,6 +1199,11 @@
   "naam": "Zuid-Thaise krabcurry",
   "regel": "In little gem, drie sterren"
  },
+ "montadito-tonijn-piquillo": {
+  "kicker": "Spaans · Vis",
+  "naam": "Montadito met tonijn",
+  "regel": "Tonijnvlokken op piquillopeper"
+ },
  "moo-hong-buikspek-phuket": {
   "kicker": "Thais · Vlees",
   "naam": "Moo Hong",
@@ -1369,6 +1384,11 @@
   "naam": "Perkedel Jagung Luxe",
   "regel": "Krokante maiskoekjes met limoenblad"
  },
+ "pintxo-ansjovis-paprika-vinaigrette-jardinera": {
+  "kicker": "Spaans · Vis",
+  "naam": "Antxoa con jardinera",
+  "regel": "Witte ansjovis met paprikavinaigrette"
+ },
  "pintxo-bacalao-paprika-tomaat": {
   "kicker": "Spaans · Hapje",
   "naam": "Pintxo de bacalao",
@@ -1408,6 +1428,11 @@
   "kicker": "Spaans · Hapje",
   "naam": "Pintxo van gepocheerde kip",
   "regel": "Wortelglazuur en krokante kippenhuid"
+ },
+ "pintxo-kipfilet-spek-manchego": {
+  "kicker": "Spaans · Vlees",
+  "naam": "Pintxo met kip en spek",
+  "regel": "Krokant spek en gesmolten manchego"
  },
  "pintxo-knoflookchampignons-ibericoham-druif": {
   "kicker": "Spaans · Hapje",
@@ -1973,6 +1998,11 @@
   "kicker": "Spaans · Vis",
   "naam": "Tosta met gebakken mosselen",
   "regel": "Knoflook en pimentón"
+ },
+ "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez": {
+  "kicker": "Spaans · Vlees",
+  "naam": "Tosta met ossenhaas",
+  "regel": "Gesmolten brie en Pedro Ximénez"
  },
  "tostada-salmorejo-emulsie-jamon-iberico-ei": {
   "kicker": "Spaans · Hapje",

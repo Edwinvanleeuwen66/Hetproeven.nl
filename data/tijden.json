@@ -2982,5 +2982,53 @@
   "voorbereiding_min": null,
   "bereiding_min": null,
   "rust_min": null
+ },
+ "chorrera-krokant-ei-ham-kaas": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 30 min koelen + 10 min bereiding",
+  "totaal_min": 70,
+  "voorbereiding_min": 30,
+  "bereiding_min": 10,
+  "rust_min": 30
+ },
+ "pintxo-kipfilet-spek-manchego": {
+  "status": "afgeleid",
+  "tekst": "10 min voorbereiding + 15 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 10,
+  "bereiding_min": 15,
+  "rust_min": null
+ },
+ "pintxo-ansjovis-paprika-vinaigrette-jardinera": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 5 min bereiding",
+  "totaal_min": 20,
+  "voorbereiding_min": 15,
+  "bereiding_min": 5,
+  "rust_min": null
+ },
+ "montadito-tonijn-piquillo": {
+  "status": "afgeleid",
+  "tekst": "10 min",
+  "totaal_min": 10,
+  "voorbereiding_min": null,
+  "bereiding_min": null,
+  "rust_min": null
+ },
+ "carpaccio-champignons-wasabicreme-parmezaan": {
+  "status": "afgeleid",
+  "tekst": "25 min voorbereiding + 10 min marineren",
+  "totaal_min": 35,
+  "voorbereiding_min": 25,
+  "bereiding_min": null,
+  "rust_min": 10
+ },
+ "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 35 min bereiding",
+  "totaal_min": 50,
+  "voorbereiding_min": 15,
+  "bereiding_min": 35,
+  "rust_min": null
  }
 }

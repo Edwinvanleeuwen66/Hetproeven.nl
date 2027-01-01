@@ -1315,6 +1315,12 @@
    "pintxo-iberico-ham-meloen"
   ],
   "leden": [
+   "chorrera-krokant-ei-ham-kaas",
+   "pintxo-kipfilet-spek-manchego",
+   "pintxo-ansjovis-paprika-vinaigrette-jardinera",
+   "montadito-tonijn-piquillo",
+   "carpaccio-champignons-wasabicreme-parmezaan",
+   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez",
    "kreeftkroket-vloeibare-bisquekern",
    "mar-de-lima-wonton-zeebaars-avocado-limoen-koriander",
    "mini-krab-tartelet-schaaldiercreme-crispy-nori",
@@ -1421,7 +1427,10 @@
    "tostada-salmorejo-emulsie-jamon-iberico-ei",
    "tosta-gegrilde-groenten-koriander",
    "pintxo-kip-wortelglazuur-krokante-kippenhuid",
-   "bladerdeeg-foie-gras-vijgen"
+   "bladerdeeg-foie-gras-vijgen",
+   "pintxo-ansjovis-paprika-vinaigrette-jardinera",
+   "montadito-tonijn-piquillo",
+   "carpaccio-champignons-wasabicreme-parmezaan"
   ],
   "pintxo": [
    "bilbainito-garnaal-ei",
@@ -1461,7 +1470,12 @@
    "pintxo-bacalao-paprika-tomaat",
    "pintxo-kip-wortelglazuur-krokante-kippenhuid",
    "pintxo-noordzeegarnalen-avocado-tomaat",
-   "pintxo-chorizo-del-mar-tonijntartaar"
+   "pintxo-chorizo-del-mar-tonijntartaar",
+   "chorrera-krokant-ei-ham-kaas",
+   "pintxo-kipfilet-spek-manchego",
+   "pintxo-ansjovis-paprika-vinaigrette-jardinera",
+   "montadito-tonijn-piquillo",
+   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez"
   ],
   "herkomst": {
    "pintxo-iberico-ham-peer": "klassiek",
@@ -1552,7 +1566,13 @@
    "la-roja-gazpacho-burrata-tomatentartaar": "creatief",
    "cappuccino-inktvis-aardappelschuim": "creatief",
    "gekloonde-tomaat-tomatentartaar-watermeloen": "creatief",
-   "pintxo-chorizo-del-mar-tonijntartaar": "baskisch"
+   "pintxo-chorizo-del-mar-tonijntartaar": "baskisch",
+   "chorrera-krokant-ei-ham-kaas": "baskisch",
+   "pintxo-kipfilet-spek-manchego": "creatief",
+   "pintxo-ansjovis-paprika-vinaigrette-jardinera": "baskisch",
+   "montadito-tonijn-piquillo": "klassiek",
+   "carpaccio-champignons-wasabicreme-parmezaan": "creatief",
+   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez": "creatief"
   },
   "bewust_niet_opgenomen": [
    "tomatenwater",
