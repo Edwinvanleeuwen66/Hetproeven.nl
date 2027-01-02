@@ -76,8 +76,8 @@
  },
  "babi-pangang-speklapjes": {
   "kicker": "Chinees · Vlees",
-  "naam": "Babi Pangang",
-  "regel": "Krokante speklapjes met glanzende zoetzure saus"
+  "naam": "Babi pangang",
+  "regel": "Krokant varkensvlees met glanzende pangangsaus"
  },
  "bacalao-pil-pil-kabeljauw-baskische-emulsiesaus-arzak": {
   "kicker": "Spaans · Vis",
@@ -155,9 +155,9 @@
   "regel": "Kogeltje biefstuk met ui en jachtsaus"
  },
  "bilbainito-garnaal-ei": {
-  "kicker": "Spaans · Hapje",
+  "kicker": "Spaans · Tapas",
   "naam": "Bilbainito",
-  "regel": "Garnaal en ei op een prikker"
+  "regel": "Baskische pintxo met garnaal, ei en mayonaise"
  },
  "bladerdeeg-foie-gras-vijgen": {
   "kicker": "Spaans · Hapje",
@@ -245,9 +245,9 @@
   "regel": "Kalf, ham en kaas, krokant gebakken"
  },
  "cacio-e-pepe-puur-romig-geemulgeerd": {
-  "kicker": "Italiaans · Pasta & rijst",
-  "naam": "Cacio e Pepe",
-  "regel": "Drie ingrediënten, pure pasta"
+  "kicker": "Italiaans · Pasta",
+  "naam": "Cacio e pepe",
+  "regel": "Romige pasta van pecorino en peper, zonder room"
  },
  "cappuccino-inktvis-aardappelschuim": {
   "kicker": "Spaans · Soep",
@@ -396,8 +396,8 @@
  },
  "croquetas-de-jamon-casa-marcial": {
   "kicker": "Spaans · Hapje",
-  "naam": "Croquetas de Jamón",
-  "regel": "Glasachtig krokant, vloeiend van binnen"
+  "naam": "Croquetas de jamón",
+  "regel": "Romige Spaanse hamkroketjes, krokant gepaneerd"
  },
  "crudo-zeebaars-venkel-jalapeno-bouillon-peer-kaviaar": {
   "kicker": "Frans · Voorgerecht",
@@ -490,9 +490,9 @@
   "regel": "Malse octopus met paprika en avocado"
  },
  "ensaladilla-rusa-pintxo": {
-  "kicker": "Spaans · Groente",
-  "naam": "Ensaladilla Rusa Pintxo",
-  "regel": "Luchtige salade op krokant brood"
+  "kicker": "Spaans · Tapas",
+  "naam": "Ensaladilla rusa pintxo",
+  "regel": "Spaanse tonijnsalade op krokant brood"
  },
  "entrecote-sauce-espelette-rouge-sjalottenjus": {
   "kicker": "Frans · Vlees",
@@ -1117,7 +1117,7 @@
  "mango-kokoscreme-limoen-chili-geroosterde-kokos": {
   "kicker": "Thais · Dessert",
   "naam": "Mango met kokoscrème",
-  "regel": "Tropisch, met limoen en chili"
+  "regel": "Tropisch, met limoen en krokante kokos"
  },
  "mangorolletje-krabsalade-limoen-piment-espelette": {
   "kicker": "Frans · Amuse",
@@ -1567,7 +1567,7 @@
  "rendang-sapi-slowoven": {
   "kicker": "Indonesisch · Vlees",
   "naam": "Rendang sapi",
-  "regel": "Droge Minangkabau-rendang"
+  "regel": "Droge rendang uit de oven, 4 uur op 110 °C"
  },
  "risotto-courgette-burrata-rauwe-garnaal": {
   "kicker": "Italiaans · Pasta & rijst",
@@ -1600,9 +1600,9 @@
   "regel": "Goudgeel beslag, citroenmayo"
  },
  "sajoer-lodeh-culinair": {
-  "kicker": "Indonesisch · Soep",
-  "naam": "Sajoer Lodeh",
-  "regel": "Groenten in lichte kokosbouillon"
+  "kicker": "Indonesisch · Bijgerecht",
+  "naam": "Sajoer lodeh",
+  "regel": "Groenten in zachte kokosbouillon"
  },
  "salade-nicoise-compose-tonijn-jammy-ei": {
   "kicker": "Frans · Groente",
@@ -1841,8 +1841,8 @@
  },
  "tagliata-entrecote-rucola-oude-parmezaan-balsamico": {
   "kicker": "Italiaans · Vlees",
-  "naam": "Tagliata met rucola",
-  "regel": "Entrecôte en oude parmezaan"
+  "naam": "Tagliata di manzo",
+  "regel": "Entrecôte met rucola en oude Parmezaan"
  },
  "tajarin-bevroren-ansjovisboter-zwarte-olijfkruim-blauwe-bessen-uliassi": {
   "kicker": "Italiaans · Pasta & rijst",
@@ -1960,9 +1960,9 @@
   "regel": "Chocoladecrème, olijfolie en zeezout"
  },
  "tortilla-espanola": {
-  "kicker": "Spaans · Hapje",
-  "naam": "Tortilla Española",
-  "regel": "De perfecte Spaanse tortilla"
+  "kicker": "Spaans · Tapas",
+  "naam": "Spaanse tortilla",
+  "regel": "Romige Spaanse aardappelomelet, dik en goudbruin"
  },
  "tortillitas-calabacin": {
   "kicker": "Spaans · Groente",

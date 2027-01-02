@@ -68,34 +68,24 @@
  ],
  "bilbainito-garnaal-ei": [
   {
-   "slug": "pintxo-krabsalade-ei-gegrilde-garnaal",
-   "score": 10.4,
+   "slug": "ensaladilla-rusa-pintxo",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "hoofd:schaaldier",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "huevos-rellenos-endiablados",
-   "score": 8.8,
-   "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
    "slug": "tortilla-espanola",
-   "score": 8.5,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "pintxo-krabsalade-ei-gegrilde-garnaal",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   }
  ],
@@ -1087,33 +1077,24 @@
  ],
  "tortilla-espanola": [
   {
-   "slug": "huevo-trufado-zacht-ei-truffelbouillon-prei-guanciale-marcona",
-   "score": 8.8,
+   "slug": "croquetas-de-jamon-casa-marcial",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
+    "handmatig"
+   ]
+  },
+  {
+   "slug": "ensaladilla-rusa-pintxo",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
    ]
   },
   {
    "slug": "bilbainito-garnaal-ei",
-   "score": 8.5,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
-   ]
-  },
-  {
-   "slug": "huevos-rellenos-endiablados",
-   "score": 8.5,
-   "redenen": [
-    "keuken",
-    "hoofd:ei",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -1584,35 +1565,24 @@
  ],
  "ensaladilla-rusa-pintxo": [
   {
-   "slug": "ensalada-murciana",
-   "score": 9.4,
+   "slug": "tortilla-espanola",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "hoofd:ei",
-    "tech:koud-opgemaakt",
-    "categorie"
+    "handmatig"
    ]
   },
   {
-   "slug": "pintxo-heek-adobo-piquillocreme",
-   "score": 8.1,
+   "slug": "bilbainito-garnaal-ei",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:vis",
-    "tech:koud-opgemaakt",
-    "tech:emulsie-saus",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "ensalada-pulpo-glaasje",
-   "score": 7.1,
+   "slug": "pintxo-puerro-ham",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "tech:koud-opgemaakt",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -1966,34 +1936,24 @@
  ],
  "sajoer-lodeh-culinair": [
   {
-   "slug": "indonesisch-soepje-mosselen-kokos-sambal",
-   "score": 6.3,
+   "slug": "rendang-sapi-slowoven",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "fluweelzachte-broccolisoep",
-   "score": 5.8,
+   "slug": "sate-ossenhaas-kambing",
+   "score": 99.0,
    "redenen": [
-    "hoofd:groente",
-    "tech:pocheren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tomatenbouillon-geroosterde-witte-druif-basilicum",
-   "score": 6.0,
+   "slug": "sambal-goreng-telor",
+   "score": 99.0,
    "redenen": [
-    "hoofd:groente",
-    "hoofd:fruit",
-    "tech:pocheren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -2144,74 +2104,47 @@
  ],
  "rendang-sapi-slowoven": [
   {
-   "slug": "empal-gepuk-draadjesrund-krokante-rand",
-   "score": 12.2,
+   "slug": "sajoer-lodeh-culinair",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "hoofd:fruit",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "daging-smoor-javaans",
-   "score": 11.7,
+   "slug": "sate-ossenhaas-kambing",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "tech:stoven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "ossenhaas-reverse-sear-paddenstoelenjus-pommes-anna",
-   "score": 10.2,
+   "slug": "sambal-goreng-telor",
+   "score": 99.0,
    "redenen": [
-    "hoofd:rund",
-    "tech:stoven",
-    "tech:oven",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
  "babi-pangang-speklapjes": [
   {
-   "slug": "yu-xiang-rou-si-varkenshaas-sichuansaus",
-   "score": 10.9,
+   "slug": "chinese-bami-licht",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "tech:emulsie-saus",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "foe-yong-hai-royale",
-   "score": 8.7,
+   "slug": "bloemkoolpopcorn-zoetzure-ketjaplak-zwarte-sesam",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "hunkee-kipreepjes-ui-paprika-zwarte-peper",
-   "score": 8.6,
+   "slug": "nasi-goreng-wadjan",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:groente",
-    "tech:wokken",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -4930,35 +4863,24 @@
  ],
  "cacio-e-pepe-puur-romig-geemulgeerd": [
   {
-   "slug": "deconstructed-lasagne-krokante-hoekjes-bottura-michelin",
-   "score": 11.3,
+   "slug": "spaghetti-alla-nerano-amalfikust",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "hoofd:pasta",
-    "tech:grillen",
-    "categorie"
+    "handmatig"
    ]
   },
   {
    "slug": "spaghetti-assassina-moordenaarsspaghetti",
-   "score": 9.9,
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:pasta",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "risotto-courgette-burrata-rauwe-garnaal",
-   "score": 9.8,
+   "slug": "tagliata-entrecote-rucola-oude-parmezaan-balsamico",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -7156,36 +7078,24 @@
  ],
  "croquetas-de-jamon-casa-marcial": [
   {
-   "slug": "patatas-bravas-madrid",
-   "score": 10.9,
+   "slug": "tortilla-espanola",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:frituren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "tronko-de-cerdo-aardappelboomstam-pulled-pork",
-   "score": 10.2,
+   "slug": "chorrera-krokant-ei-ham-kaas",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:varken",
-    "hoofd:aardappel",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "kreeftkroket-vloeibare-bisquekern",
-   "score": 10.4,
+   "slug": "pintxo-puerro-ham",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:aardappel",
-    "tech:frituren",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -7569,36 +7479,24 @@
  ],
  "mango-kokoscreme-limoen-chili-geroosterde-kokos": [
   {
+   "slug": "ananascarpaccio-kokosijs-korianderolie",
+   "score": 99.0,
+   "redenen": [
+    "handmatig"
+   ]
+  },
+  {
    "slug": "banaan-avocadomousse-limoen-passievrucht",
-   "score": 4.5,
+   "score": 99.0,
    "redenen": [
-    "hoofd:fruit",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "thaise-kipsate-pindasaus-ajad",
-   "score": 5.4,
+   "slug": "witte-chocolademousse-passievrucht-wasabi",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:fruit",
-    "hoofd:groente",
-    "tech:emulsie-saus",
-    "tech:grillen"
-   ]
-  },
-  {
-   "slug": "bloedsinaasappel-earl-grey-grand-marnier-gemberroom-amandelkrokant",
-   "score": 5.4,
-   "redenen": [
-    "hoofd:fruit",
-    "tech:emulsie-saus",
-    "tech:grillen",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   }
  ],
@@ -7927,31 +7825,24 @@
  ],
  "tagliata-entrecote-rucola-oude-parmezaan-balsamico": [
   {
-   "slug": "saltimbocca-alla-romana-prosciutto-witte-wijnsaus",
-   "score": 8.9,
+   "slug": "cacio-e-pepe-puur-romig-geemulgeerd",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "categorie",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "risotto-courgette-burrata-rauwe-garnaal",
-   "score": 6.9,
+   "slug": "spaghetti-alla-nerano-amalfikust",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:kaas",
-    "eetmoment"
+    "handmatig"
    ]
   },
   {
-   "slug": "plin-brasato-rund-krenten-jus-hazelnoot-crumble-mammoliti",
-   "score": 7.5,
+   "slug": "yum-nuea-entrecote-mango-nam-jim",
+   "score": 99.0,
    "redenen": [
-    "keuken",
-    "hoofd:rund",
-    "hoofd:kaas"
+    "handmatig"
    ]
   }
  ],

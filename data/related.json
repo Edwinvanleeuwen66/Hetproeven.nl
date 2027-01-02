@@ -335,6 +335,56 @@
    "chorrera-krokant-ei-ham-kaas",
    "huevos-rotos-jamon",
    "huevos-rellenos-endiablados"
+  ],
+  "tortilla-espanola": [
+   "croquetas-de-jamon-casa-marcial",
+   "ensaladilla-rusa-pintxo",
+   "bilbainito-garnaal-ei"
+  ],
+  "croquetas-de-jamon-casa-marcial": [
+   "tortilla-espanola",
+   "chorrera-krokant-ei-ham-kaas",
+   "pintxo-puerro-ham"
+  ],
+  "ensaladilla-rusa-pintxo": [
+   "tortilla-espanola",
+   "bilbainito-garnaal-ei",
+   "pintxo-puerro-ham"
+  ],
+  "bilbainito-garnaal-ei": [
+   "ensaladilla-rusa-pintxo",
+   "tortilla-espanola",
+   "pintxo-krabsalade-ei-gegrilde-garnaal"
+  ],
+  "babi-pangang-speklapjes": [
+   "chinese-bami-licht",
+   "bloemkoolpopcorn-zoetzure-ketjaplak-zwarte-sesam",
+   "nasi-goreng-wadjan"
+  ],
+  "rendang-sapi-slowoven": [
+   "sajoer-lodeh-culinair",
+   "sate-ossenhaas-kambing",
+   "sambal-goreng-telor"
+  ],
+  "sajoer-lodeh-culinair": [
+   "rendang-sapi-slowoven",
+   "sate-ossenhaas-kambing",
+   "sambal-goreng-telor"
+  ],
+  "cacio-e-pepe-puur-romig-geemulgeerd": [
+   "spaghetti-alla-nerano-amalfikust",
+   "spaghetti-assassina-moordenaarsspaghetti",
+   "tagliata-entrecote-rucola-oude-parmezaan-balsamico"
+  ],
+  "tagliata-entrecote-rucola-oude-parmezaan-balsamico": [
+   "cacio-e-pepe-puur-romig-geemulgeerd",
+   "spaghetti-alla-nerano-amalfikust",
+   "yum-nuea-entrecote-mango-nam-jim"
+  ],
+  "mango-kokoscreme-limoen-chili-geroosterde-kokos": [
+   "ananascarpaccio-kokosijs-korianderolie",
+   "banaan-avocadomousse-limoen-passievrucht",
+   "witte-chocolademousse-passievrucht-wasabi"
   ]
  }
 }
