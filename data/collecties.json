@@ -1315,6 +1315,10 @@
    "pintxo-iberico-ham-meloen"
   ],
   "leden": [
+   "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus",
+   "baskische-garnalenspies-spek-paprikavinaigrette",
+   "triangulo-bilbao-sandwich-ham-pittige-saus",
+   "pintxo-huevo-filodeeg-eidooier-aardappel-spek",
    "chorrera-krokant-ei-ham-kaas",
    "pintxo-kipfilet-spek-manchego",
    "pintxo-ansjovis-paprika-vinaigrette-jardinera",
@@ -1430,7 +1434,9 @@
    "bladerdeeg-foie-gras-vijgen",
    "pintxo-ansjovis-paprika-vinaigrette-jardinera",
    "montadito-tonijn-piquillo",
-   "carpaccio-champignons-wasabicreme-parmezaan"
+   "carpaccio-champignons-wasabicreme-parmezaan",
+   "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus",
+   "triangulo-bilbao-sandwich-ham-pittige-saus"
   ],
   "pintxo": [
    "bilbainito-garnaal-ei",
@@ -1475,7 +1481,10 @@
    "pintxo-kipfilet-spek-manchego",
    "pintxo-ansjovis-paprika-vinaigrette-jardinera",
    "montadito-tonijn-piquillo",
-   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez"
+   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez",
+   "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus",
+   "baskische-garnalenspies-spek-paprikavinaigrette",
+   "pintxo-huevo-filodeeg-eidooier-aardappel-spek"
   ],
   "herkomst": {
    "pintxo-iberico-ham-peer": "klassiek",
@@ -1572,7 +1581,11 @@
    "pintxo-ansjovis-paprika-vinaigrette-jardinera": "baskisch",
    "montadito-tonijn-piquillo": "klassiek",
    "carpaccio-champignons-wasabicreme-parmezaan": "creatief",
-   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez": "creatief"
+   "tosta-ossenhaas-brie-gekaramelliseerde-ui-pedro-ximenez": "creatief",
+   "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus": "baskisch",
+   "baskische-garnalenspies-spek-paprikavinaigrette": "baskisch",
+   "triangulo-bilbao-sandwich-ham-pittige-saus": "baskisch",
+   "pintxo-huevo-filodeeg-eidooier-aardappel-spek": "creatief"
   },
   "bewust_niet_opgenomen": [
    "tomatenwater",

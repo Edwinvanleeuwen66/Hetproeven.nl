@@ -109,6 +109,11 @@
   "naam": "Banketbakkersroom",
   "regel": "De basiscrème voor al je desserts"
  },
+ "baskische-garnalenspies-spek-paprikavinaigrette": {
+  "kicker": "Spaans · Vis",
+  "naam": "Brocheta de gambas",
+  "regel": "Garnalenspies met spek en paprikavinaigrette"
+ },
  "beef-broccoli-oestersaus": {
   "kicker": "Chinees · Vlees",
   "naam": "Fluweelzachte beef",
@@ -1202,7 +1207,7 @@
  "montadito-tonijn-piquillo": {
   "kicker": "Spaans · Vis",
   "naam": "Montadito met tonijn",
-  "regel": "Tonijnvlokken op piquillopeper"
+  "regel": "Tonijnstukken op piquillopeper"
  },
  "moo-hong-buikspek-phuket": {
   "kicker": "Thais · Vlees",
@@ -1409,6 +1414,11 @@
   "naam": "Pintxo van heek in adobo",
   "regel": "Krokante heek met piquillocrème"
  },
+ "pintxo-huevo-filodeeg-eidooier-aardappel-spek": {
+  "kicker": "Spaans · Hapje",
+  "naam": "Pintxo de huevo",
+  "regel": "Filodeegpakketje met vloeibare dooier"
+ },
  "pintxo-huevo-relleno-zalm-garnaal": {
   "kicker": "Spaans · Hapje",
   "naam": "Pintxo met zalm en garnaal",
@@ -1448,6 +1458,11 @@
   "kicker": "Spaans · Hapje",
   "naam": "Pintxo met Noordzeegarnalen",
   "regel": "Avocadocrème en tomatentartaar"
+ },
+ "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus": {
+  "kicker": "Spaans · Vis",
+  "naam": "Piquillo relleno",
+  "regel": "Gevulde paprika met tonijn en tartaarsaus"
  },
  "pintxo-puerro-ham": {
   "kicker": "Spaans · Hapje",
@@ -2013,6 +2028,11 @@
   "kicker": "Italiaans · Hapje",
   "naam": "Transparante pesto-ravioli",
   "regel": "Parmigiano-saus"
+ },
+ "triangulo-bilbao-sandwich-ham-pittige-saus": {
+  "kicker": "Spaans · Vlees",
+  "naam": "Triángulo de Bilbao",
+  "regel": "Ham-sandwich met pittige rode saus"
  },
  "tronko-de-cerdo-aardappelboomstam-pulled-pork": {
   "kicker": "Spaans · Hapje",

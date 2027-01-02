@@ -3030,5 +3030,37 @@
   "voorbereiding_min": 15,
   "bereiding_min": 35,
   "rust_min": null
+ },
+ "pintxo-piquillo-gevulde-paprika-tonijn-tartaarsaus": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 5 min bereiding",
+  "totaal_min": 25,
+  "voorbereiding_min": 20,
+  "bereiding_min": 5,
+  "rust_min": null
+ },
+ "baskische-garnalenspies-spek-paprikavinaigrette": {
+  "status": "afgeleid",
+  "tekst": "20 min voorbereiding + 10 min bereiding",
+  "totaal_min": 30,
+  "voorbereiding_min": 20,
+  "bereiding_min": 10,
+  "rust_min": null
+ },
+ "triangulo-bilbao-sandwich-ham-pittige-saus": {
+  "status": "afgeleid",
+  "tekst": "15 min voorbereiding + 25 min bereiding + 15 min koelen",
+  "totaal_min": 55,
+  "voorbereiding_min": 15,
+  "bereiding_min": 25,
+  "rust_min": 15
+ },
+ "pintxo-huevo-filodeeg-eidooier-aardappel-spek": {
+  "status": "afgeleid",
+  "tekst": "30 min voorbereiding + 10 min bereiding",
+  "totaal_min": 40,
+  "voorbereiding_min": 30,
+  "bereiding_min": 10,
+  "rust_min": null
  }
 }
